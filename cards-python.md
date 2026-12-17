@@ -140,6 +140,19 @@ The {mod}`PDG` module consists of a `PDG` container object holding the list of p
 The former allows to specify new PDG members and propagate their properties for its usage in all parts of the framework.
 
 A single `registerParticle` utility function allows to add such a particle in one single line before the `process` block definition.
+Its arguments are the PDG identifier and name of this particle, and (optionally) its mass and width (in GeV), charge (in units of $e$), colour factor, and spin. For instance:
+
+```python
+from Config.PDG_cfi import PDG, registerParticle
+registerParticle(1000024, 'chargino_1', mass=150., charge=1., colour=0, spin=0.5)
+```
+
+can then be accessed through `PDG.chargino_1`.
+
+```{note}
+As from version 1.4.0, the particle's spin is used instead of a fermion/boson flag.
+The properties (e.g. the mass) of any particle already defined in the PDG library can also be overridden this way.
+```
 
 ````{toggle}
 ```{doxygennamespace} python::Config::PDG_cfi
