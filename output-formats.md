@@ -39,12 +39,17 @@ Otherwise, a 1D distribution is assumed.
 These attributes are, namely for 1-dimensional histograms:
 
 - a number of bins `nbins`, or `nbinsX`, and
-- a range (`low` and `high`) of interest for the variable, or a set of bins in a `xbins` Python list
+- a range `xrange` of interest for the variable, or a set of bins in a `xbins` Python list
 
 and for 2-dimensional distributions:
 
 - the two `nbinsX` and `nbinsY` number of bins, and
-- the two ranges (`lowX` and `highX`, and `lowY` and `highY`) of interest for the variables, or equivalently one or two sets of bins in `xbins`/`ybins` lists.
+- the two ranges `xrange` and `yrange` of interest for the variables, or equivalently one or two sets of bins in `xbins`/`ybins` lists.
+
+A logarithmic scale can additionally be requested for each of them with the `log` boolean.
+
+By default, all distributions are normalised to the process cross section, in pb/bin.
+As from version 1.4.0, this latter can be divided by the bins width (or area) through the `differential` boolean of the module.
 
 As an example, equivalently to `vars` output defined above, the following `output` block may be used for a `text` output histogram with kinematics equivalent to the `lpair` process:
 
@@ -57,10 +62,8 @@ cepgen.Module('text',
        'm(5)': cepgen.Parameters(xbins=[float(bin) for bin in range(0, 20, 1)]),
        # 2D histogram (central system rapidity vs. mass)
        'y(cs):m(cs)': cepgen.Parameters(nbinsX=10, xrange=(-10., 10.),
-                                        nbinxY=10, yrange=(0., 400.)),
+                                        nbinsY=10, yrange=(0., 400.)),
     },
-    save = False,
-    show = True
 )
 ```
 
@@ -69,6 +72,8 @@ To quote a few introduced since v1 of CepGen, the following plotters are handled
 - `gnuplot`, on systems which handle a working version of the `gnuplot` executable documented [here](http://www.gnuplot.info/), and for which the command line piper works,
 - `matplotlib`, in case the [C++ wrapper](https://matplotlib-cpp.readthedocs.io) of the [matplotlib](https://matplotlib.org/),
 - `text`, for the CepGen-specific terminal-based text histogram drawer, introduced as an overlay of the [GSL histogramming](https://www.gnu.org/software/gsl/doc/html/histogram.html) capability.
+
+For the `eventHarvester` module, the plotter is steered through the `plotter` attribute. The `text` module used in the example above is a shortcut to a harvester combined to the plotter of the same name.
 
 ## Other types of output modules
 
@@ -94,7 +99,7 @@ Currently, two implementations of this export module exist:
   :outline:
   ```
 
-- a `HepMC (v≥3)` implementation, {cepgen}`cepgen::hepmc3::LHEFEventExporter`.
+- a `HepMC (v≥3)` implementation, {cepgen}`cepgen::hepmc3::LHEFEventExporter`, accessible through the `lhef_hepmc` module.
 
   ```{doxygenclass} cepgen::hepmc3::LHEFEventExporter
   :outline:
@@ -182,7 +187,7 @@ cepgen.Module('vars',
 Previously used in dedicated test executables, resp. `test_distributions` and `cepgen-root`.
 ```
 
-These two modules module allow to produce a **ROOT** {cite}`Brun:1997pa` **file** containing either:
+These two modules allow to produce a **ROOT** {cite}`Brun:1997pa` **file** containing either:
 
 - a list of histograms (stored as ROOT {cpp:class}`TH1D` objects) provided as an input for the earlier:
 
@@ -196,7 +201,7 @@ These two modules module allow to produce a **ROOT** {cite}`Brun:1997pa` **file*
   :outline:
   ```
 
-The histogramming utilitary follows the same procedure as introduced for the {cepgen}`cepgen::TextHandler` module above to define the histograms list.
+The histogramming utilitary follows the same procedure as introduced for the {cepgen}`EventHarvester` module above to define the histograms list.
 
 As an example, the following `output` block may be used:
 
@@ -222,12 +227,16 @@ The tree handler may be used in parallel to the two {cepgen}`ROOT::CepGenRun` an
 ```
 ````
 
+### `yoda`, `yoda_aida`, `yoda_flat`
+
+An interface to the [YODA](https://yoda.hepforge.org/) histogramming library is provided through the `CepGenRivet` add-on.
+
 ### `delphes`
 
 ```{versionadded} 0.9.7
 ```
 
-An interface to the [Delphes](https://cp3.irmp.ucl.ac.be/projects/delphes) {cite}`deFavereau:2013fsa` fast simulation framework is provided through the `CepGenDelphes` add-on implemented [here](https://github.com/cepgen/cepgen/blob/master/CepGenAddOns/ROOTWrapper/DelphesHandler.cpp).
+An interface to the [Delphes](https://cp3.irmp.ucl.ac.be/projects/delphes) {cite}`deFavereau:2013fsa` fast simulation framework is provided through the `CepGenDelphes` add-on implemented [here](https://github.com/cepgen/cepgen/blob/main/addons/DelphesWrapper/src/DelphesHandler.cpp).
 
 Beside the usual `filename` flag specifying the file name Delphes will use for its output, a path to the [Tcl](https://www.tcl.tk/) configuration card is also required to steer the output module through the `inputCard` string parameter.
 

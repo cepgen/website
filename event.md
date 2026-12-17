@@ -57,13 +57,15 @@ It can be useful when, for instance, CepGen is used as an interface to several m
 
 ### Event modifier
 
-Event modifiers are basic buiding blocks for e.g. hadronisation algorithms interfaces, or treatment algorithms to match one event content definition to another.
+Event modifiers are basic building blocks for e.g. hadronisation algorithms interfaces, or treatment algorithms to match one event content definition to another.
 They are fully described in the [Event modification algorithms](/event-modifiers.md) section of this documentation.
 
 ### Event exporter
 
 Event exporters, or output modules are providing an interface to major output formats definitions and writers.
 Again, a full documentation of this sub-class can be found in the [Output formats](/output-formats.md) section.
+
+(event-browser)=
 
 ### String-based event accessors
 ```{versionadded} 0.9.7
