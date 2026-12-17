@@ -10,12 +10,18 @@ orphan: true
 The $ep$-induced $\gamma^{(\ast)}\Pom\rightarrow$ vector meson production process may be selected from the `diffvm` label.
 It was designed for HERA physics cases, hence the asymmetric electron-proton initial beam kinematics.
 
+This process is not part of the core CepGen library, but is developed as a separate add-on in [the CepGenDiffVM repository](https://github.com/cepgen/CepGenDiffVM).
+Once built, it can be loaded into the runtime environment using e.g.
+
+```sh
+cepgen -a /path/to/libCepGenDiffVM.so -i cards/diffvm_cfg.py
+```
+
 ## Process-specific options
 
 - `vmFlavour`: PDG id of the VM produced
 
-- `vmMode`: vector meson production mode,
-  `protonMode`: proton side emission type
+- `vmMode`: vector meson production mode, and `protonMode`: proton side emission type
 
   - `BeamMode.GluonFragmentation := -1`
   - `BeamMode.Elastic := 0`
@@ -27,7 +33,7 @@ It was designed for HERA physics cases, hence the asymmetric electron-proton ini
   - `PhotonMode.Fixed := -1`
   - `PhotonMode.InvK := 0`
   - `PhotonMode.WWA := 1`
-  - `PhotonMode.ABTSmith = 2`
+  - `PhotonMode.ABTSmith := 2`
   - `PhotonMode.AandS := 3`
 
 Furthermore, the following parameters can be steered in this process:
@@ -62,7 +68,4 @@ Furthermore, the following parameters can be steered in this process:
 
 ```{note}
 In this scheme, $\sigma_L/\sigma_T\to\xi Q^2/m^2$ for low-$Q^2$, and $1/\chi$ for high-$Q^2$.
-```
-
-```{doxygenclass} cepgen::proc::DiffVM
 ```
