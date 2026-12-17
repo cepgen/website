@@ -29,31 +29,25 @@ jobs:
       run: mkdir -p ~/.ssh && ssh-keyscan -p 222 -H login.hepforge.org >> ~/.ssh/known_hosts
 
     - name: 'Download CepGen artifact'
-      uses: dawidd6/action-download-artifact@v6
+      uses: actions/download-artifact@v8
       with:
-        github_token: ${{ secrets.GH_API_TOKEN }}
-        workflow: build.yml
-        workflow_conclusion: success
         name: install-env
-        repo: cepgen/cepgen
+        repository: cepgen/cepgen
+        github-token: ${{ secrets.GH_API_TOKEN }}
 
     - name: 'Download CepGen benchmarking artifacts'
-      uses: dawidd6/action-download-artifact@v6
+      uses: actions/download-artifact@v8
       with:
-        github_token: ${{ secrets.GH_API_TOKEN }}
-        workflow: build.yml
-        workflow_conclusion: success
         name: benchmark-env
-        repo: cepgen/cepgen
+        repository: cepgen/cepgen
+        github-token: ${{ secrets.GH_API_TOKEN }}
 
     - name: 'Download CepGen validation artifacts'
-      uses: dawidd6/action-download-artifact@v6
+      uses: actions/download-artifact@v8
       with:
-        github_token: ${{ secrets.GH_API_TOKEN }}
-        workflow: build.yml
-        workflow_conclusion: success
         name: validation-env
-        repo: cepgen/cepgen
+        repository: cepgen/cepgen
+        github-token: ${{ secrets.GH_API_TOKEN }}
 
     - name: 'CepGen uncompress'
       run: |
