@@ -61,6 +61,23 @@ Two additional add-ons were introduced in version 1.4.0 for the modelling of the
 - `CepGenGammaUPC`, for the [gamma-UPC](https://www.lpthe.jussieu.fr/~hshao/gammaupc.html) photon fluxes and [survival factors](/survival-factors.md),
 - `CepGenTMDlib`, for all transverse momentum-dependent parton densities collected in [TMDlib](https://tmdlib.hepforge.org/).
 
+## Binary packages
+
+```{versionadded} 1.4.0
+```
+
+For the most common platforms, pre-compiled packages are built for each new release, and may be found among the assets listed in [its page](https://github.com/cepgen/cepgen/releases).
+The core library and the processes definitions are provided in the base `cepgen` package, while the development headers and a few add-ons are shipped separately:
+
+| Platform                  | Format   | Development headers | Add-ons                                                            |
+| ------------------------- | -------- | ------------------- | ------------------------------------------------------------------ |
+| RHEL/Fedora/CentOS        | `.rpm`   | `cepgen-devel`      | `cepgen-hepmc3`, `cepgen-lhapdf`, `cepgen-pythia8`, `cepgen-root`  |
+| Debian/Ubuntu             | `.deb`   | `cepgen-dev`        | `cepgen-hepmc3`                                                    |
+| macOS                     | Homebrew | -                   | `cepgen-hepmc3`, `cepgen-lhapdf`, `cepgen-pythia8`, `cepgen-root`  |
+
+All add-ons installed this way are automatically loaded into the runtime environment, without any further configuration.
+If an add-on you need is not part of this list, please follow the procedure below to build CepGen from its sources.
+
 ## CepGen installation
 
 Start by downloading the latest release in the bucket list of [releases](https://github.com/cepgen/cepgen/releases).
