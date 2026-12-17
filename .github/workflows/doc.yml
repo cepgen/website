@@ -79,7 +79,7 @@ jobs:
     - name: 'Generate cepgen documentation'
       working-directory: /Documentation/build
       run: |
-        ${{ env.CEPGEN_PATH }}/bin/cepgenDescribeModules -D "ctml<{useBS:on,pageTitle:,showGit:off,bare:on}" -o /Documentation/.raw_modules.html
+        ${{ env.CEPGEN_PATH }}/bin/cepgenDescribeModules -D "ctml<{useBS:on,pageTitle:'',showGit:off,bare:on}" -o /Documentation/.raw_modules.html
         cmake --build /Documentation/build
 
     - name: 'Upload Sphinx/Doxygen website'
