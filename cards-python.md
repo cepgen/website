@@ -17,7 +17,17 @@ When parsed by one of the CepGen executables, all paths required for this import
 To use it from a standalone Python shell, you may have to override the Python search path to let it know about the CepGen path too:
 
 ```bash
-export PYTHONPATH=$CEPGEN_PATH:$PYTHONPATH
+export PYTHONPATH=/path/to/install/share/CepGen/python:/path/to/install/share/CepGen/python_modules:$PYTHONPATH
+```
+
+In case of failure, it might be useful to ensure the `CEPGEN_PATH` environment variable is well set to your CepGen sources path.
+This latter is not required if you installed CepGen through pre-compiled packages.
+
+Beside the `Config` directory, hosting the base definitions, a Python counterpart of all modules found at compilation time is automatically generated with their default parameters values.
+These are sorted by category (`Processes`, `Integrators`, `EventModifiers`, `OutputModules`, `StructureFunctions`, `FormFactors`, ...), and can be imported in your steering card, e.g. for the `Vegas` integrator:
+
+```python
+from Integrators.vegas_cfi import vegas
 ```
 
 Once all set, you will have access to the two types described above: `Module`, and `Parameters`.
@@ -62,16 +72,16 @@ To import one of these modules in your steering card, we advise you to load it i
 For instance, to import (and steer) the Vegas algorithm:
 
 ```python
-from Config.Integration.vegas_cfi import vegas as _integ
+from Integrators.vegas_cfi import vegas as _integ
 # ...
 integrator = _integ.clone(
     iterations = 5,
-    verbose = 0,
+    verbosity = 0,
     # ...
 )
 ```
 
-But you can also define the module directly (instead of the Python-steered configuration loaded through the `import` method above, the [default module parameters](/raw-modules.md#integr) will be loaded instead)
+But you can also define the module directly (instead of the Python-steered configuration loaded through the `import` method above, the [default module parameters](/raw-modules.md#integr) will be loaded instead).
 
 ## `generator` module block
 
@@ -87,7 +97,8 @@ This {cepgen}`collection of parameters <python::Config::generator_cfi::generator
 - `numEvents`: number of events to generate in this run
 - `numPoints`: number of points to generate in integration time
 - `printEvery`: period at which the event content will be dump in the terminal when generating events
-- `numThreads`: number of threads to use to generate events (in CepGen multithread mode)
+- `numThreads`: number of threads to use to generate events (see [here](/usage.md#events-generation) for more details)
+- `worker`: events generation algorithm, to be chosen from [this list](/raw-modules.md#evtgen)
 
 ## `eventSequence` sequence block
 
@@ -144,24 +155,26 @@ See the list of processes section of the left hand side menu to find your model 
 
 ### `process.inKinematics` parameters block
 
-A `pz` Python pair (or list) of floating point numbers allows to specify the two incoming protons’ longitudinal momentum (in GeV).
-The `cmEnergy` keyword can also be used to define directly the centre of mass energy $\sqrt{s}$ of the two incoming beams for symmetric, head-on collisions.
+A `pz` Python pair (or list) of floating point numbers allows to specify the two incoming beam particles’ longitudinal momentum (in GeV, and per nucleon for heavy ions).
+The `sqrtS` (or, equivalently, `cmEnergy`) keyword can also be used to define directly the centre of mass energy $\sqrt{s}$ of the two incoming beams for symmetric, head-on collisions.
 In that latter case, $p _ {z,1-2} = \pm \sqrt{s}/2$.
 
 Equivalently, a `pdgIds` pair/list of [integer-type PDG identifiers](http://pdg.lbl.gov/2007/reviews/montecarlorpp.pdf) (complete list handled {ref}`here <pdg-block>`) may be used to control beam particles type.
-A default `pdgIds = (2212, 2212)` initial state, or equivalently `(PDG.proton, PDG.proton)`, is used.
-
-````{toggle}
-```{doxygenclass} python::Config::StructureFunctions_cff::StructureFunctions
-:members:
-:undoc-members:
-```
-````
+For instance, a proton-proton initial state is defined as `pdgIds = (2212, 2212)`, or equivalently `(PDG.proton, PDG.proton)`.
+We advise you to always specify this attribute, as the mass and form factors of the beam particles depend on it.
 
 The `structureFunctions` attribute specifies the $F _ {2/L}(\xbj,Q^2)$ structure function to use in the parameterisation of the incoming photon fluxes.
-The name of the structure functions set (see [the complete list here](/structure-functions.md)) has to be prepended by `StructureFunctions`
+The name of the structure functions set (see [the complete list here](/structure-functions.md)), starting with a lower case letter, has to be prepended by `StructureFunctions`.
 
-For instance, the *Suri-Yennie* set may either be selected through the `StructureFunctions.SuriYennie` enum value, or its numeric code `11`.
+For instance, the *Suri-Yennie* set may either be selected through the `cepgen.StructureFunctions.suriYennie` object, or its name, `cepgen.Module('SuriYennie')`.
+
+```{important}
+In older versions of CepGen, this set was a collection of enumerated values, starting with an upper case letter (e.g. `StructureFunctions.SuriYennie`).
+Please update your scripts accordingly.
+```
+
+Similarly, the `formFactors` attribute specifies the pair of [elastic form factors](/raw-modules.md#formfac) to use for the two beams, and `partonFluxes` the pair of [parton fluxes](/processes.md#factorised-processes) for all factorised processes.
+The `Config.ktFluxes_cff` and `Config.collinearFluxes_cff` fragments are collecting the most common definitions of the latter.
 
 ### `process.outKinematics` parameters block
 

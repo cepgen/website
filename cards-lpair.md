@@ -31,6 +31,7 @@ All keys currently handled by this parser are listed below, along with their def
 - `INP2|INPE`: Second incoming particle’s momentum, in GeV
 - `PMOD` (default: `2` = elastic): First incoming particle’s remnant mode or [structure functions modelling](/structure-functions.md)
 - `EMOD` (default: `2` = elastic): Second incoming particle’s remnant mode or [structure functions modelling](/structure-functions.md)
+- `FFAC`: Elastic [form factors modelling](/raw-modules.md#formfac) for the incoming beams
 - `Q2MN`&`Q2MX` (default: `0.0` → `1D5`): Q² range for the exchanged parton, in GeV²
 
 ### Central system
