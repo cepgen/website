@@ -9,7 +9,8 @@ CepGen was designed to require only a limited set of external dependencies for i
 
 Among the mandatory dependencies,
 
-- [CMake](https://cmake.org/) for the management of the build process,
+- [CMake](https://cmake.org/) version 3.20 or above, for the management of the build process,
+- a C++17-compliant compiler, along with a Fortran one (e.g. `g++` and `gfortran`),
 - [GSL](https://www.gnu.org/software/gsl/), for the integrators definition and general utilitaries.
   A version greater than or equal to `2.1` is recommended for the bilinear spline interpolation capability.
   This latter is used in e.g. the MSTW structure functions and KMR $\kt$-factorised gluon flux definitions.
@@ -22,7 +23,7 @@ For Debian/Ubuntu, use the following
 ```sh
 sudo apt-get install cmake
 sudo apt-get install g++ gfortran
-sudo apt-get install libgsl2 libgsl-dev
+sudo apt-get install libgsl-dev
 ```
 
 For RHEL/Fedora/CentOS, use the following
@@ -37,13 +38,15 @@ It can further be extended through a set of add-ons loaded through shared librar
 
 For instance, it is highly recommended to install the following dependencies to ease your first steps:
 
-- `CepGenPython`: complex Python version 2 or 3 steering cards parsing ; it requires the `python-devel` or `libpython-dev` development headers to be built,
+- `CepGenPython`: complex Python 3 steering cards parsing ; it requires the `python3-devel` or `python3-dev` development headers to be built.
+  If [pybind11](https://pybind11.readthedocs.io) is also found on your system, the [`pycepgen`](/usage.md#pycepgen) Python module will be built along,
 - `CepGenLHAPDF` with [LHAPDF](https://lhapdf.hepforge.org/) version 5 or above, for definition of partonic-level nucleon structure functions, and its $\alpha_S(Q)$ strong coupling constant evolution algorithm.
 
 A set of add-ons specifically designed to ease your workflow when generating and storing events is also provided, given the following libraries are available on your system:
 
 - `CepGenPythia8`: [Pythia](https://pythia.org) version 8.1 or above, for the various particles decays and excited proton fragmentation, but also the LHEF event format generation,
 - `CepGenPythia6`: [Pythia](https://pythia.org/pythia6) version 6, for the legacy steering of particles decays and excited proton fragmentation,
+- `CepGenHerwig6` and `CepGenSherpa` for the [Herwig](https://herwig.hepforge.org/) version 6, and [Sherpa](https://sherpa-team.gitlab.io/) version 3 or above, alternative modellings of this latter,
 - `CepGenHepMC2` and `CepGenHepMC3` for the [HepMC](https://hepmc.web.cern.ch/hepmc/) version ≥ 2, to handle its various ASCII output formats,
 
   ```{note}
@@ -51,7 +54,12 @@ A set of add-ons specifically designed to ease your workflow when generating and
   If not present, this latter format can be handled through the Pythia 8 interface instead.
   ```
 
-- `CepGenROOT`: for the [ROOT](https://root.cern.ch/) ntuples building/histogramming/plotting capabilities widely used in HEP.
+- `CepGenRoot`: for the [ROOT](https://root.cern.ch/) ntuples building/histogramming/plotting capabilities widely used in HEP.
+
+Two additional add-ons were introduced in version 1.4.0 for the modelling of the parton emission from the beam particles:
+
+- `CepGenGammaUPC`, for the [gamma-UPC](https://www.lpthe.jussieu.fr/~hshao/gammaupc.html) photon fluxes and [survival factors](/survival-factors.md),
+- `CepGenTMDlib`, for all transverse momentum-dependent parton densities collected in [TMDlib](https://tmdlib.hepforge.org/).
 
 ## CepGen installation
 
@@ -85,8 +93,12 @@ ninja install
 ```{note}
 As documented [elsewhere](https://cmake.org/cmake/help/latest/variable/CMAKE_INSTALL_PREFIX.html), the `CMAKE_INSTALL_PREFIX` CMake directive allows to specify manually the installation path for the full (libraries + headers) products.
 
-Typically, all CepGen headers (resp. libraries) will be installed in the `/path/to/install/include` (resp. `/path/to/install/lib` or `/path/to/install/lib64`) directories, with a few external dependencies (e.g. PDG catalogue, interpolation grids) in the `/path/to/install/share/CepGen` directory.
-Additionally, a `FindCepGen.cmake` directive is automatically generated in the `/path/to/install/cmake` folder to ease its linking to external libraries/user code.
+Typically, all CepGen headers (resp. libraries) will be installed in the `/path/to/install/include` (resp. `/path/to/install/lib` or `/path/to/install/lib64`) directories, with a few external dependencies (e.g. PDG catalogue, interpolation grids, Python configuration files) in the `/path/to/install/share/CepGen` directory.
+Additionally, a `FindCepGen.cmake` directive is automatically generated in the `/path/to/install/share/cmake` folder to ease its linking to external libraries/user code.
+
+If this path is not part of the standard directories scanned by your system, you may have to let the dynamic linker know about it, e.g. with
+
+`export LD_LIBRARY_PATH=/path/to/install/lib:$LD_LIBRARY_PATH`
 ```
 
 This compilation will build a collection of required sub-libraries to be linked against any executable built on top of CepGen.:
@@ -95,12 +107,18 @@ This compilation will build a collection of required sub-libraries to be linked 
 - `libCepGenProcesses` contains all processes definitions and implementations.
 
 In addition, upon their availability on your system at compilation time, the collection of `libCepGenXXX` add-ons described above will be generated for your convenience.
+All add-ons are searched for by default.
+The build can be restricted to a subset of them with the `CEPGEN_ADDONS` variable, i.e. a semicolon-separated list of directories found in [`addons/`](https://github.com/cepgen/cepgen/tree/main/addons):
+
+```sh
+cmake -DCEPGEN_ADDONS="PythonWrapper;LHAPDFWrapper" /path/to/cepgen/sources/
+```
 
 As described [here](/usage.md), several test executables can be linked against the CepGen libraries.
 
 ```{note}
-You may build these executables using the `CMAKE_BUILD_TESTS=1` configuration flag when running your CMake generation command.
-All compiled executable will then be located either in the `test/` directory of your build environment, for the general-purpose tests, or directly in the `CepGenXXX/` folder in your build environment for the add-ons-specific tests.
+You may build these executables using the `-DCMAKE_BUILD_TESTS=ON` configuration flag when running your CMake generation command.
+All compiled executable will then be located either in the `test/` directory of your build environment, for the general-purpose tests, or directly in the `addons/XXXWrapper/` folder in your build environment for the add-ons-specific tests.
 
 These tests can all be triggered using e.g. the [CTest](https://cmake.org/cmake/help/latest/manual/ctest.1.html) suite of CMake, running `ctest`.
 ```
