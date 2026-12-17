@@ -46,8 +46,9 @@ The implementations of event accessors can be classified into three categories: 
 
 ### Event importer
 
-This category was introduced in CepGen [version `1.2.0`](/changelog.md#release-1-2-0), and allows to load {cepgen}`cepgen::Event` objects from an external source.
-It can be useful when, for instance, CepGen is used as an interface to several modification algorithms (as described below), or to convert a dataset between two event formats.
+This category was introduced in CepGen [version `1.2.0`](/changelog.md), and allows to load {cepgen}`cepgen::Event` objects from an external source.
+It can be useful when, for instance, CepGen is used as an interface to several modification algorithms (as described below), or to convert a dataset between two event formats (see e.g. the `cepgenEventConverter` [utility](/usage.md)).
+A full list of the importers and their parameters can be found [here](/raw-modules.md#evtimp).
 
 ````{toggle}
 ```{doxygenclass} cepgen::EventImporter
