@@ -151,36 +151,98 @@ The inelastic contribution further requires both the diffractive state four-mome
 
 with $\xbj = {Q^2}/({Q^2+M_X^2-m_p^2})$ the Bjorken scaling variable.
 
+[All unintegrated fluxes](/raw-modules.md#ktflux) are steered through the same `partonFluxes` attribute as in the collinear case.
+Whenever unspecified, a default modelling is chosen according to the type of beam particle (proton, lepton, or heavy ion), and the kinematics regime requested.
+
+As from version 1.4.0, the `CepGenTMDlib` add-on also provides the `tmd` flux, interfacing all transverse momentum-dependent parton densities collected in [TMDlib](https://tmdlib.hepforge.org/).
+As these are already integrated over the remnants' states, the diffractive mass $M_X$ is not part of the phase space integrated by the process in that case.
+
 ### Implementations
 
 #### $\ggff$ process
 
 The photon transverse momentum-dependant description of this process was previously developed in `PPtoLL`, and described in {cite}`daSilveira:2014jla`.
-Since it now also supports the quark-antiquark production (thus all charged fermions), it is defined as the {cepgen}`PPtoFF` process in CepGen.
+Since it now also supports the quark-antiquark production (thus all charged fermions), it is defined as the [`pptoff`](/raw-modules.md#procpptoff) process in CepGen, implemented in the [`PhotonPhoton2FF`](https://github.com/cepgen/cepgen/blob/main/CepGenProcesses/PhotonPhoton2FF.cpp) object.
 
 ##### Process-specific options
 
-- `method` (integer): switch between the two matrix element definitions:
+- `method` (integer): switch between the three matrix element definitions:
     - `0`: on-shell amplitude,
-    - `1`: off-shell amplitude.
+    - `1`: off-shell amplitude (default value, only defined for $\kt$-factorised partons),
+    - `2`: [helicity amplitudes](#helicity-amplitudes).
 - `pair` (integer/PDG): PDG identifier of the fermion pair to be produced in the final state. It can take the following values:
     - `PDG.electron := 11`: $e^+e^-$ pair production
     - `PDG.muon := 13`: $\mu^+\mu^-$ pair production
     - `PDG.tau := 15`: $\tau^+\tau^-$ pair production
     - `PDG.down`, `PDG.up`, `PDG.strange`, `PDG.charm`, `PDG.bottom`, `PDG.top` (or equivalently `1-6`): quark pair production.
 
+  Any other charged fermion [registered in the PDG library](/cards-python.md#pdg-block) may also be used, e.g. for the [production of a chargino pair](https://github.com/cepgen/cepgen/blob/main/Cards/pptocharginos_cfg.py).
+
+##### Process-specific options
+
+- `method` (integer): as for the $\ggff$ process described above ;
+- `pair` (integer/PDG): PDG identifier of the scalar pair to be produced in the final state.
+
 #### $\ggww$ process
 
-The two-photon production of gauge boson pairs process, i.e. $pp \rightarrow p^{(\ast)}(\ggww)p^{(\ast)}$, is implemented through the {cepgen}`PPtoWW` process object, featuring the on-shell and off-shell matrix elements reviewed in {cite}`Luszczak:2018ntp`.
+The two-photon production of gauge boson pairs process, i.e. $pp \rightarrow p^{(\ast)}(\ggww)p^{(\ast)}$, is implemented as the [`pptoww`](/raw-modules.md#procpptoww) process, in the [`PhotonPhoton2WW`](https://github.com/cepgen/cepgen/blob/main/CepGenProcesses/PhotonPhoton2WW.cpp) object, featuring the on-shell and off-shell matrix elements reviewed in {cite}`Luszczak:2018ntp`.
 
 ##### Process-specific options
 
 - `method` (integer): switch between the two matrix element definitions:
     - `0`: on-shell amplitude {cite}`Denner:1995jv`,
-    - `1`: off-shell amplitude {cite}`Nachtmann:2005en,Nachtmann:2005ep`.
+    - `2`: off-shell amplitude {cite}`Nachtmann:2005en,Nachtmann:2005ep`, computed from the [helicity amplitudes](#helicity-amplitudes) (default value).
+- `model` ({cepgen}`cepgen::ParametersList`): helicity amplitudes modelling to be used, only for the latter method (default is `standardModel`) ;
 - `polarisationStates` (int): switch between all combinations of polarisation states to be included in the matrix element. It can take the following values:
     - `0`: all contributions,
     - `1`: longitudinal-longitudinal,
     - `2`: longitudinal-transverse,
     - `3`: transverse-longitudinal,
     - `4`: transverse-transverse.
+
+  Alternatively, a parameters block may be used to specify the list of polarisations (`-1`, `0`, and `1`) for each of the two bosons, through its `W1` and `W2` attributes.
+
+```{important}
+Prior to version 1.4.0, the off-shell amplitude was selected with `method = 1`.
+This value is still properly parsed for legacy configurations, but we encourage you to update your scripts accordingly.
+```
+
+(helicity-amplitudes)=
+
+### Helicity amplitudes
+
+```{versionadded} 1.4.0
+```
+
+All factorised two-photon processes listed above can compute their central matrix element from a set of helicity amplitudes, when selecting `method = 2`.
+The modelling is then chosen through the `model` attribute of the `processParameters` block.
+The following ones are currently handled:
+
+- `fermionQED`, and `scalarQED` for the QED production of a pair of charged fermions, or scalars ;
+- `standardModel` for the tree-level $\ggww$ production ;
+- `W`, `Wbar`, `PhiW`, `PhiWbar`, `PhiB`, `PhiBbar`, `WB`, and `WbarB` for the anomalous $\ggww$ couplings described in {cite}`Nachtmann:2005en,Nachtmann:2005ep` ;
+- `dim6EFTww`, and `dim6EFTzz` for the dimension-6 anomalous quartic gauge couplings.
+
+For the latter two, the couplings $a_0^{W/Z}/\Lambda^2$ and $a_C^{W/Z}/\Lambda^2$ (in GeV¯²) are respectively steered through the `a0w`/`a0z`, and `acw`/`acz` parameters.
+In the $W^+W^-$ case, the `includeSM` boolean allows to switch on or off the standard model contribution, and its interference with the anomalous one.
+
+Additionally, a `formFactor` can be specified to tame the growth of the anomalous amplitudes with the two-photon mass $W$. Two modellings are provided:
+
+- `dipole`, for a $a\to a/(1+W^2/\Lambda_{\rm cutoff}^2)^n$ scaling, with $\Lambda_{\rm cutoff}$ and $n$ the `scale` (in GeV) and `exponent` parameters ;
+- `sharp`, for a simple cut-off at $W$ = `scale`.
+
+For instance, to study the effect of a single $a_0^W$ coupling with a 500 GeV cut-off scale:
+
+```python
+processParameters = cepgen.Parameters(
+    mode = cepgen.ProcessMode.ElasticElastic,
+    method = 2,
+    model = cepgen.Module('dim6EFTww',
+        a0w = 1.e-6,
+        formFactor = cepgen.Module('dipole', scale = 500., exponent = 2.),
+        includeSM = True,
+    ),
+)
+```
+
+Two full steering cards are provided for the [$W^+W^-$](https://github.com/cepgen/cepgen/blob/main/Cards/pptoww_eft_cfg.py), and [$ZZ$](https://github.com/cepgen/cepgen/blob/main/Cards/pptozz_eft_cfg.py) cases.
