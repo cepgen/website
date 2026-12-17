@@ -1,11 +1,11 @@
 # Python configurations
 
-The default steering format for CepGen is Python (2/3) configuration files.
+The default steering format for CepGen is Python 3 configuration files.
 
 Thanks to the huge modularity Python allows (e.g. through `import` statements, dynamic typing, and large choice of widely-used modules), the configuration overhead is largely reduced, allowing the user to concentrate on the physics process definition.
 
 The steering capability, and deployment of all overhead scripts relies on the `CepGenPython` add-ons library.
-This latter obviously relies on the Python C API presence (`python-devel` or `python-dev` packages on RPM/DEB managers respectively) on the machine at compile or installation time.
+This latter obviously relies on the Python C API presence (`python3-devel` or `python3-dev` packages on RPM/DEB managers respectively) on the machine at compile or installation time.
 
 Two core object types (both inheriting from Python’s `dict` containers) are imported in the scripting scope through the general statement:
 
@@ -13,9 +13,8 @@ Two core object types (both inheriting from Python’s `dict` containers) are im
 import Config.Core as cepgen
 ```
 
-To ensure your environment is ready for this import, just open a Python shell and type the line above.
-In case of failure, it might be useful to ensure the `CEPGEN_PATH` environment variable is well set to your CepGen sources path (or to `/usr/local` if you installed CepGen through pre-compiled packages).
-You may also override the Python search path to let it know about the CepGen path too:
+When parsed by one of the CepGen executables, all paths required for this import are automatically set.
+To use it from a standalone Python shell, you may have to override the Python search path to let it know about the CepGen path too:
 
 ```bash
 export PYTHONPATH=$CEPGEN_PATH:$PYTHONPATH
@@ -37,7 +36,7 @@ It allows to define an ordered chain of modules to launch, for instance to modif
 In [this page](/python-containers.md), one can see an illustrated example of this `Module`/`Parameters`/`dict` and `Sequence`/`list` relations.
 
 Several blocks are required to be defined in a CepGen steering card.
-In the following sections, you may find a nonexhaustive (and evolving) list of such attributes.
+In the following sections, you may find a non-exhaustive (and evolving) list of such attributes.
 
 ## `integrator` module block
 
@@ -55,13 +54,7 @@ Since then, several add-ons were introduced, to quote a few:
 - an interface to `ROOT`'s [ROOT::Math::IntegratorOneDim](https://root.cern.ch/doc/master/classROOT_1_1Math_1_1IntegratorOneDim.html) and [ROOT::Math::IntegratorMultiDim](https://root.cern.ch/doc/master/classROOT_1_1Math_1_1IntegratorMultiDim.html) general purpose MC integrator algorithms, and the more specific interface to the [TFoam](https://root.cern.ch/doc/master/classTFoam.html) implementation of the FOAM algorithm {cite:p}`Jadach:2002kn`,
 - the various interfaces to the integrators of the `Cuba` suite: `cuba_vegas`, `cuba_suave`, `cuba_divonne`, and `cuba_cuhre`, as documented in [the official Cuba library documentation from FeynArts](https://feynarts.de/cuba/).
 
-### Integration modules parameters
-
-````{toggle}
-```{doxygennamespace} python::Config::Integration
-:members:
-```
-````
+The default parameters for each of these can be found [here](/raw-modules.md#integr).
 
 ### Usage
 
@@ -189,6 +182,10 @@ The kinematics phase space to be used in the integration and events production c
   ```{versionadded} 0.9.2
   ```
 
+Additionally, the central system as a whole can be constrained with the `invmass` (invariant mass), `ptsum` (transverse momentum), `ptdiff`, `dphi`, and `rapiditydiff` (differences in transverse momentum, azimuthal angle, and rapidity between its two particles) ranges.
+
+(process-parameters)=
+
 ### `process.processParameters` parameters block
 
 This block is a generic placeholder for all process-dependent parameters.
@@ -199,18 +196,20 @@ The usual basic parameter for this block is the process mode, which tells about 
 :undoc-members:
 ```
 
+A [gap survival factor](/survival-factors.md) can also be specified in this block for all processes, through its `survivalFactor` attribute.
+
 See the description page of each process to get a list of supported parameters to include in this collection.
 
 ## `output` module/sequence block
 
-Like the `integrator` block described above, the steering of output module(s) is operated through the import or definition of an `output` module or sequence.
-
+Like the `eventSequence` block described above, the steering of output module(s) is operated through the definition of an `output` sequence of modules.
+Even for one single module, this latter has to be enclosed in a `cepgen.Sequence` object.
 
 (configuration-card-example-python)=
 
 ## Configuration card example
 
-The generation of 100k single-dissociative $\gg{\mu^+\mu^-}$ events at 13 TeV with the [LPAIR matrix element](/processes-lpair.md) implementation with the following phase space cuts:
+The generation of 100k single-dissociative $\gg{\mu^+\mu^-}$ events at 13 TeV with the [LPAIR matrix element](/processes.md#lpair) implementation with the following phase space cuts:
 
 - $\pt(\mu^\pm)>$ 25 GeV, $\lvert\eta(\mu^\pm)\rvert< $ 2.5
 - 1.07 \$\< M_X \<\$ 1000 GeV
@@ -219,8 +218,7 @@ can be steered using the following card:
 
 ```python
 import Config.Core as cepgen
-from Config.Integration.vegas_cff import integrator
-from Config.generator_cff import generator as gentmpl
+from Config.generator_cfi import generator as gentmpl
 from Config.PDG_cfi import PDG
 
 process = cepgen.Module('lpair',
@@ -229,8 +227,9 @@ process = cepgen.Module('lpair',
         pair = PDG.muon, # or, equivalently, 13
     ),
     inKinematics = cepgen.Parameters(
-        pz = (6500., 6500.), # or cmEnergy = 13.e3,
-        structureFunctions = cepgen.StructureFunctions.SuriYennie,
+        pdgIds = (PDG.proton, PDG.proton),
+        pz = (6500., 6500.), # or sqrtS = 13.e3,
+        structureFunctions = cepgen.StructureFunctions.suriYennie,
     ),
     outKinematics = cepgen.Parameters(
         pt = (25., ),
@@ -241,12 +240,12 @@ process = cepgen.Module('lpair',
 )
 
 generator = gentmpl.clone(
-    numEvents = 1e5,
+    numEvents = 100000,
 )
 
-output = cepgen.Module('lhef',
-    filename = 'lpair-example.lhef',
+output = cepgen.Sequence(
+    cepgen.Module('lhef', filename = 'lpair-example.lhef'),
 )
 ```
 
-This configuration is equivalent to the *LPAIR card* shown [here](/cards-lpair.md#configuration-card-example).
+This configuration is equivalent to the *LPAIR card* shown [here](/cards-lpair.md#configuration-card-example-lpair).

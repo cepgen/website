@@ -8,6 +8,7 @@ All keys currently handled by this parser are listed below, along with their def
 - `PROC`: Process to generate (complete list [here](/raw-modules.md#proc))
 - `MODE` (default: `1` = elastic-elastic): Subprocess’ mode
 - `NGEN` (default: `0`): Number of unweighted events to generate
+- `NTHR` (default: `1`): Number of threads to use for the events generation
 - `NTRT` (default: `1`): Flag to specify if the integrant is required to be smoothed
 - `DEBG` (default: `2` = warning): Debugging verbosity
 
@@ -26,8 +27,8 @@ All keys currently handled by this parser are listed below, along with their def
 
 ### Incoming state
 
-- `IN1P|INPP` (default: `6500.0`): First incoming particle’s momentum, in GeV
-- `IN2P|INPE` (default: `6500.0`): Second incoming particle’s momentum, in GeV
+- `INP1|INPP`: First incoming particle’s momentum, in GeV
+- `INP2|INPE`: Second incoming particle’s momentum, in GeV
 - `PMOD` (default: `2` = elastic): First incoming particle’s remnant mode or [structure functions modelling](/structure-functions.md)
 - `EMOD` (default: `2` = elastic): Second incoming particle’s remnant mode or [structure functions modelling](/structure-functions.md)
 - `Q2MN`&`Q2MX` (default: `0.0` → `1D5`): Q² range for the exchanged parton, in GeV²
@@ -43,7 +44,7 @@ All keys currently handled by this parser are listed below, along with their def
 
 ### Outgoing protons / remnants
 
-- `HADR`: Hadronisation algorithm
+- `HADR` (or `EVMD`): Comma-separated list of hadronisation/[event modification algorithms](/event-modifiers.md)
 - `MXMN` & `MXMX` (default: `1.07` $=m_p+m _ {\pi^{0}}$ → `320.0`): Invariant mass range of proton remnants, in GeV/c²
 - `XIMN` & `XIMX` (default: `0.0` → `1.0`): Fractional longitudinal momentum loss $\xi = \Delta p/p$
     ```{versionadded} 0.9.2
@@ -53,7 +54,7 @@ All keys currently handled by this parser are listed below, along with their def
 
 ## Configuration card example
 
-The generation of 100k single-dissociative \$\\gg{\\mu^+\\mu^-}\$ events at 13 TeV with the [LPAIR matrix element](/processes-lpair.md) implementation with the following phase space cuts:
+The generation of 100k single-dissociative \$\\gg{\\mu^+\\mu^-}\$ events at 13 TeV with the [LPAIR matrix element](/processes.md#lpair) implementation with the following phase space cuts:
 
 - $\pt(\mu^\pm)>$ 25 GeV, $\lvert\eta(\mu^\pm)\rvert< $ 2.5
 - 1.07 \$\< M_X \<\$ 1000 GeV
@@ -64,9 +65,9 @@ can be steered using the following card:
 PROC lpair
 MODE 3      ! inelastic-elastic
 PAIR 13     ! muons
-IN1P 6500.
-IN2P 6500.
-PMOD 11     ! Suri-Yennie
+INP1 6500.
+INP2 6500.
+PMOD SuriYennie
 PTCT 25.
 ETMN -2.5
 ETMX 2.5
@@ -78,4 +79,4 @@ OUTP lhef
 OUTF lpair-example.lhe
 ```
 
-This configuration is equivalent to the *Python card* shown [here](/cards-python.md#configuration-card-example).
+This configuration is equivalent to the *Python card* shown [here](/cards-python.md#configuration-card-example-python).
