@@ -16,6 +16,7 @@ Detailed description
 ```{doxygenclass} cepgen::EventModifier
 :members:
 :no-link:
+```
 ````
 
 As for all named modules, an automatically generated list of the algorithms interfaces and their steering parameters can be found [here](/raw-modules.md#evtmod).

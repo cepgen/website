@@ -6,3 +6,4 @@ If you spot an article/reference missing, do not hesitate to [open a ticket](htt
 ```{bibliography}  _static/bibliography.bib
 :cited:
 :style: alpha
+```

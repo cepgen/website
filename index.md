@@ -13,7 +13,7 @@ A reference manual describing all objects and their relationships can be found [
 
 Please use the reference {cite:p}`Forthomme:2018ecc` for citation:
 
-> [Comput. Phys. Commun. 271 (2022) 108225](https://doi.org/10.1016/j.cpc.2021.108225). [arXiv:1807.06059 \[hep-ph\]](https://arxiv.org/abs/1808.06059).
+> [Comput. Phys. Commun. 271 (2022) 108225](https://doi.org/10.1016/j.cpc.2021.108225). [arXiv:1808.06059 \[hep-ph\]](https://arxiv.org/abs/1808.06059).
 
 This page is constantly evolving, but do not hesitate to contact us through the project’s [GitHub issues page](https://github.com/cepgen/cepgen/issues).
 

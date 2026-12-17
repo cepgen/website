@@ -11,7 +11,7 @@ find_package(CepGen REQUIRED)
 set(CEPGEN_VERSION "${CepGen_VERSION}")
 string(TIMESTAMP CURRENT_YEAR "%Y")
 set(SPHINX_OUTPUT_DIR ${CMAKE_CURRENT_BINARY_DIR}/output)
-file(GLOB_RECURSE cepgen_sources ${CepGen_INCLUDE_DIRS}/*.h ${CEPGEN_PATH}/python/*.py)
+file(GLOB_RECURSE cepgen_sources ${CepGen_INCLUDE_DIRS}/*.h ${CEPGEN_PATH}/python/*.py ${CEPGEN_PATH}/share/CepGen/python/*.py)
 
 # Doxygen build
 set(DOXYGEN_INPUT_DIR "${CMAKE_CURRENT_SOURCE_DIR}/Doxygen_index.md \\
@@ -22,7 +22,9 @@ set(DOXYGEN_INPUT_DIR "${CMAKE_CURRENT_SOURCE_DIR}/Doxygen_index.md \\
                        ${CEPGEN_PATH}/../addons \\
                        ${CEPGEN_PATH}/include \\
                        ${CEPGEN_PATH}/python \\
-                       ${CEPGEN_PATH}/python_modules")
+                       ${CEPGEN_PATH}/python_modules \\
+                       ${CEPGEN_PATH}/share/CepGen/python \\
+                       ${CEPGEN_PATH}/share/CepGen/python_modules")
 set(DOXYGEN_OUTPUT_DIR ${SPHINX_OUTPUT_DIR}/docs)
 set(DOXYGEN_XML_DIR ${CMAKE_CURRENT_BINARY_DIR}/xml)
 set(DOXYGEN_INDEX_FILE ${DOXYGEN_XML_DIR}/index.xml)
