@@ -178,6 +178,34 @@ Since it now also supports the quark-antiquark production (thus all charged ferm
 
   Any other charged fermion [registered in the PDG library](/cards-python.md#pdg-block) may also be used, e.g. for the [production of a chargino pair](https://github.com/cepgen/cepgen/blob/main/Cards/pptocharginos_cfg.py).
 
+#### $\gg{S^+S^-}$ process
+
+```{versionadded} 1.4.0
+```
+
+The two-photon production of a pair of charged scalars, e.g. the sleptons expected in supersymmetric extensions of the standard model, is implemented as the [`pptoss`](/raw-modules.md#procpptoss) process, in the [`PhotonPhoton2SS`](https://github.com/cepgen/cepgen/blob/main/CepGenProcesses/PhotonPhoton2SS.cpp) object.
+
+The scalar particle has to be charged, massive, and [registered in the PDG library](/cards-python.md#pdg-block), for instance:
+
+```python
+import Config.Core as cepgen
+import Config.ktProcess_cfi as kt
+from Config.PDG_cfi import PDG, registerParticle
+
+registerParticle(2000013, 'smuon_R', mass=100., charge=1., colour=0, spin=0.)
+
+process = kt.process.clone('pptoss',
+    processParameters = cepgen.Parameters(
+        mode = cepgen.ProcessMode.ElasticElastic,
+        pair = PDG.smuon_R,
+    ),
+    inKinematics = cepgen.Parameters(
+        pdgIds = (PDG.proton, PDG.proton),
+        sqrtS = 14.e3,
+    ),
+)
+```
+
 ##### Process-specific options
 
 - `method` (integer): as for the $\ggff$ process described above ;
@@ -206,6 +234,18 @@ The two-photon production of gauge boson pairs process, i.e. $pp \rightarrow p^{
 Prior to version 1.4.0, the off-shell amplitude was selected with `method = 1`.
 This value is still properly parsed for legacy configurations, but we encourage you to update your scripts accordingly.
 ```
+
+#### $\gg{ZZ}$ process
+
+```{versionadded} 1.4.0
+```
+
+As this process is forbidden at tree level in the standard model, the [`pptozz`](/raw-modules.md#procpptozz) process, implemented in the [`PhotonPhoton2ZZ`](https://github.com/cepgen/cepgen/blob/main/CepGenProcesses/PhotonPhoton2ZZ.cpp) object, only accounts for the contribution of anomalous quartic gauge couplings.
+
+##### Process-specific options
+
+- `model` ({cepgen}`cepgen::ParametersList`): helicity amplitudes modelling to be used (default, and only model currently provided, is `dim6EFTzz`) ;
+- `polarisationStates`: as for the $\ggww$ process described above.
 
 (helicity-amplitudes)=
 
