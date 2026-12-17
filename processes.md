@@ -10,6 +10,7 @@ For instance, in [the description of all process parameters](/raw-modules.md#pro
 
 - `alphaEM` ({cepgen}`cepgen::ParametersList`): one of the interpolation modules for the \$Q\$-dependent electromagnetic coupling evolution (see [the list](/raw-modules.md#alphaem)) ;
 - `alphaS` ({cepgen}`cepgen::ParametersList`): one of the interpolation modules for the \$Q\$-dependent strong coupling evolution (see [the list](/raw-modules.md#alphas)) ;
+- `survivalFactor` ({cepgen}`cepgen::ParametersList`): one of the [gap survival factor modellings](/survival-factors.md) to be applied to the matrix element (none by default) ;
 - `hasEvent` (`bool`): does the process also define an event content that can be generated?
 - `kinematics` ({cepgen}`cepgen::ParametersList`): the definition of the phase space to be integrated and for which events will be generated. It is defined in the subsection below ;
 - `randomGenerator` ({cepgen}`cepgen::ParametersList`): the modelling for a (potential) random number generator to be used by the process.

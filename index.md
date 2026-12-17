@@ -57,6 +57,7 @@ processes-devel
 :maxdepth: 1
 
 structure-functions
+survival-factors
 integrators
 random-generators
 MG5_aMC@NLO interface <processes-madgraph>
