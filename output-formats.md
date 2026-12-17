@@ -70,7 +70,10 @@ cepgen.Module('text',
 To quote a few introduced since v1 of CepGen, the following plotters are handled for harvesters:
 
 - `gnuplot`, on systems which handle a working version of the `gnuplot` executable documented [here](http://www.gnuplot.info/), and for which the command line piper works,
-- `matplotlib`, in case the [C++ wrapper](https://matplotlib-cpp.readthedocs.io) of the [matplotlib](https://matplotlib.org/),
+- `matplotlib`, in case the [C++ wrapper](https://matplotlib-cpp.readthedocs.io) of the [matplotlib](https://matplotlib.org/) library is found,
+- `root`, for the [ROOT](https://root.cern.ch/) canvases,
+- `sciplot`, for the [Sciplot](https://sciplot.github.io/) C++ library (as from version 1.3.0),
+- `topdrawer`, for the generation of TopDrawer input files,
 - `text`, for the CepGen-specific terminal-based text histogram drawer, introduced as an overlay of the [GSL histogramming](https://www.gnu.org/software/gsl/doc/html/histogram.html) capability.
 
 For the `eventHarvester` module, the plotter is steered through the `plotter` attribute. The `text` module used in the example above is a shortcut to a harvester combined to the plotter of the same name.
@@ -127,9 +130,13 @@ It may be updated with future derivatives of [the HepMC writer base class](http:
 
 Alternatively, as from this version `3.1.0` of `HepMC`, the following output formats are also handled:
 
-- a `hepevt` ASCII format using the {cepgen}`HepMC3::WriterHEPEVT` handler,
-- a `hepmc_root` format using the {cepgen}`HepMC3::WriterRoot` export module,
-- a `hepmc_root_tree` using the {cepgen}`HepMC3::WriterRootTree` module.
+- a `hepevt` ASCII format using the `HepMC3::WriterHEPEVT` handler,
+- a `hepmc_root` format using the `HepMC3::WriterRoot` export module,
+- a `hepmc_root_tree` using the `HepMC3::WriterRootTree` module.
+
+Compressed versions of the ASCII formats are also provided, depending on the libraries found on your system, through the `hepmc_z`, `hepmc_lzma`, and `hepmc_bz2` modules (and similarly for `hepevt`).
+
+As from version 1.4.0, the weight of each event is also stored by the two HepMC interfaces.
 
 ### `promc`
 
