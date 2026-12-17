@@ -246,3 +246,14 @@ processParameters = cepgen.Parameters(
 ```
 
 Two full steering cards are provided for the [$W^+W^-$](https://github.com/cepgen/cepgen/blob/main/Cards/pptoww_eft_cfg.py), and [$ZZ$](https://github.com/cepgen/cepgen/blob/main/Cards/pptozz_eft_cfg.py) cases.
+
+## Validation
+
+A collection of comparisons between the various implementations of the $\ggll$ process may be found [here](/processes-comparisons.md).
+
+## Other processes
+
+The following processes are developed in separate repositories, and can be loaded at runtime [as any other add-on](/usage.md):
+
+- the [diffractive vector meson production](/processes-diffvm.md), in [CepGenDiffVM](https://github.com/cepgen/CepGenDiffVM) ;
+- any process generated through the [MadGraph5_aMC@NLO interface](/processes-madgraph.md).
