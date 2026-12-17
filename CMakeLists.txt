@@ -55,6 +55,7 @@ configure_file(${SPHINX_SOURCE}/conf.in.py ${SPHINX_OUT} @ONLY)
 message(STATUS "Sphinx found in ${SPHINX_EXECUTABLE}")
 add_custom_target(Sphinx ALL
                   COMMAND ${SPHINX_EXECUTABLE} -b html
+                  -d ${CMAKE_CURRENT_BINARY_DIR}/doctrees  # contains the full configuration: keep it out of the website
                   -Dbreathe_projects.CepGen=${DOXYGEN_XML_DIR}  # tell Breathe where to find the Doxygen output
                   ${SPHINX_SOURCE} ${SPHINX_OUTPUT_DIR}
                   WORKING_DIRECTORY ${CMAKE_CURRENT_BINARY_DIR}

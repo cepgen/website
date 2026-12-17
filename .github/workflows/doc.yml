@@ -9,6 +9,8 @@ env:
 jobs:
   doc:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write  # to update the website-build branch
     container:
       image: 'laufor/ci-images:cepgen-fedora40'
       options: -v ${{ github.workspace }}:/Documentation
@@ -19,14 +21,6 @@ jobs:
         sudo pip install -r requirements.txt
 
     - uses: seanmiddleditch/gha-setup-ninja@master
-
-    - name: 'Install SSH Key'
-      uses: shimataro/ssh-key-action@v2
-      with:
-        key: ${{ secrets.SSH_PRIVATE_KEY }}
-        known_hosts: 'just-a-placeholder-so-we-dont-get-errors'
-    - name: 'Add known hosts'
-      run: mkdir -p ~/.ssh && ssh-keyscan -p 222 -H login.hepforge.org >> ~/.ssh/known_hosts
 
     - name: 'Find the latest successful CepGen build'
       id: cepgen-build
@@ -82,13 +76,25 @@ jobs:
         ${{ env.CEPGEN_PATH }}/bin/cepgenDescribeModules -D "ctml<{useBS:on,pageTitle:'',showGit:off,bare:on}" -o /Documentation/.raw_modules.html
         cmake --build /Documentation/build
 
-    - name: 'Upload Sphinx/Doxygen website'
-      uses: burnett01/rsync-deployments@7.0.0
-      with:
-        switches: -arv --inplace --no-perms --no-owner --no-group -O
-        path: build/output/
-        remote_path: ~/cepgen/public_html/
-        remote_host: login.hepforge.org
-        remote_port: 222
-        remote_user: ${{ secrets.SSH_USER }}
-        remote_key: ${{ secrets.SSH_PRIVATE_KEY }}
+    - name: 'Check that no credentials are part of the website'
+      env:
+        GH_TOKEN: ${{ secrets.GH_API_TOKEN }}
+      run: |
+        if [ -n "${GH_TOKEN}" ] && grep -rqaF -e "${GH_TOKEN}" build/output; then
+          echo "::error::The GitHub API token was found in the generated website, aborting."
+          exit 1
+        fi
+
+    - name: 'Publish the website to the website-build branch'
+      # this branch is regularly fetched from HepForge
+      if: github.ref == 'refs/heads/main'
+      working-directory: build/output
+      env:
+        PUSH_TOKEN: ${{ github.token }}
+      run: |
+        git init -q .
+        git checkout -q --orphan website-build
+        git add -A -f .
+        git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+          commit -q -m "Website built from ${GITHUB_SHA}"
+        git push -q -f "https://x-access-token:${PUSH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" website-build
