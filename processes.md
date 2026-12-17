@@ -37,27 +37,32 @@ Additionally, a few parameters are steered to define the beams and their kinemat
 
 - `pdgIds` (`vector<int>`) for the specification of positive-z and negative-z beam PDG, or HI identifiers. For historical/backward-compatibility reasons, one may also use the following parameters:
     - `beam1id` and `beam2id` for the PDG identifier of positive-z and negative-z (resp.) incoming beams
-    - `beam1A/beam1Z`, and `beam2A/beam2Z` may be used for the atomic/mass numbers of HI beams
+    - `beam1A/beam1Z`, and `beam2A/beam2Z` may be used for the mass/atomic numbers of HI beams
 - `energies` (`vector<double>`) for the specification of positive-z and negative-z beam energies (in GeV)
-- `pz` (`vector<double>`) for the specification of positive-z and negative-z longitudinal beam momenta (in GeV/c)
+- `pz` (`vector<double>`) for the specification of positive-z and negative-z longitudinal beam momenta (in GeV/c). As from version 1.4.0, these are expressed **per nucleon** for HI beams
 
 In the case of symmetric beam particles, the `sqrtS` (`double`) parameter may also be used to directly specify the two-beam centre-of-mass energy (in GeV).
 ```
 ````
+
+(lpair)=
 
 ## LPAIR’s $\ggll$
 
 The $pp \rightarrow p^{(\ast)}(\ggll)p^{(\ast)}$ process was first described and implemented in the early 1990s as a Fortran code: `LPAIR` {cite}`Baranov:1991yq`.
 In CepGen, it can be reached through the [`lpair`](/raw-modules.md#proclpair) process.
 It allows to compute the cross-section and generate events for the $\ggll$ process for ee, ep, and pp collisions.
+All charged fermions may be produced, as from version 1.2.0, and asymmetric beams (e.g. ep, or pPb) are supported since version 1.2.2.
 
 A phenomenological review of both this process and its first implementation in `LPAIR` may be found in {cite}`Vermaseren:1982cz`.
 
-The object is implemented as {cepgen}`LPAIR`, and a list of process-specific steering parameters can be found [here](/raw-modules.md#proclpair).
+The object is implemented as [`LPAIR`](https://github.com/cepgen/cepgen/blob/main/CepGenProcesses/LPAIR.cpp), and a list of process-specific steering parameters can be found [here](/raw-modules.md#proclpair).
+
+(factorised-processes)=
 
 ## Factorised processes
 
-This page describes the different techniques used to simplify the computation of a central exclusive process through the factorisation of its total matrix element into sub-blocks:
+This section describes the different techniques used to simplify the computation of a central exclusive process through the factorisation of its total matrix element into sub-blocks:
 
 - a parton-from-beam particle flux, encompassing all kinematic features of a "physical" emission, possibly leaving the beam particle on-shell (i.e. surviving the emission), or in a diffractive state (possibly dissociating into a hadronic jet) ;
 - a parton-parton matrix element, e.g. a $\gamma\gamma\to X$ process, much easier to compute than the full beam-beam interaction $S$-matrix.
@@ -73,8 +78,48 @@ See [this page](processes-devel.md#c-interface) for a detailed description of th
 
 ### Collinear parton emission
 
-```{warning} Under construction
+In this approximation, the incoming partons do not carry any primordial transverse momentum, and the beam-level cross section is obtained through the convolution of the on-shell $\gamma\gamma\to X$ matrix element with two parton fluxes:
+
+```{math}
+\mathrm d\sigma = \int \mathrm dx_1~f_{\gamma/p}(x_1) \int \mathrm dx_2~f_{\gamma/p}(x_2) ~ \mathrm d\hat\sigma_{\gamma\gamma\to X}(x_1x_2s).
 ```
+
+It can be requested for any factorised process by setting its `partonsGenerator` parameter to `coll` (instead of `kt`, its default value), or its `ktFactorised` boolean to `False` in the Python steering cards.
+The easiest is however to clone the template process provided in the `Config.collinearProcess_cfi` fragment:
+
+```python
+import Config.Core as cepgen
+import Config.collinearProcess_cfi as coll
+from Config.PDG_cfi import PDG
+
+process = coll.process.clone('pptoff',
+    processParameters = cepgen.Parameters(
+        pair = PDG.muon,
+        method = 0,  # on-shell matrix element
+    ),
+    inKinematics = cepgen.Parameters(
+        pdgIds = (PDG.proton, PDG.proton),
+        pz = (6500., 6500.),
+        partonFluxes = (coll.ProtonFlux.PhotonElastic, coll.ProtonFlux.PhotonElastic),
+    ),
+    outKinematics = coll.process.outKinematics.clone(
+        pt = (25.,),
+        eta = (-2.5, 2.5),
+    ),
+)
+```
+
+The two fluxes are steered through the `partonFluxes` attribute of the incoming kinematics block.
+Among [all collinear fluxes handled](/raw-modules.md#collflux), one may quote:
+
+- `EPAFlux`, the equivalent photon approximation, for any of the [form factors modellings](/raw-modules.md#formfac) ;
+- `DreesZeppenfeld`, for the elastic photon emission from a proton ;
+- `KTIntegrated`, for the numerical integration over $\kt$ of any of the unintegrated fluxes described below ;
+- `lhapdf`, `apfel`, and `pythia8`, through their respective add-ons ;
+- `gammaUPC`, for an interface to the single-beam photon flux of [gamma-UPC](https://www.lpthe.jussieu.fr/~hshao/gammaupc.html).
+
+  ```{versionadded} 1.4.0
+  ```
 
 ### $\kt$-factorised processes
 
