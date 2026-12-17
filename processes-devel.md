@@ -146,16 +146,23 @@ Should this maximal value not be sufficient for your implementation purposes, pl
 This block specifies all useful run-level parameters, such as:
 
 - `icontri`, the kinematics mode considered (`1` = elastic, `2-3` = single-dissociative, `4` = double-dissociative),
-- `iflux1`, `iflux2`, the type of $\kt$-dependent flux used to parameterise the incoming partons’ kinematics,
-- `sfmod`, the structure functions modelling used [^f1],
-- `inp1`, `inp2`, the longitudinal beam momenta (in GeV/c).
+- `iflux1`, `iflux2`, the PDG identifier of the two incoming partons,
+- `inp1`, `inp2`, the longitudinal beam momenta (in GeV/c, and per nucleon for heavy ions).
 
 Additionally, for heavy ions initial states, the following parameters are used:
 
 - `a_nuc1`, `a_nuc2`, the mass numbers of positive- and negative-z incoming beam particles,
-- `z_nuc1`, `z_nuc2`, the atomic numbers of positive- and negative-z incoming beam particles,
+- `z_nuc1`, `z_nuc2`, the atomic numbers of positive- and negative-z incoming beam particles.
 
-For increased modularity, a set of process parameters directly parsed from the input cards (see e.g. [the processParameters block](/cards-python.md#process-processparameters-parameters-block)) may also be introduced.
+```fortran
+   common/genparams/icontri,idum1,iflux1,iflux2,
+&     a_nuc1,z_nuc1,a_nuc2,z_nuc2,inp1,inp2
+   integer icontri,idum1,iflux1,iflux2,
+&     a_nuc1,z_nuc1,a_nuc2,z_nuc2
+   double precision inp1,inp2
+```
+
+For increased modularity, a set of process parameters directly parsed from the input cards (see e.g. [the processParameters block](/cards-python.md#process-parameters)) may also be introduced.
 At the Fortran process definition level, all parameters may be accessed through a set of interfacing functions:
 
 ```{doxygenfunction} cepgen_param_int_
@@ -210,7 +217,6 @@ A limited set of pre-registered phase space cuts (one boolean switch, a lower an
 - central system correlations: $\Delta y$.
 
 ```fortran
-   common/constants/am_p,units,pi
    common/kincuts/ipt,iene,ieta,iinvm,iptsum,idely,
 &     pt_min,pt_max,ene_min,ene_max,eta_min,eta_max,
 &     invm_min,invm_max,ptsum_min,ptsum_max,
@@ -225,22 +231,27 @@ Should this collection not be sufficient for your purposes, please contact us.
 
 #### Physics constants
 
-This block introduces all useful and standard physical constants in double precision to help the process definition: \$m_p\$, GeV\${}^2\$/barn, or \$pi\$.
+This block introduces all useful and standard physical constants in double precision to help the process definition: $m_p$, or $\pi$.
 
 ```fortran
-common/constants/am_p,units,pi
-double precision am_p,units,pi
+common/constants/am_p,pi
+double precision am_p,pi
+```
+
+```{important}
+The GeV²/barn conversion factor, formerly stored in the `units` variable, was dropped from this block in version 1.3.0, as it is now accounted for by the base process object.
+If your process defines its own copy of this latter (instead of including `CepGen/Process/Fortran/KTBlocks.inc`), please ensure it is updated accordingly.
 ```
 
 #### Matrix element definition
 
-The core definition of your process is to be implemented within a new `.f` file you will store in the `External/Processes/` directory of your local CepGen install.
+The core definition of your process is to be implemented within a new `.f` file, stored either in the `CepGenProcesses/` directory of the CepGen sources, or in the `src/` directory of [the template repository](https://github.com/cepgen/CepGenFortranProcessExample) quoted above.
 
-Currently, the only following Fortran process is defined: `nucl_to_ff`
+Currently, the only following Fortran process is defined in the core library: [`nucl_to_ff`](https://github.com/cepgen/cepgen/blob/main/CepGenProcesses/nucl_to_ff.f), the Fortran counterpart of the `pptoff` process.
 
 For illustration in this documentation page, we will be using a dummy process name, such as `dummy_f77_process`.
 For the sake of simplicity in your processes definition bookkeeping we suggest you to match the filename to the matrix element weighting function name.
-In our example, this corresponds to `External/Processes/dummy_f77_process.f`
+In our example, this corresponds to `dummy_f77_process.f`
 
 We expect your weighting function to follow the C-equivalent signature:
 
@@ -248,14 +259,20 @@ We expect your weighting function to follow the C-equivalent signature:
 double dummy_f77_process_(void);
 ```
 
-This might get translated, for instance, into the following minimal working example (here using the free form Fortran coding convention):
+This might get translated, for instance, into the following skeleton (here using the fixed form Fortran coding convention):
 
-```{literalinclude} {CEPGEN_PATH}CepGenProcesses/Examples/dummy_f77_process.f
-:language: fortran
-:linenos: true
+```fortran
+      function dummy_f77_process()
+      implicit none
+      double precision dummy_f77_process
+      include 'CepGen/Process/Fortran/KTBlocks.inc'
+
+      dummy_f77_process = 0.d0
+!     [...] matrix element computation, and filling of the evtkin block
+      end
 ```
 
-With the kinematics common blocks defined through the include statement described above.
+With all common blocks described above defined through the include statement.
 
 #### Helper tools
 
@@ -284,16 +301,22 @@ external CepGen_kT_flux,CepGen_kT_flux_HI
 double precision CepGen_kT_flux,CepGen_kT_flux_HI
 external CepGen_particle_charge,CepGen_particle_mass
 double precision CepGen_particle_charge,CepGen_particle_mass
+external CepGen_particle_colour
+double precision CepGen_particle_colour
+```
+
+Additionally, the electromagnetic and strong couplings evolution algorithms can be evaluated at a given scale $Q$ through the `CepGen_alphaEM`, and `CepGen_alphaS` functions.
+These take as arguments the name of the [$\alpha_{\rm EM}$](/raw-modules.md#alphaem) or [$\alpha_{\rm S}$](/raw-modules.md#alphas) modelling, and this scale (in GeV):
+
+```fortran
+alpha = CepGen_alphaS('pegasus', q)
 ```
 
 #### Overall linking
 
-To interface your process to CepGen, edit the `CepGenProcesses/ProcessesWrapper.cpp` file to link your function implementation to the core processes module.
+To interface your process to CepGen, edit the `ProcessesWrapper.cpp` file (either in the `CepGenProcesses/` directory, or in the template repository) to link your function implementation to the processes module.
 
-The following macros are used to declare the function name and link it to CepGen.
-
-```{doxygendefine} DECLARE_FORTRAN_FUNCTION
-```
+The following macro is used to declare the function name and link it to CepGen.
 
 ```{doxygendefine} REGISTER_FORTRAN_PROCESS
 ```
@@ -302,24 +325,22 @@ The following macros are used to declare the function name and link it to CepGen
 No single, nor double trailing underscore (\_) is required for this name registration.
 ```
 
-For the latter, the signature is the following:
+For our example, this becomes:
 
 ```C
-REGISTER_FORTRAN_PROCESS(my_dummy_process, dummy_f77_process,
-                         "this process is only for illustration purposes")
+REGISTER_FORTRAN_PROCESS(my_dummy_process,
+                         "this process is only for illustration purposes",
+                         dummy_f77_process);
 ```
 
 Or, following this nomenclature:
 
 - the first argument corresponds to the process name (i.e. may be used with the my_dummy_process string in steering cards),
-- the second argument is the function name as defined above,
-- the third one is a one-line, human-readable process description that will be shown at the run start.
+- the second one is a one-line, human-readable process description that will be shown at the run start,
+- the third argument is the function name as defined above.
 
 For this version, the following process is already registered:
 
-```{literalinclude} {CEPGEN_PATH}CepGenProcesses/ProcessesWrapper.cpp
-:caption: List of registered external Fortran processes, as imported from ``CepGenProcesses/ProcessesWrapper.cpp``.
-:language: cpp
+```cpp
+REGISTER_FORTRAN_PROCESS(pptoff_f77, "(p/A)(p/A) ↝ (g/γ)γ → f⁺f¯", nucl_to_ff);
 ```
-
-[^f1]: See [this page](/structure-functions.md) for a complete list of integer-type structure functions definitions.
