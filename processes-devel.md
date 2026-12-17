@@ -4,7 +4,7 @@
 
 Two possible tracks are given to the CepGen process developer: the implementation of the full matrix element, starting from the beams kinematics definition down to the event weight and event content, giving a full flexibility to the whole process definition, or using a parton-from-beam-factorised simplified implementation.
 
-The earlier relies on a sub-classing of the {cepgen}`cepgen::Proc::Process` object, already providing some useful kinematics variables of interest:
+The earlier relies on a sub-classing of the {cepgen}`cepgen::proc::Process` object, already providing some useful kinematics variables of interest:
 
 ````{toggle}
 ```{doxygenclass} cepgen::proc::Process
@@ -31,6 +31,10 @@ We recommend the implementation of all new processes in C++, as described below.
 However, we conveniently provide an interface to Fortran implementations for historical reasons.
 A general description of this latter can be seen down this page.
 
+For both languages, a template repository is provided to ease your first steps: [CepGenProcessExample](https://github.com/cepgen/CepGenProcessExample) for C++, and [CepGenFortranProcessExample](https://github.com/cepgen/CepGenFortranProcessExample) for Fortran.
+These allow to build your process as a shared library, to be loaded into the runtime environment [with the `-a` flag](/usage.md) of the main executable, without any modification of the CepGen sources.
+
+(c-interface)=
 
 ### C++ interface
 
@@ -239,6 +243,9 @@ The external methods exposed to the Fortran process through the include statemen
 ```
 
 ```{doxygenfunction} cepgen_particle_mass_
+```
+
+```{doxygenfunction} cepgen_particle_colour_
 ```
 
 These can be translated in the following Fortran subroutines/functions definitions:
