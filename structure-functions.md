@@ -115,7 +115,7 @@ Resonances are modelled through Breit-Wigner contributions from five states. For
 :width: 48%
 ```
 
-(luxlike)=
+(bodekkangxu)=
 
 ### Bodek-Kang-Xu
 
@@ -142,7 +142,7 @@ Resonances are modelled through Breit-Wigner contributions from five states. For
 ### Suri-Yennie
 
 ````{note}
-- Legacy code: `11` (and `12` for the alternative parameterisation)
+- Legacy code: `11` (and `14` for the alternative parameterisation)
 - Structure functions modelled: \$F_E\$, \$F_M\$
 - Reference: {cite}`Suri:1971yx`
 - Implementations: {cepgen}`cepgen::strfun::SuriYennie` and {cepgen}`cepgen::strfun::SuriYennieAlt`
@@ -216,11 +216,11 @@ This set puts an emphasis on the low-to-intermediate \$Q^2\$ region and includes
   - HHTALLM
     - Legacy code: `206`
     - Implementation: {cepgen}`cepgen::strfun::HHTALLM`
-    - [Module parameters](/raw-modules.md#strfunhhtALLM)
+    - [Module parameters](/raw-modules.md#strfunhtALLM)
   - HHTALLMFT
     - Legacy code: `207`
     - Implementation: {cepgen}`cepgen::strfun::HHTALLMFT`
-    - [Module parameters](/raw-modules.md#strfunhhtALLMft)
+    - [Module parameters](/raw-modules.md#strfunhtALLMft)
 ````
 
 In this continuum region modelling the \$F_2\$ proton structure function is parameterised as:
@@ -376,7 +376,7 @@ It is designed to reproduce well JLAB and SLAC data.
 
 The set developed by M.E. Christy and P.E. Bosted is emphasised on the very-low \$Q^2\$ regime, with its particular use of JLAB's Hall-C data on:
 
-- inclusive inelastic (up to \$Q^2simeq\$ 7.5 GeV²),
+- inclusive inelastic (up to $Q^2\simeq$ 7.5 GeV²),
 - photoproduction at \$Q^2\$ = 0, and
 - DIS data at high-\$(Q^2,W)\$.
 
@@ -441,7 +441,7 @@ F_2^{\rm tot}(\xbj,Q^2) = F_2^{\rm val}(\xbj,Q^2)+F_2^{\rm sea}(\xbj,Q^2)
 - [Module parameters](/raw-modules.md#strfunlhapdf)
 ````
 
-### APFEL++ interface
+#### APFEL++ interface
 
 ````{note}
 - Legacy code: `405`
