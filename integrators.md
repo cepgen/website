@@ -1,7 +1,7 @@
 # Monte Carlo numerical integrators
 
 The modularity of CepGen also allows for multiple integration algorithms to be steered and profit for some increased numerical stability of a wise choice of parameters.
-Several interfaces to external algorithms are provided in the core and `CepGenAddOns` libraries.
+Several interfaces to external algorithms are provided in the core library and its add-ons.
 
 In the [Python](/cards-python.md) cards parsing these can be steered through the `integrator` keyword.
 All modules are derived from a common {cepgen}`cepgen::Integrator` object, described below:
@@ -26,13 +26,13 @@ ______________________________________________________________________
 ## GSL Monte Carlo integrator algorithms
 
 This category encompasses all "historical" integrator algorithms.
-Relying on the GSL implementation of `gsl_monte_xxx` integration routines, they are all characterised by a set of algorithm-specific relevent parameters (see [the GSL manual](https://www.gnu.org/software/gsl/doc/html/montecarlo.html) for a description).
+Relying on the GSL implementation of `gsl_monte_xxx` integration routines, they are all characterised by a set of algorithm-specific relevant parameters (see [the GSL manual](https://www.gnu.org/software/gsl/doc/html/montecarlo.html) for a description).
 
 Currently, three modules are provided natively in CepGen:
 
-- {cepgen}`cepgen::VegasIntegrator` for the Vegas algorithm by G. P. Lepage (also provided as a Python module, see below). The various steering parameters are listed [here](/raw-modules.md#integrVegas) ;
-- {cepgen}`cepgen::MISERIntegrator` for the MISER algorithm. The various steering parameters are listed [here](/raw-modules.md#integrMISER) ;
-- {cepgen}`cepgen::PlainIntegrator` for the "plain", trial/error algorithm. The various steering parameters are listed [here](/raw-modules.md#integrplain).
+- {cepgen}`VegasIntegrator` for the Vegas algorithm by G. P. Lepage (also provided as a Python module, see below). The various steering parameters are listed [here](/raw-modules.md#integrVegas) ;
+- {cepgen}`MISERIntegrator` for the MISER algorithm. The various steering parameters are listed [here](/raw-modules.md#integrMISER) ;
+- {cepgen}`PlainIntegrator` for the "plain", trial/error algorithm. The various steering parameters are listed [here](/raw-modules.md#integrplain).
 
 In CepGen, all interfacing modules are derivatives of the base {cepgen}`cepgen::GSLIntegrator` object:
 
@@ -54,10 +54,10 @@ This two-in-one {cepgen}`cepgen::root::Integrator` interfacing object allows the
 According to the user's request, either of the two objects is populated and configured. The following parameters are to be steered by the end user:
 
 - `type`: integrator algorithm type:
-  : - `gauss`, `legendre`, `adaptive`, `adaptiveSingular`, `nonAdaptive`, for one-dimensional integration,
+    - `gauss`, `legendre`, `adaptive`, `adaptiveSingular`, `nonAdaptive`, for one-dimensional integration,
     - `adaptive`, `plain`, `miser`, `vegas` for multidimensional integration. The last three are one-to-one equivalent to the GSL Monte Carlo algorithms described above (except for the interface and parameters definition).
-- `absToL`: desired absolute error ;
-- `relToL`: desired relative error ;
+- `absTol`: desired absolute error ;
+- `relTol`: desired relative error ;
 - `size`: maximum number of sub-intervals.
 
 ### Foam integration algorithm
@@ -66,7 +66,15 @@ According to the user's request, either of the two objects is populated and conf
 ```
 
 Whenever found in the ROOT installation path, an interface to the Foam algorithm {cite}`Jadach:2002kn` is also provided (either for numerical integration, or for unweighted event generation).
-The interfacing object, {cepgen}`cepgen::FoamIntegrator`, can be steered using the parameters listed [here](/raw-modules.md#integrFoam).
+The interfacing object, {cepgen}`FoamIntegrator`, can be steered using the parameters listed [here](/raw-modules.md#integrFoam).
+
+## Other C++ integration algorithms
+
+A few other numerical integration libraries are interfaced through their respective add-ons. To quote a few:
+
+- `CepGenBoost`, for the `Naive` Monte Carlo algorithm, along with the one-dimensional trapezoidal (`boost`), Gauss-Legendre (`boost_gl7` to `boost_gl30`), and Gauss-Kronrod (`boost_gk15` to `boost_gk61`) quadratures of [Boost](https://www.boost.org/doc/libs/release/libs/math/doc/html/quadrature.html) ;
+- `CepGenCuba`, for the `cuba_vegas`, `cuba_suave`, `cuba_divonne`, and `cuba_cuhre` algorithms of the [Cuba](https://feynarts.de/cuba/) suite ;
+- `CepGenBases`, for the `bases` algorithm, along with its `spring` counterpart for the [generation of events](/usage.md#events-generation).
 
 ## Python integration algorithms
 
@@ -91,7 +99,7 @@ def integrate(f,                # [](vector<double>) -> double, C++ integrand wr
 
 Among centrally provided implementations of Python integrators wrapper (found in the `python/IntegrationAlgos` directory), one may quote:
 
-- {cepgen}`MCint.py`, interface to the [MCint](https://pypi.org/project/mcint/) MC numerical integration tool ;
-- {cepgen}`Scipy.py`, interface to the [`scipy.integrate`](https://docs.scipy.org/doc/scipy/reference/integrate.html) integration/ODE package of scipy ;
-- {cepgen}`Torchquad.py`, interface to the [torchquad](https://torchquad.readthedocs.io) GPU multidimensional numerical integator based on PyTorch ;
-- {cepgen}`Vegas.py`, interface to the Python version of the [vegas](https://vegas.readthedocs.io) integrator by G. P. Lepage.
+- `MCint.py`, interface to the [MCint](https://pypi.org/project/mcint/) MC numerical integration tool ;
+- `Scipy.py`, interface to the [`scipy.integrate`](https://docs.scipy.org/doc/scipy/reference/integrate.html) integration/ODE package of scipy ;
+- `Torchquad.py`, interface to the [torchquad](https://torchquad.readthedocs.io) GPU multidimensional numerical integrator based on PyTorch ;
+- `Vegas.py`, interface to the Python version of the [vegas](https://vegas.readthedocs.io) integrator by G. P. Lepage.
