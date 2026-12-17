@@ -1,6 +1,6 @@
 # Random number generators
 
-Several interfaces to external algorithms are provided in the core and `CepGenAddOns` libraries for the generation of random number according to some distributions of interests, and easily steerable through the `randomGenerator` sequential block (in [Python](/cards-python.md) cards).
+Several interfaces to external algorithms are provided in the core library and its add-ons for the generation of random numbers according to some distributions of interest, and easily steerable through the `randomGenerator` attribute of all modules requiring one (in [Python](/cards-python.md) cards).
 All modules are derived from a common {cepgen}`cepgen::utils::RandomGenerator` object, described below:
 
 A full list of the algorithms and their parameters can be found [here](/raw-modules.md#rndgen).
@@ -19,6 +19,15 @@ Detailed description
 ````
 
 ______________________________________________________________________
+
+## CLHEP random number generator
+
+```{versionadded} 1.3.0
+```
+
+```{doxygenclass} cepgen::clhep::RandomGenerator
+:outline:
+```
 
 ## GSL random number generator
 
