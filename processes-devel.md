@@ -58,26 +58,55 @@ As this object is pure virtual, the two following members have to be defined for
 
 The two-parton (or more generally the full central kinematics) can be generated automatically by CepGen according to the two scenarios enumerated above: collinear, or transverse momentum-dependent parton emission.
 
-An experimental interfacing to other phase space mappers (such as Rambo) was recently made technically possible, and is currently under development.
+As from version 1.4.0, this phase space generation is split into two independent parts.
 
-The basic object of interest for this mapping is:
+The first one, the {cepgen}`cepgen::PartonSampler`, handles the parton flux of one single beam, along with the integration variables it requires.
+One such object is built for each of the two beams, according to the `partonsGenerator` parameter (`kt`, or `coll`) of the process:
 
 ````{toggle}
-```{doxygenclass} cepgen::PhaseSpaceGenerator
+```{doxygenclass} cepgen::PartonSampler
 :members:
 :protected-members:
 ```
 ````
 
-Which currently contains one instantiation, for 2-to-4 processes (such as `pptoff` and `pptoww`):
+The second one, the {cepgen}`cepgen::CentralPhaseSpace`, builds the momenta of all central particles from the two-parton system:
 
 ````{toggle}
-```{doxygenclass} PhaseSpaceGenerator2to4
+```{doxygenclass} cepgen::CentralPhaseSpace
+:members:
 :protected-members:
 ```
 ````
 
+Two [implementations of this mapping](/raw-modules.md#centralps) are currently provided, and automatically selected from the number of central particles declared by the process:
+
+- `2to2`, for the production of a pair of particles (such as `pptoff` and `pptoww`), possibly of different masses ;
+- `2to1`, for the production of one single resonance. By default, this latter is produced on its mass shell, but a `resonanceModel` (either `breitWigner`, `gaussian`, `crystalBall`, or `doubleCrystalBall`) can be specified to sample its mass from a given lineshape.
+
+These mappers can be steered through the `centralPhaseSpace` parameters block of the process, for instance:
+
+```python
+centralPhaseSpace = cepgen.Parameters(
+    resonanceModel = cepgen.Module('breitWigner'),
+    numWidths = 25.,  # mass range to be sampled, in number of widths
+)
+```
+
+Any other mapping can be provided by the process developer through the overriding of the {cepgen}`cepgen::proc::FactorisedProcess::buildCentralPhaseSpace` method.
+
 Again, the same accessors as for {cepgen}`cepgen::proc::Process` can be used for the retrieval of the event kinematics used in computing the event weight.
+
+Once defined, your process is added to the runtime environment using the following macro, with its name (as used in the steering cards) and class as arguments:
+
+```cpp
+REGISTER_PROCESS("my_process", MyProcess);
+```
+
+```{note}
+As from version 1.4.0, events can be generated [on multiple threads](/usage.md#events-generation).
+If your process relies on an object which cannot be shared between threads (e.g. Fortran common blocks, or global variables), its `singleThreaded` method should be overridden to return `true`.
+```
 
 ### Fortran interface
 
