@@ -27,3 +27,16 @@ div.highlight {
 :target {
   background-color: #f9ea9a;
 }
+
+/* HepForge injects its own banner and stylesheet into every page, which
+   repaints the body in white; set the theme background explicitly so that
+   the dark mode remains readable */
+html, html body {
+  background-color: var(--pst-color-background) !important;
+}
+.bd-container, .bd-main, .bd-article-container {
+  background-color: var(--pst-color-background);
+}
+html[data-theme="dark"] :target {
+  background-color: #5c4d0a;
+}
