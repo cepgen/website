@@ -98,20 +98,11 @@ pygments_style = None
 
 html_logo = '@CMAKE_CURRENT_SOURCE_DIR@/_static/small-cepgen-logo.png'
 
-#import pietroalbini_sphinx_themes
-#html_theme_path = [pietroalbini_sphinx_themes.themes_path()]
-#html_theme = "pietroalbini"
-
-#import sphinx_redactor_theme
-#html_theme = 'sphinx_redactor_theme'
-#html_theme_path = [sphinx_redactor_theme.get_html_theme_path()]
-
 #html_theme = 'sphinx_rtd_theme'
 #html_theme = 'alabaster'
-#html_theme = 'karma_sphinx_theme'
-html_theme = 'furo'
+#html_theme = 'furo'
 #html_theme = 'piccolo_theme'
-#html_theme = 'sphinx_book_theme'
+html_theme = 'sphinx_book_theme'
 
 html_extra_path = ['@CMAKE_CURRENT_SOURCE_DIR@/.htaccess']
 
