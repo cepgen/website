@@ -195,6 +195,7 @@ mathjax3_config = {
       'ggww': "{\\gg{W^+W^-}}",
       'kt': "{k_{\\rm T}}",
       'pt': "{p_{\\rm T}}",
+      'tot': "{\\rm tot}",  # used in bibliography titles, where braces are stripped
       'vecqt': "{\\bf q_{\\rm T}}",
       'xbj': "{x_{\\rm Bj}}",
     }
@@ -248,5 +249,7 @@ sphinx_github_changelog_token = '@GH_API_TOKEN@'
 
 def setup(app):
     app.add_css_file('hacks.css')
+    # load MathJax on all pages, e.g. for the formulas in bibliography entries' titles
+    app.set_html_assets_policy('always')
     app.add_config_value('ultimate_replacements', {}, True)
     app.connect('source-read', ultimateReplace)
