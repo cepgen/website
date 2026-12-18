@@ -1,0 +1,10 @@
+{% extends "!layout.html" %}
+
+{# Drop the PyData top navbar: it only duplicates the sidebar search box, and
+   its hidden sidebar toggles are the first ones found by the theme scripts,
+   which leaves the visible article-header toggles without any handler
+   (menus not opening on small screens). An empty header is kept, as the page
+   table of contents and the back-to-top button still measure its height #}
+{% block docs_navbar %}
+<header id="pst-header" class="bd-header d-none" aria-hidden="true"></header>
+{% endblock %}
