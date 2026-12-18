@@ -1,9 +1,73 @@
 # Installation procedure
 
-The recipe detailed below is intended for “regular users”, who downloaded a version of the code from a current stable release.
-You may check in parallel the latest upstream version from [the CepGen repository on GitHub](https://github.com/cepgen/cepgen).
+For most users, the easiest way to get CepGen is to install it from **pre-compiled packages**, available for Fedora (and other RHEL-based distributions), Ubuntu, and macOS.
+These are rebuilt for each new release, and bring along the main executables, the Python steering cards parsing, and all processes definitions, without any compilation step.
 
-## General and usage-specific dependencies
+If you need a feature not covered by these packages (e.g. a specific add-on), or the latest developments from [the CepGen repository on GitHub](https://github.com/cepgen/cepgen), you may instead [build CepGen from its sources](#installation-from-sources).
+
+## Installation from packages
+
+```{versionadded} 1.4.0
+```
+
+### Fedora/RHEL (COPR)
+
+Packages are distributed through the [`lforthomme/cepgen`](https://copr.fedorainfracloud.org/coprs/lforthomme/cepgen/) COPR repository, which only has to be enabled once:
+
+```sh
+sudo dnf copr enable lforthomme/cepgen
+sudo dnf install cepgen
+```
+
+### Ubuntu (Launchpad PPA)
+
+Packages are distributed through the [`lforthomme/cepgen`](https://launchpad.net/~lforthomme/+archive/ubuntu/cepgen) Launchpad PPA, for Ubuntu 24.04 (Noble Numbat) and 26.04 (Resolute Raccoon):
+
+```sh
+sudo add-apt-repository ppa:lforthomme/cepgen
+sudo apt update
+sudo apt install cepgen
+```
+
+### macOS (Homebrew)
+
+Formulae are distributed through the [`cepgen/cepgen`](https://github.com/cepgen/homebrew-cepgen) Homebrew tap:
+
+```sh
+brew tap cepgen/cepgen
+brew install cepgen
+```
+
+### Add-ons and development files
+
+A few add-ons are shipped as separate packages, to be installed along with the base `cepgen` one:
+
+| Add-on             | Fedora/RHEL      | Ubuntu          | macOS            |
+| ------------------ | ---------------- | --------------- | ---------------- |
+| `CepGenHepMC3`     | `cepgen-hepmc3`  | `cepgen-hepmc3` | `cepgen-hepmc3`  |
+| `CepGenLHAPDF`     | `cepgen-lhapdf`  | -               | `cepgen-lhapdf`  |
+| `CepGenPythia8`    | `cepgen-pythia8` | -               | `cepgen-pythia8` |
+| `CepGenRoot`       | `cepgen-root`    | -               | `cepgen-root`    |
+| Development files  | `cepgen-devel`   | `cepgen-dev`    | (included)       |
+
+All add-ons installed this way are automatically loaded into the runtime environment, without any further configuration.
+The development files (headers and CMake configuration) are only needed to [build your own processes or add-ons](/processes-devel.md) against CepGen.
+
+```{note}
+On macOS, the HepMC3 and LHAPDF formulae are provided by another tap, to be added beforehand with `brew tap davidchall/hep`.
+```
+
+You can check your installation by running `cepgen -v`, which displays the version installed, preceded by the list of add-ons loaded.
+
+The packages of each release can also be downloaded manually from the assets listed in [its GitHub page](https://github.com/cepgen/cepgen/releases).
+
+(installation-from-sources)=
+
+## Installation from sources
+
+The recipe detailed below is intended for users who need to build CepGen themselves, e.g. from a version downloaded from a current stable release.
+
+### General and usage-specific dependencies
 
 CepGen was designed to require only a limited set of external dependencies for its core features.
 
@@ -61,24 +125,7 @@ Two additional add-ons were introduced in version 1.4.0 for the modelling of the
 - `CepGenGammaUPC`, for the [gamma-UPC](https://www.lpthe.jussieu.fr/~hshao/gammaupc.html) photon fluxes and [survival factors](/survival-factors.md),
 - `CepGenTMDlib`, for all transverse momentum-dependent parton densities collected in [TMDlib](https://tmdlib.hepforge.org/).
 
-## Binary packages
-
-```{versionadded} 1.4.0
-```
-
-For the most common platforms, pre-compiled packages are built for each new release, and may be found among the assets listed in [its page](https://github.com/cepgen/cepgen/releases).
-The core library and the processes definitions are provided in the base `cepgen` package, while the development headers and a few add-ons are shipped separately:
-
-| Platform                  | Format   | Development headers | Add-ons                                                            |
-| ------------------------- | -------- | ------------------- | ------------------------------------------------------------------ |
-| RHEL/Fedora/CentOS        | `.rpm`   | `cepgen-devel`      | `cepgen-hepmc3`, `cepgen-lhapdf`, `cepgen-pythia8`, `cepgen-root`  |
-| Debian/Ubuntu             | `.deb`   | `cepgen-dev`        | `cepgen-hepmc3`                                                    |
-| macOS                     | Homebrew | -                   | `cepgen-hepmc3`, `cepgen-lhapdf`, `cepgen-pythia8`, `cepgen-root`  |
-
-All add-ons installed this way are automatically loaded into the runtime environment, without any further configuration.
-If an add-on you need is not part of this list, please follow the procedure below to build CepGen from its sources.
-
-## CepGen installation
+### Building CepGen
 
 Start by downloading the latest release in the bucket list of [releases](https://github.com/cepgen/cepgen/releases).
 Unpack the sources in a location referred here as: `$CEPGEN_SOURCES`.
