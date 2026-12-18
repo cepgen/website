@@ -63,6 +63,8 @@ body.full-height, body > .row, #hepforge-content-nosidebar, #hepforge-content {
   font-weight: var(--pst-font-weight-heading) !important;
   background: none !important;
   border: none !important;
+  line-height: 1.25 !important;
+  margin: 1.5rem 0 1rem !important;
 }
 #hepforge-content .bd-article h1 { font-size: var(--pst-font-size-h1) !important; }
 #hepforge-content .bd-article h2 { font-size: var(--pst-font-size-h2) !important; }
