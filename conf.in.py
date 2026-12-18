@@ -118,6 +118,10 @@ html_theme_options = {
     'use_issues_button': False,
     'use_repository_button': True,
     'path_to_docs': 'docs/',
+    'logo': {
+        'image_light': '_static/small-cepgen-logo.png',
+        'image_dark': '_static/small-cepgen-logo-dark.png',
+    },
 }
 html_use_index = True
 
