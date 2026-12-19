@@ -157,12 +157,46 @@ Along with the elastic and inelastic photon emissions from protons described abo
 - `BudnevElasticLepton`, for the elastic photon emission from a point-like lepton ;
 - `ElasticHeavyIon`, `BudnevElasticHeavyIon`, and `KleinElasticHI`, for the coherent photon emission from a heavy ion ;
 - `KMR`, for the unintegrated gluon density in the proton, used for the gluon-induced production of quark pairs ;
+- `PomeronElastic`, for the [elastic pomeron emission from a proton](#pomeron-flux) ;
 - `tmd`, through the `CepGenTMDlib` add-on, for all transverse momentum-dependent parton densities collected in [TMDlib](https://tmdlib.hepforge.org/).
 
   ```{versionadded} 1.4.0
   ```
 
   As these are already integrated over the remnants' states, the diffractive mass $M_X$ is not part of the phase space integrated by the process in that case.
+
+(pomeron-flux)=
+
+### Pomeron flux
+
+```{versionadded} 1.4.0
+```
+
+The `PomeronElastic` flux (`ProtonFlux.PomeronElastic` shortcut) describes the elastic emission of a pomeron from a proton, in the Donnachie-Landshoff approach {cite}`Donnachie:1987gu`.
+For a pomeron carrying a fraction $x$ of the proton momentum and a transverse momentum $\kt$, at a four-momentum transfer $t<0$, it is implemented as
+
+```{math}
+\mathcal F_{\Pom/p}(x,\kt^2) = \frac{9\beta_{\Pom}^2}{4\pi^2}\,F_1^2(t)\,x^{2(1-\alpha_{\Pom}(t))}\,\kt^2,
+\quad\text{with}\quad
+\alpha_{\Pom}(t) = 1+\epsilon+\alpha' t,
+```
+
+and $F_1(t)$ the isoscalar Dirac form factor of the proton,
+
+```{math}
+F_1(t) = \frac{4m_p^2-2.8\,t}{4m_p^2-t}\left(1-\frac{t}{t_0}\right)^{-2}.
+```
+
+Its parameters are:
+
+- `beta2`: squared pomeron-quark coupling $\beta_{\Pom}^2$ (default: 3.5 GeV¯²) ;
+- `epsilon`: intercept of the pomeron trajectory, $\alpha_{\Pom}(0)-1$ (default: 0.0808 {cite}`Donnachie:1992ny`) ;
+- `alphaPrime`: slope of the pomeron trajectory $\alpha'$ (default: 0.25 GeV¯²) ;
+- `formFactorScale`: dipole scale $t_0$ of the proton form factor (default: 0.71 GeV²) ;
+- `mu0`: cut-off of the pomeron-quark vertex form factor (default: 1.2 GeV), a negative or null value leading to a point-like vertex ;
+- `formFactorPower`: power of this vertex form factor in the squared coupling (default: 2, i.e. a monopole amplitude ; 1 for a softer suppression).
+
+The two latter are only used by the processes in which the pomeron couples to an off-shell quark, as for the [pomeron-induced production of quark pairs](processes-central.md#pomeron-induced-ff).
 
 ## Common options
 
