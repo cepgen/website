@@ -1,4 +1,4 @@
-# Processes list
+# General concepts
 
 Natively, CepGen provides a collection of predefined, historical processes that can be extended or modified by the user.
 This page lists and describes them.
@@ -45,30 +45,6 @@ Additionally, a few parameters are steered to define the beams and their kinemat
 In the case of symmetric beam particles, the `sqrtS` (`double`) parameter may also be used to directly specify the two-beam centre-of-mass energy (in GeV).
 ```
 ````
-
-## Available processes
-
-| Process                                           | Name                                       | Description                                                                 |
-| ------------------------------------------------- | ------------------------------------------ | --------------------------------------------------------------------------- |
-| [$\ggll$ (LPAIR)](/processes-lpair.md)            | [`lpair`](/raw-modules.md#proclpair)       | full $2\to4$ matrix element for the two-photon production of fermion pairs  |
-| [$\ggff$](processes-central.md#ggff-process)      | [`pptoff`](/raw-modules.md#procpptoff)     | factorised production of charged fermion pairs (leptons, quarks, ...)       |
-| [$\gg{S^+S^-}$](processes-central.md#ggss-process) | [`pptoss`](/raw-modules.md#procpptoss)    | factorised production of charged scalar pairs                               |
-| [$\ggww$](processes-central.md#ggww-process)      | [`pptoww`](/raw-modules.md#procpptoww)     | factorised production of $W$ boson pairs                                    |
-| [$\gg{ZZ}$](processes-central.md#ggzz-process)    | [`pptozz`](/raw-modules.md#procpptozz)     | factorised production of $Z$ boson pairs through anomalous couplings        |
-
-These are organised in the following pages:
-
-- the [LPAIR process](/processes-lpair.md), with its full matrix element and the numerical treatment of its phase space ;
-- the [factorised processes](/processes-factorised.md), describing the collinear and $\kt$ factorisation schemes, the construction of their phase space, and the parton fluxes handled ;
-- the [two-photon pair production processes](/processes-central.md) built on top of the latter, and their matrix elements.
-
-```{toctree}
-:hidden: true
-
-processes-lpair
-processes-factorised
-processes-central
-```
 
 ## Validation
 

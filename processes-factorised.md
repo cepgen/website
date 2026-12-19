@@ -1,6 +1,6 @@
 (factorised-processes)=
 
-# Factorised processes
+# Factorised processes: formalism
 
 This page describes the different techniques used to simplify the computation of a central exclusive process through the factorisation of its total matrix element into sub-blocks:
 
@@ -13,7 +13,7 @@ Two main parton emission types (and central matrix element definitions) are inde
 - a standard, collinear parton emission, with a $x$ (inelasticity) and $Q^2$ squared momentum transfer dependence, implying a full momentum transfer along the beam direction (conventionally, the $z$-axis) ; this technique is used in many other Monte Carlo generators for the simulation of CEPs ;
 - a parton $\kt$-dependent emission, also involving a dependence in the transverse parton virtuality, $\kt$, involving a broader definition of the phase space (i.e. more time-consuming, but more precise).
 
-All the processes described in [the two-photon processes page](/processes-central.md) are built on top of this machinery, and can be run in both factorisation schemes.
+All the processes described in [the factorised processes catalogue](/processes-central.md) are built on top of this machinery, and can be run in both factorisation schemes.
 To be considered as a valid factorised process implementation in CepGen, a user class is required to derivate from a {cepgen}`cepgen::proc::FactorisedProcess` base class, with a few required user-overriden methods.
 See [this page](processes-devel.md#c-interface) for a detailed description of these methods.
 
@@ -44,7 +44,7 @@ The following central phase space mappers are currently provided, and automatica
 - `2to2`, for the production of two central particles, described by their two rapidities $y_{1,2}$, and by the norm (sampled logarithmically) and azimuthal angle of the difference of their transverse momenta, $\mathbf p_{{\rm T},1}-\mathbf p_{{\rm T},2}$ ;
 - `2to1`, for the production of a single resonance, described by its rapidity and, for a non-zero width, its mass, sampled from the inverse cumulative distribution of a lineshape model (`resonanceModel` parameter).
 
-These can be further steered through the `centralPhaseSpace` parameters block of the process.
+These can be further steered through the `centralPhaseSpace` parameters block of the process (see [the list of mappers](/raw-modules.md#centralps)).
 
 ## Collinear parton emission
 
@@ -116,6 +116,8 @@ with $\xbj = {Q^2}/({Q^2+M_X^2-m_p^2})$ the Bjorken scaling variable.
 
 The template process provided in the `Config.ktProcess_cfi` fragment may be cloned in the same way as its collinear counterpart above.
 
+(parton-fluxes)=
+
 ## Parton fluxes
 
 The two fluxes are steered through the `partonFluxes` attribute of the incoming kinematics block, either as a pair of modules (for the positive- and negative-$z$ beams respectively), or as a single one for both beams.
@@ -129,6 +131,8 @@ Whenever unspecified, a default modelling is chosen according to the type of bea
 | heavy ion, elastic      | `ElasticHeavyIon`     | `EPAFlux` with heavy ion dipole form factors     |
 
 A few shortcuts are also defined in the `ProtonFlux`, `HeavyIonFlux`, and `ElectronFlux` objects of the `Config.ktProcess_cfi` and `Config.collinearProcess_cfi` fragments (e.g. `ProtonFlux.PhotonElastic`, or `ProtonFlux.PhotonInelasticBudnev`).
+
+(collinear-fluxes)=
 
 ### Collinear fluxes
 

@@ -45,9 +45,12 @@ output-formats
 ```{toctree}
 :caption: 'Processes:'
 :hidden: true
-:maxdepth: 2
+:maxdepth: 1
 
 processes
+LPAIR <processes-lpair>
+processes-factorised
+processes-central
 processes-devel
 ```
 
@@ -58,6 +61,7 @@ processes-devel
 
 structure-functions
 survival-factors
+helicity-amplitudes
 integrators
 random-generators
 MG5_aMC@NLO interface <processes-madgraph>

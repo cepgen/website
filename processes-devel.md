@@ -1,6 +1,6 @@
 (processes-devel)=
 
-# Processes development
+# Development of new processes
 
 Two possible tracks are given to the CepGen process developer: the implementation of the full matrix element, starting from the beams kinematics definition down to the event weight and event content, giving a full flexibility to the whole process definition, or using a parton-from-beam-factorised simplified implementation.
 

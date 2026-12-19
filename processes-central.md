@@ -1,7 +1,8 @@
-# Two-photon pair production processes
+# Factorised processes: catalogue
 
-This page lists the two-photon (and, for quark pairs, gluon-gluon) pair production processes natively provided by CepGen.
-All of them are [factorised processes](/processes-factorised.md), and can thus be run with either collinear or $\kt$-dependent incoming partons, and with any of the parton fluxes listed there.
+This page lists the [factorised processes](/processes-factorised.md) natively provided by CepGen, mostly describing two-photon (and, for quark pairs, gluon-gluon) pair productions.
+As all of them are built on the same formalism, they can be run with either collinear or $\kt$-dependent incoming partons, and with any of the parton fluxes listed there: only their central matrix element and the content of their central system are described below.
+The processes built through the [MadGraph5_aMC@NLO interface](/processes-madgraph.md) are also factorised processes, sharing the same steering.
 
 | Process                                | Name                                        | Central system                    | Default matrix element |
 | -------------------------------------- | ------------------------------------------- | --------------------------------- | ---------------------- |
@@ -10,15 +11,15 @@ All of them are [factorised processes](/processes-factorised.md), and can thus b
 | [$\ggww$](#ggww-process)               | [`pptoww`](/raw-modules.md#procpptoww)      | $W^+W^-$                          | helicity amplitudes    |
 | [$\gg{ZZ}$](#ggzz-process)             | [`pptozz`](/raw-modules.md#procpptozz)      | $ZZ$ (anomalous couplings only)   | helicity amplitudes    |
 
-For the production of lepton pairs, the full $2\to4$ matrix element of the [LPAIR process](/processes-lpair.md) may also be used.
+For the production of lepton pairs, the full $2\to4$ matrix element of the [LPAIR process](/processes-lpair.md), which does not rely on any factorisation, may also be used.
 
 ## Matrix element computation methods
 
-All these processes share the same `method` (integer) parameter to select the definition of the central matrix element:
+All the pair production processes share the same `method` (integer) parameter to select the definition of the central matrix element:
 
 - `0`: **on-shell** amplitude, evaluated for real incoming photons from the partonic Mandelstam variables $\hat s$, $\hat t$, and $\hat u$. It can be used in both factorisation schemes, the parton transverse momenta being only accounted for in the kinematics ;
 - `1`: **off-shell** amplitude, accounting for the photons virtualities and transverse momenta in the matrix element itself. It is only defined for $\kt$-factorised partons ;
-- `2`: **[helicity amplitudes](#helicity-amplitudes)**, in which the squared matrix element is built from the amplitudes of all incoming photons and outgoing particles polarisation states. For $\kt$-factorised photons, these are polarised along their respective transverse momenta.
+- `2`: **[helicity amplitudes](/helicity-amplitudes.md)**, in which the squared matrix element is built from the amplitudes of all incoming photons and outgoing particles polarisation states, computed by an interchangeable physics model (e.g. standard model, or anomalous couplings). It is the only method supporting central systems made of two particles of different masses.
 
 The contributions of the various photon polarisation states in the off-shell matrix element can be weighted through the `offShellParameters` block, with its `termLL` (fully longitudinal), `termLT` (cross-polarisation), `termTT` (fully transverse), and `termtt` (transverse azimuthal correlation) relative weights, along with the `mat1` and `mat2` symmetry factors of the two incoming photons.
 
@@ -42,7 +43,7 @@ The gluon-induced production of a quark pair is also handled when gluon fluxes a
     - `PDG.down`, `PDG.up`, `PDG.strange`, `PDG.charm`, `PDG.bottom`, `PDG.top` (or equivalently `1-6`): quark pair production.
 
   Any other charged fermion [registered in the PDG library](/cards-python.md#pdg-block) may also be used, e.g. for the [production of a chargino pair](https://github.com/cepgen/cepgen/blob/main/Cards/pptocharginos_cfg.py).
-- `model` ({cepgen}`cepgen::ParametersList`): helicity amplitudes modelling, only used for `method = 2` (default: `fermionQED`).
+- `model` ({cepgen}`cepgen::ParametersList`): [helicity amplitudes modelling](/helicity-amplitudes.md#available-models), only used for `method = 2` (default: `fermionQED`).
 
 (ggss-process)=
 
@@ -78,7 +79,7 @@ process = kt.process.clone('pptoss',
 
 - `method` (integer): as for the $\ggff$ process described above ;
 - `pair` (integer/PDG): PDG identifier of the scalar pair to be produced in the final state ;
-- `model` ({cepgen}`cepgen::ParametersList`): helicity amplitudes modelling, only used for `method = 2` (default: `scalarQED`).
+- `model` ({cepgen}`cepgen::ParametersList`): [helicity amplitudes modelling](/helicity-amplitudes.md#available-models), only used for `method = 2` (default: `scalarQED`).
 
 (ggww-process)=
 
@@ -90,8 +91,8 @@ The two-photon production of gauge boson pairs process, i.e. $pp \rightarrow p^{
 
 - `method` (integer): switch between the two matrix element definitions:
     - `0`: on-shell amplitude {cite}`Denner:1995jv`,
-    - `2`: off-shell amplitude {cite}`Nachtmann:2005en,Nachtmann:2005ep`, computed from the [helicity amplitudes](#helicity-amplitudes) (default value).
-- `model` ({cepgen}`cepgen::ParametersList`): helicity amplitudes modelling to be used, only for the latter method (default is `standardModel`) ;
+    - `2`: off-shell amplitude {cite}`Nachtmann:2005en,Nachtmann:2005ep`, computed from the [helicity amplitudes](/helicity-amplitudes.md) (default value).
+- `model` ({cepgen}`cepgen::ParametersList`): [helicity amplitudes modelling](/helicity-amplitudes.md#available-models) to be used, only for the latter method (default is `standardModel`, other models allowing to study anomalous couplings) ;
 - `polarisationStates` (int): switch between all combinations of polarisation states to be included in the matrix element. It can take the following values:
     - `0`: all contributions,
     - `1`: longitudinal-longitudinal,
@@ -99,7 +100,7 @@ The two-photon production of gauge boson pairs process, i.e. $pp \rightarrow p^{
     - `3`: transverse-longitudinal,
     - `4`: transverse-transverse.
 
-  Alternatively, a parameters block may be used to specify the list of polarisations (`-1`, `0`, and `1`) for each of the two bosons, through its `W1` and `W2` attributes.
+  Alternatively, a parameters block may be used to specify the list of polarisations (`-1`, `0`, and `1`) for each of the two bosons, through its `W1` and `W2` attributes (see [this example](/helicity-amplitudes.md#polarisation-states)).
 
 ```{important}
 Prior to version 1.4.0, the off-shell amplitude was selected with `method = 1`.
@@ -116,51 +117,9 @@ Example steering cards are provided for the [$\kt$-factorised](https://github.co
 ```
 
 As this process is forbidden at tree level in the standard model, the [`pptozz`](/raw-modules.md#procpptozz) process, implemented in the [`PhotonPhoton2ZZ`](https://github.com/cepgen/cepgen/blob/main/CepGenProcesses/PhotonPhoton2ZZ.cpp) object, only accounts for the contribution of anomalous quartic gauge couplings.
-Its matrix element is always computed from the helicity amplitudes.
+Its matrix element is always computed from the [helicity amplitudes](/helicity-amplitudes.md), and full steering cards are provided for the study of [anomalous couplings](/helicity-amplitudes.md#anomalous-quartic-gauge-couplings).
 
 ### Process-specific options
 
-- `model` ({cepgen}`cepgen::ParametersList`): helicity amplitudes modelling to be used (default, and only model currently provided, is `dim6EFTzz`) ;
+- `model` ({cepgen}`cepgen::ParametersList`): [helicity amplitudes modelling](/helicity-amplitudes.md#available-models) to be used (default, and only model currently provided, is `dim6EFTzz`) ;
 - `polarisationStates`: as for the $\ggww$ process described above.
-
-(helicity-amplitudes)=
-
-## Helicity amplitudes
-
-```{versionadded} 1.4.0
-```
-
-All two-photon processes listed above can compute their central matrix element from a set of helicity amplitudes, when selecting `method = 2`.
-The modelling is then chosen through the `model` attribute of the `processParameters` block.
-The following ones are currently handled:
-
-- `fermionQED`, and `scalarQED` for the QED production of a pair of charged fermions, or scalars ;
-- `standardModel` for the tree-level $\ggww$ production ;
-- `W`, `Wbar`, `PhiW`, `PhiWbar`, `PhiB`, `PhiBbar`, `WB`, and `WbarB` for the anomalous $\ggww$ couplings described in {cite}`Nachtmann:2005en,Nachtmann:2005ep` ;
-- `dim6EFTww`, and `dim6EFTzz` for the dimension-6 anomalous quartic gauge couplings.
-
-For the latter two, the couplings $a_0^{W/Z}/\Lambda^2$ and $a_C^{W/Z}/\Lambda^2$ (in GeV¯²) are respectively steered through the `a0w`/`a0z`, and `acw`/`acz` parameters.
-In the $W^+W^-$ case, the `includeSM` boolean allows to switch on or off the standard model contribution, and its interference with the anomalous one.
-
-Additionally, a `formFactor` can be specified to tame the growth of the anomalous amplitudes with the two-photon mass $W$. Two modellings are provided:
-
-- `dipole`, for a $a\to a/(1+W^2/\Lambda_{\rm cutoff}^2)^n$ scaling, with $\Lambda_{\rm cutoff}$ and $n$ the `scale` (in GeV) and `exponent` parameters ;
-- `sharp`, for a simple cut-off at $W$ = `scale`.
-
-For instance, to study the effect of a single $a_0^W$ coupling with a 500 GeV cut-off scale:
-
-```python
-processParameters = cepgen.Parameters(
-    mode = cepgen.ProcessMode.ElasticElastic,
-    method = 2,
-    model = cepgen.Module('dim6EFTww',
-        a0w = 1.e-6,
-        formFactor = cepgen.Module('dipole', scale = 500., exponent = 2.),
-        includeSM = True,
-    ),
-)
-```
-
-Two full steering cards are provided for the [$W^+W^-$](https://github.com/cepgen/cepgen/blob/main/Cards/pptoww_eft_cfg.py), and [$ZZ$](https://github.com/cepgen/cepgen/blob/main/Cards/pptozz_eft_cfg.py) cases.
-
-The helicity amplitudes method is also the only one supporting central systems made of two particles of different masses.
