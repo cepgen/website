@@ -1,0 +1,22 @@
+<map id="ResonanceModel" name="ResonanceModel">
+<area shape="rect" id="Node000001" title="Mass lineshape of a resonance: probability density p(m) in the resonance mass m, normalised to 1 over..." alt="" coords="163,367,290,397"/>
+<area shape="rect" id="Node000007" href="$classcepgen_1_1BreitWignerModel.html" title="Relativistic Breit&#45;Wigner with constant width, defined in s=m^2 and expressed as a density in m rho(s..." alt="" coords="5,446,141,476"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="186,407,102,448,100,444,183,402"/>
+<area shape="rect" id="Node000008" href="$classcepgen_1_1CrystalBallModel.html" title="Double&#45;sided Crystal Ball: Gaussian core flanked by power&#45;law tails (x=(m&#45;mu)/sigma) core: exp(&#45;x^2/2..." alt="" coords="164,446,289,476"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="229,412,229,446,224,446,224,412"/>
+<area shape="rect" id="Node000010" href="$classcepgen_1_1GaussianModel.html" title="Gaussian of mean M and width sigma." alt="" coords="313,446,428,476"/>
+<area shape="poly" id="edge10_Node000001_Node000010" title=" " alt="" coords="267,402,345,444,343,448,265,407"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="106,288,347,318"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="229,333,229,367,224,367,224,333"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="135,138,275,168"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="212,183,227,288,222,288,207,184"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="181,5,261,35"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="220,51,209,138,204,137,215,50"/>
+<area shape="rect" id="Node000006" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="242,84,381,114"/>
+<area shape="poly" id="edge6_Node000006_Node000004" title=" " alt="" coords="251,43,297,82,293,86,247,47"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1NamedModule.html" title="Base runtime module object." alt="" coords="242,192,384,221"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="292,235,241,290,237,286,288,231"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="315,130,315,191,310,191,309,130"/>
+<area shape="rect" id="Node000009" href="$classcepgen_1_1DoubleCrystalBallModel.html" title="Double&#45;sided Crystal Ball: Gaussian core flanked by power&#45;law tails (x=(m&#45;mu)/sigma) core: exp(&#45;x^2/2..." alt="" coords="142,525,311,555"/>
+<area shape="poly" id="edge9_Node000008_Node000009" title=" " alt="" coords="229,491,229,525,224,525,224,491"/>
+</map>

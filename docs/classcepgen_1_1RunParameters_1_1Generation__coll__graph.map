@@ -1,0 +1,12 @@
+<map id="RunParameters::Generation" name="RunParameters::Generation">
+<area shape="rect" id="Node000001" title="Collection of events generation parameters." alt="" coords="9,357,204,386"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1SteeredObject.html" title=" " alt="" coords="5,278,208,307"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="109,323,109,356,104,356,104,323"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="61,102,141,132"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="105,148,109,277,103,277,99,148"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="122,181,262,211"/>
+<area shape="poly" id="edge5_Node000005_Node000003" title=" " alt="" coords="131,140,177,179,174,183,127,144"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1ParametersList.html" title=" " alt="" coords="44,5,158,35"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="104,51,104,102,99,102,99,51"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="171,224,121,279,117,275,167,220"/>
+</map>

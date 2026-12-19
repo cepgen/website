@@ -1,0 +1,11 @@
+<map id="Hist2D" name="Hist2D">
+<area shape="rect" id="Node000001" title="2D histogram container" alt="" coords="32,219,96,249"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1utils_1_1Histogram.html" title="Generic container for binned distributions." alt="" coords="5,140,91,170"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="57,185,64,218,58,219,51,186"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1utils_1_1Drawable.html" title="A generic object which can be drawn in the standard output." alt="" coords="115,140,194,170"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="128,182,82,221,79,217,125,178"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="82,5,139,35"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="115,50,119,82,129,115,144,138,139,141,124,117,114,83,109,51"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1utils_1_1Drawable_1_1AxisInfo.html" title="Metadata for an axis." alt="" coords="164,5,236,35"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="195,51,173,117,164,140,159,138,168,115,189,49"/>
+</map>

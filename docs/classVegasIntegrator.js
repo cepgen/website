@@ -1,0 +1,36 @@
+var classVegasIntegrator =
+[
+    [ "Mode", "classVegasIntegrator.html#a46c8a310cf4c094f8c80e1cb8dc1f911", [
+      [ "importance", "classVegasIntegrator.html#a46c8a310cf4c094f8c80e1cb8dc1f911a7170f2678a3e108baac4fa8744f39743", null ],
+      [ "importanceOnly", "classVegasIntegrator.html#a46c8a310cf4c094f8c80e1cb8dc1f911a260312bdeeba78d97bf5699b14f6dc8b", null ],
+      [ "stratified", "classVegasIntegrator.html#a46c8a310cf4c094f8c80e1cb8dc1f911a2cbb3f454375ac06336e0c6d6dc4cdc1", null ]
+    ] ],
+    [ "VegasIntegrator", "classVegasIntegrator.html#a677952dd87119e4971bc26cd92976d5a", null ],
+    [ "description", "classVegasIntegrator.html#a8004d5d39dd15b14f1ef867f03a4c419", null ],
+    [ "integrate", "classVegasIntegrator.html#a6a4286c420a6a475562ef72f7c4e25bf", null ],
+    [ "integrate", "classVegasIntegrator.html#a2cb71c1538fb2d9e548769c24ca999a7", null ],
+    [ "integrate", "classVegasIntegrator.html#a0a64650ad0256e89a74537f70088684b", null ],
+    [ "name", "classVegasIntegrator.html#a24dcbf29c0d6cd766009a182a6484e3b", null ],
+    [ "oneDimensional", "classVegasIntegrator.html#a9a923e76a23ed7e107820f358a4bbc21", null ],
+    [ "operator!=", "classVegasIntegrator.html#ae578581d9ff89db5bb489dcd13998fee", null ],
+    [ "operator==", "classVegasIntegrator.html#a9e630321bf9085c9c70b0699dffb827b", null ],
+    [ "parameters", "classVegasIntegrator.html#ac69e49aa9b8baf9e2d293550c3b7617e", null ],
+    [ "prepare", "classVegasIntegrator.html#ad55a6f3236487e4f4a5dc81f39b38850", null ],
+    [ "run", "classVegasIntegrator.html#aa4fde98b44c049d97b062970a2a48a4b", null ],
+    [ "setDescribedParameters", "classVegasIntegrator.html#a171f4e35731ba252f0b18f4374a9f05d", null ],
+    [ "setParameters", "classVegasIntegrator.html#aaf564c310033a85ac48a26637411c3eb", null ],
+    [ "singleThreaded", "classVegasIntegrator.html#ada8cf874e838b0b07a6f0a00782c5707", null ],
+    [ "steer", "classVegasIntegrator.html#afc7e8cc9c61474c08e7cf49aae94de02", null ],
+    [ "steerAs", "classVegasIntegrator.html#a56e6227286981ac09b14f0d4f11c2465", null ],
+    [ "steerName", "classVegasIntegrator.html#a19b7692e1a2bc9c7fc94cb42931ad246", null ],
+    [ "steerPath", "classVegasIntegrator.html#adef57ea86345bdc0b63fb0fa7fe6c50e", null ],
+    [ "operator<<", "classVegasIntegrator.html#ae46f06d5b67d295919c8b07768e781e1", null ],
+    [ "function_", "classVegasIntegrator.html#aaba25bd3f7215f0fd57c37814f4bba12", null ],
+    [ "gsl_function_", "classVegasIntegrator.html#a6cd23b5815e57470c56fcf1b317175ad", null ],
+    [ "name_", "classVegasIntegrator.html#a723d30392e2c4f36252de0528a1b246d", null ],
+    [ "params_", "classVegasIntegrator.html#a6e7d01d5cedf376930b50d74505f9471", null ],
+    [ "random_generator_", "classVegasIntegrator.html#ab9ffd48f8647c19db3c2fafd82c6c394", null ],
+    [ "verbosity_", "classVegasIntegrator.html#aa0c7539e6179c9463617497b7832ae47", null ],
+    [ "x_high_", "classVegasIntegrator.html#a18d001131347772e56a71e497915e1e8", null ],
+    [ "x_low_", "classVegasIntegrator.html#aa14b6ea25a32703ced21df0d4a6150db", null ]
+];

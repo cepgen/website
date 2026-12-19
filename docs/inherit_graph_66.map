@@ -1,0 +1,15 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" href="$structcepgen_1_1Message.html" title="A generic message type." alt="" coords="22,59,99,88"/>
+<area shape="rect" id="Node000001" href="$classcepgen_1_1Exception.html" title="Standard exception message." alt="" coords="202,112,283,142"/>
+<area shape="poly" id="edge332_Node000000_Node000001" title=" " alt="" coords="114,86,202,113,201,118,113,91"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1LoggedMessage.html" title="A simple exception handler." alt="" coords="181,5,304,35"/>
+<area shape="poly" id="edge334_Node000000_Node000005" title=" " alt="" coords="113,56,188,33,190,38,114,61"/>
+<area shape="rect" id="Node000006" href="$structcepgen_1_1NullStream.html" title="Placeholder for debugging messages if logging threshold is not reached." alt="" coords="198,59,287,88"/>
+<area shape="poly" id="edge335_Node000000_Node000006" title=" " alt="" coords="114,71,198,71,198,76,114,76"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1python_1_1Error.html" title=" " alt="" coords="369,112,422,142"/>
+<area shape="poly" id="edge333_Node000001_Node000002" title=" " alt="" coords="299,124,368,124,368,130,299,130"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,139,116,168"/>
+<area shape="poly" id="edge336_Node000003_Node000001" title=" " alt="" coords="131,141,201,130,202,135,131,146"/>
+<area shape="rect" id="Node000004" href="$structcepgen_1_1utils_1_1RunAbortedException.html" title="Exception raised when the user terminates the process." alt="" coords="164,165,321,195"/>
+<area shape="poly" id="edge337_Node000003_Node000004" title=" " alt="" coords="131,161,164,166,163,171,131,166"/>
+</map>

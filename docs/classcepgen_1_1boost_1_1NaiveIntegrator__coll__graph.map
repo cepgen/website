@@ -1,0 +1,18 @@
+<map id="NaiveIntegrator" name="NaiveIntegrator">
+<area shape="rect" id="Node000001" title="Boost&#39;s Naive integration algorithm." alt="" coords="45,543,166,573"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1Integrator.html" title="Integration algorithm." alt="" coords="62,464,149,494"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="108,509,108,543,103,543,103,509"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="5,385,206,415"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="108,430,108,464,103,464,103,430"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="15,235,154,264"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="91,280,106,384,101,385,86,280"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="60,102,140,132"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="99,147,89,235,83,234,94,147"/>
+<area shape="rect" id="Node000008" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="121,181,261,211"/>
+<area shape="poly" id="edge8_Node000008_Node000005" title=" " alt="" coords="130,140,176,179,173,183,126,144"/>
+<area shape="rect" id="Node000006" href="$classcepgen_1_1ParametersList.html" title=" " alt="" coords="43,5,157,35"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="103,51,103,102,98,102,98,51"/>
+<area shape="rect" id="Node000007" href="$classcepgen_1_1NamedModule.html" title="Base runtime module object." alt="" coords="121,288,263,318"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="171,331,120,386,116,383,167,328"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="194,226,195,288,189,288,189,227"/>
+</map>

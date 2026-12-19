@@ -1,0 +1,32 @@
+<map id="EventModifier" name="EventModifier">
+<area shape="rect" id="Node000001" title="Class template to interface (external/internal) events modification algorithms." alt="" coords="287,446,396,476"/>
+<area shape="rect" id="Node000008" href="$classResonanceMassSmearing.html" title="À&#45;posteriori Breit&#45;Wigner smearing of the masses of an on&#45;shell resonance pair." alt="" coords="5,525,184,555"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="283,483,141,527,139,522,281,478"/>
+<area shape="rect" id="Node000009" href="$classcepgen_1_1hadr_1_1Hadroniser.html" title="Class template to define any hadroniser as a general object with defined methods." alt="" coords="208,525,298,555"/>
+<area shape="poly" id="edge9_Node000001_Node000009" title=" " alt="" coords="315,488,271,527,267,523,312,484"/>
+<area shape="rect" id="Node000014" href="$classcepgen_1_1photos_1_1PhotosFilter.html" title="Interface to the Photos decay routine." alt="" coords="322,525,419,555"/>
+<area shape="poly" id="edge14_Node000001_Node000014" title=" " alt="" coords="354,490,368,524,363,526,350,492"/>
+<area shape="rect" id="Node000015" href="$classcepgen_1_1tauola_1_1TauolaFilter.html" title="Interface to the Tauola decay routine." alt="" coords="443,525,535,555"/>
+<area shape="poly" id="edge15_Node000001_Node000015" title=" " alt="" coords="383,481,463,523,461,527,381,486"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1EventHandler.html" title="Class template for modules interacting with events." alt="" coords="288,367,394,397"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="344,412,344,446,339,446,339,412"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="231,288,451,318"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="344,333,344,367,339,367,339,333"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="250,138,390,168"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="327,183,342,288,337,288,321,184"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="296,5,376,35"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="335,51,324,138,319,137,330,50"/>
+<area shape="rect" id="Node000007" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="357,84,496,114"/>
+<area shape="poly" id="edge7_Node000007_Node000005" title=" " alt="" coords="366,43,412,82,408,86,362,47"/>
+<area shape="rect" id="Node000006" href="$classcepgen_1_1NamedModule.html" title="Base runtime module object." alt="" coords="357,192,499,221"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="407,235,356,290,352,286,403,231"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="430,130,430,191,425,191,424,130"/>
+<area shape="rect" id="Node000010" href="$classcepgen_1_1herwig6_1_1Hadroniser.html" title="Interface to the Herwig 6 cluster hadronisation algorithm for the dissociated beam systems." alt="" coords="36,604,126,634"/>
+<area shape="poly" id="edge10_Node000009_Node000010" title=" " alt="" coords="209,564,114,606,111,601,207,559"/>
+<area shape="rect" id="Node000011" href="$classcepgen_1_1pythia6_1_1Hadroniser.html" title="Interface to the Pythia 6 algorithm." alt="" coords="151,604,241,634"/>
+<area shape="poly" id="edge11_Node000009_Node000011" title=" " alt="" coords="236,569,208,606,204,602,231,566"/>
+<area shape="rect" id="Node000012" href="$classcepgen_1_1pythia8_1_1Hadroniser.html" title="Interface to the Pythia 8 hadronisation algorithm." alt="" coords="265,604,356,634"/>
+<area shape="poly" id="edge12_Node000009_Node000012" title=" " alt="" coords="275,566,302,602,298,606,271,569"/>
+<area shape="rect" id="Node000013" href="$classcepgen_1_1sherpa_1_1Hadroniser.html" title="Interface to the Sherpa fragmentation (AHADIC++ cluster model by default) and hadron decays (HADRONS+..." alt="" coords="380,604,470,634"/>
+<area shape="poly" id="edge13_Node000009_Node000013" title=" " alt="" coords="300,559,395,601,393,606,298,564"/>
+</map>

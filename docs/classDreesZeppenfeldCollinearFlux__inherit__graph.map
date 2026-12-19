@@ -1,0 +1,18 @@
+<map id="DreesZeppenfeldCollinearFlux" name="DreesZeppenfeldCollinearFlux">
+<area shape="rect" id="Node000001" title="Virtuality&#45;dependent Drees&#45;Zeppenfeld photon flux." alt="" coords="5,525,215,555"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1CollinearFlux.html" title="Base object for a collinear parton flux parameterisation." alt="" coords="60,446,160,476"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="113,491,113,525,107,525,107,491"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1PartonFlux.html" title="A general factorised parton flux modelling." alt="" coords="66,367,154,397"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="113,412,113,446,107,446,107,412"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="9,288,211,318"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="113,333,113,367,107,367,107,333"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="19,138,158,168"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="96,183,111,288,105,288,90,184"/>
+<area shape="rect" id="Node000006" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="65,5,145,35"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="104,51,93,138,88,137,98,50"/>
+<area shape="rect" id="Node000008" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="126,84,265,114"/>
+<area shape="poly" id="edge8_Node000008_Node000006" title=" " alt="" coords="134,43,181,82,177,86,131,47"/>
+<area shape="rect" id="Node000007" href="$classcepgen_1_1NamedModule.html" title="Base runtime module object." alt="" coords="126,192,268,221"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="176,235,125,290,121,286,172,231"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="198,130,199,191,194,191,193,130"/>
+</map>

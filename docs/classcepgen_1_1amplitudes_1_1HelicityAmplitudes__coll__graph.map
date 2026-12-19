@@ -1,0 +1,16 @@
+<map id="HelicityAmplitudes" name="HelicityAmplitudes">
+<area shape="rect" id="Node000001" title="Amplitudes computational tool, as developed by Nachtmann et al. ." alt="" coords="62,464,199,494"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="5,385,256,415"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="133,430,133,464,128,464,128,430"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="40,235,179,264"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="116,280,131,384,126,385,111,280"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="85,102,165,132"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="124,147,114,235,108,234,119,147"/>
+<area shape="rect" id="Node000007" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="146,181,286,211"/>
+<area shape="poly" id="edge7_Node000007_Node000004" title=" " alt="" coords="155,140,201,179,198,183,151,144"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1ParametersList.html" title=" " alt="" coords="68,5,182,35"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="128,51,128,102,123,102,123,51"/>
+<area shape="rect" id="Node000006" href="$classcepgen_1_1NamedModule.html" title="Base runtime module object." alt="" coords="146,288,288,318"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="196,331,145,386,141,383,192,328"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="219,226,220,288,214,288,214,227"/>
+</map>

@@ -1,0 +1,16 @@
+<map id="GaussKronrodIntegrator&lt; N &gt;" name="GaussKronrodIntegrator&lt; N &gt;">
+<area shape="rect" id="Node000001" title="Boost Gauss&#45;Kronrod integration algorithm." alt="" coords="5,446,211,476"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1Integrator.html" title="Integration algorithm." alt="" coords="65,367,151,397"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="111,412,111,446,105,446,105,412"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="8,288,208,318"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="111,333,111,367,105,367,105,333"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="17,138,156,168"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="94,183,109,288,103,288,88,184"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="63,5,143,35"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="102,51,91,138,86,137,96,50"/>
+<area shape="rect" id="Node000007" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="124,84,263,114"/>
+<area shape="poly" id="edge7_Node000007_Node000005" title=" " alt="" coords="132,43,179,82,175,86,129,47"/>
+<area shape="rect" id="Node000006" href="$classcepgen_1_1NamedModule.html" title="Base runtime module object." alt="" coords="124,192,266,221"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="174,235,123,290,119,286,170,231"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="196,130,197,191,192,191,191,130"/>
+</map>

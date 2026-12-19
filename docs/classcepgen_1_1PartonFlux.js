@@ -1,0 +1,27 @@
+var classcepgen_1_1PartonFlux =
+[
+    [ "PartonFlux", "classcepgen_1_1PartonFlux.html#a1bde3fb2d8efa2ca7a25b0fd6958b234", null ],
+    [ "description", "classcepgen_1_1PartonFlux.html#ac4ca4798147dbcbd2dd66db5a3ef9ade", null ],
+    [ "fragmenting", "classcepgen_1_1PartonFlux.html#a3ddc3e36a84fdb83664efb6878160829", null ],
+    [ "initialise", "classcepgen_1_1PartonFlux.html#a89956b8c1a96ea118fcf13774b2f9b72", null ],
+    [ "ktFactorised", "classcepgen_1_1PartonFlux.html#a79a16a373a5e836c833f858e807eb8c7", null ],
+    [ "mass2", "classcepgen_1_1PartonFlux.html#ab9ad5c53fe9c4977daaf0464e9190555", null ],
+    [ "name", "classcepgen_1_1PartonFlux.html#a24dcbf29c0d6cd766009a182a6484e3b", null ],
+    [ "operator!=", "classcepgen_1_1PartonFlux.html#ae578581d9ff89db5bb489dcd13998fee", null ],
+    [ "operator==", "classcepgen_1_1PartonFlux.html#a9e630321bf9085c9c70b0699dffb827b", null ],
+    [ "parameters", "classcepgen_1_1PartonFlux.html#ac69e49aa9b8baf9e2d293550c3b7617e", null ],
+    [ "partonPdgId", "classcepgen_1_1PartonFlux.html#a3b76d96f0c44f2ee3012db1dbf0471e2", null ],
+    [ "setDescribedParameters", "classcepgen_1_1PartonFlux.html#a171f4e35731ba252f0b18f4374a9f05d", null ],
+    [ "setParameters", "classcepgen_1_1PartonFlux.html#aaf564c310033a85ac48a26637411c3eb", null ],
+    [ "singleThreaded", "classcepgen_1_1PartonFlux.html#ada8cf874e838b0b07a6f0a00782c5707", null ],
+    [ "steer", "classcepgen_1_1PartonFlux.html#afc7e8cc9c61474c08e7cf49aae94de02", null ],
+    [ "steerAs", "classcepgen_1_1PartonFlux.html#a56e6227286981ac09b14f0d4f11c2465", null ],
+    [ "steerName", "classcepgen_1_1PartonFlux.html#a19b7692e1a2bc9c7fc94cb42931ad246", null ],
+    [ "steerPath", "classcepgen_1_1PartonFlux.html#adef57ea86345bdc0b63fb0fa7fe6c50e", null ],
+    [ "alpha_over_pi_", "classcepgen_1_1PartonFlux.html#a16644e1357da56a8e2b4fd756cdbad2f", null ],
+    [ "mp2_", "classcepgen_1_1PartonFlux.html#a6eba0a8b6506b794da5ae08698537fd7", null ],
+    [ "mp_", "classcepgen_1_1PartonFlux.html#aefa700ec0edf86f9d358c4cdeb6283c9", null ],
+    [ "name_", "classcepgen_1_1PartonFlux.html#a723d30392e2c4f36252de0528a1b246d", null ],
+    [ "params_", "classcepgen_1_1PartonFlux.html#a6e7d01d5cedf376930b50d74505f9471", null ],
+    [ "x_range_", "classcepgen_1_1PartonFlux.html#a8c7d556bc1b8c397af90ea4beccf4c9d", null ]
+];

@@ -1,0 +1,28 @@
+var dir_774e01760db69bc824c70d4a609d66ef =
+[
+    [ "__init__.py", "python__modules_2StructureFunctions_2____init_____8py.html", null ],
+    [ "allm91_cfi.py", "allm91__cfi_8py.html", "allm91__cfi_8py" ],
+    [ "allm97_cfi.py", "allm97__cfi_8py.html", "allm97__cfi_8py" ],
+    [ "apfelppEvol_cfi.py", "apfelppEvol__cfi_8py.html", "apfelppEvol__cfi_8py" ],
+    [ "blockDurandHa_cfi.py", "blockDurandHa__cfi_8py.html", "blockDurandHa__cfi_8py" ],
+    [ "bodekKangXu_cfi.py", "bodekKangXu__cfi_8py.html", "bodekKangXu__cfi_8py" ],
+    [ "capella_cfi.py", "capella__cfi_8py.html", "capella__cfi_8py" ],
+    [ "christyBosted_cfi.py", "christyBosted__cfi_8py.html", "christyBosted__cfi_8py" ],
+    [ "clas_cfi.py", "clas__cfi_8py.html", "clas__cfi_8py" ],
+    [ "donnachieLandshoff_cfi.py", "donnachieLandshoff__cfi_8py.html", "donnachieLandshoff__cfi_8py" ],
+    [ "fioreBrasse_cfi.py", "fioreBrasse__cfi_8py.html", "fioreBrasse__cfi_8py" ],
+    [ "fioreBrasseAlt_cfi.py", "fioreBrasseAlt__cfi_8py.html", "fioreBrasseAlt__cfi_8py" ],
+    [ "gd07p_cfi.py", "gd07p__cfi_8py.html", "gd07p__cfi_8py" ],
+    [ "gd11p_cfi.py", "gd11p__cfi_8py.html", "gd11p__cfi_8py" ],
+    [ "herwig6_cfi.py", "modules_2StructureFunctions_2herwig6__cfi_8py.html", "modules_2StructureFunctions_2herwig6__cfi_8py" ],
+    [ "htALLM_cfi.py", "htALLM__cfi_8py.html", "htALLM__cfi_8py" ],
+    [ "htALLMft_cfi.py", "htALLMft__cfi_8py.html", "htALLMft__cfi_8py" ],
+    [ "kulaginBarinov_cfi.py", "kulaginBarinov__cfi_8py.html", "kulaginBarinov__cfi_8py" ],
+    [ "lhapdf_cfi.py", "StructureFunctions_2lhapdf__cfi_8py.html", "StructureFunctions_2lhapdf__cfi_8py" ],
+    [ "luxLike_cfi.py", "luxLike__cfi_8py.html", "luxLike__cfi_8py" ],
+    [ "mstwGrid_cfi.py", "mstwGrid__cfi_8py.html", "mstwGrid__cfi_8py" ],
+    [ "shamov_cfi.py", "shamov__cfi_8py.html", "shamov__cfi_8py" ],
+    [ "suriYennie_cfi.py", "suriYennie__cfi_8py.html", "suriYennie__cfi_8py" ],
+    [ "suriYennieAlt_cfi.py", "suriYennieAlt__cfi_8py.html", "suriYennieAlt__cfi_8py" ],
+    [ "szczurekUleshchenko_cfi.py", "szczurekUleshchenko__cfi_8py.html", "szczurekUleshchenko__cfi_8py" ]
+];

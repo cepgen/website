@@ -1,0 +1,22 @@
+<map id="Parameterisation" name="Parameterisation">
+<area shape="rect" id="Node000001" title="A generic modelling of the &#160;ratio." alt="" coords="84,367,211,397"/>
+<area shape="rect" id="Node000007" href="$classcepgen_1_1sigrat_1_1CLAS.html" title="CLAS experimental R measurement." alt="" coords="5,446,58,476"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="115,408,54,448,51,444,112,404"/>
+<area shape="rect" id="Node000008" href="$classcepgen_1_1sigrat_1_1E143.html" title="E143 experimental R measurement ." alt="" coords="81,446,134,476"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="136,412,117,447,112,445,131,410"/>
+<area shape="rect" id="Node000009" href="$classcepgen_1_1sigrat_1_1R1990.html" title="SLAC experimental R measurement ." alt="" coords="158,446,220,476"/>
+<area shape="poly" id="edge9_Node000001_Node000009" title=" " alt="" coords="165,410,184,445,179,447,160,412"/>
+<area shape="rect" id="Node000010" href="$classcepgen_1_1sigrat_1_1SibirtsevBlunden.html" title="Sibirtsev &amp; Blunden parameterisation of the R ratio ." alt="" coords="244,446,369,476"/>
+<area shape="poly" id="edge10_Node000001_Node000010" title=" " alt="" coords="191,402,278,444,276,448,189,406"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="27,288,268,318"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="150,333,150,367,145,367,145,333"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="57,138,196,168"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="133,183,148,288,143,288,128,184"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="102,5,182,35"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="141,51,131,138,125,137,136,50"/>
+<area shape="rect" id="Node000006" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="163,84,303,114"/>
+<area shape="poly" id="edge6_Node000006_Node000004" title=" " alt="" coords="172,43,218,82,215,86,168,47"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1NamedModule.html" title="Base runtime module object." alt="" coords="163,192,305,221"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="213,235,162,290,158,286,209,231"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="236,130,237,191,231,191,231,130"/>
+</map>

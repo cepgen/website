@@ -1,0 +1,10 @@
+<map id="Beam" name="Beam">
+<area shape="rect" id="Node000001" title="Incoming beams characteristics." alt="" coords="61,260,118,290"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1SteeredObject.html" title=" " alt="" coords="5,181,174,211"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="92,226,92,260,87,260,87,226"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="44,5,124,35"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="88,51,92,181,86,181,82,51"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="105,84,245,114"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="114,43,160,82,157,86,110,47"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="154,127,104,182,100,179,150,124"/>
+</map>

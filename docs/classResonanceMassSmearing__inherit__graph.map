@@ -1,0 +1,18 @@
+<map id="ResonanceMassSmearing" name="ResonanceMassSmearing">
+<area shape="rect" id="Node000001" title="À&#45;posteriori Breit&#45;Wigner smearing of the masses of an on&#45;shell resonance pair." alt="" coords="26,525,205,555"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1EventModifier.html" title="Class template to interface (external/internal) events modification algorithms." alt="" coords="61,446,170,476"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="118,491,118,525,113,525,113,491"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1EventHandler.html" title="Class template for modules interacting with events." alt="" coords="62,367,169,397"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="118,412,118,446,113,446,113,412"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="5,288,226,318"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="118,333,118,367,113,367,113,333"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="25,138,164,168"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="101,183,116,288,111,288,96,184"/>
+<area shape="rect" id="Node000006" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="70,5,150,35"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="109,51,99,138,93,137,104,50"/>
+<area shape="rect" id="Node000008" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="131,84,271,114"/>
+<area shape="poly" id="edge8_Node000008_Node000006" title=" " alt="" coords="140,43,186,82,183,86,136,47"/>
+<area shape="rect" id="Node000007" href="$classcepgen_1_1NamedModule.html" title="Base runtime module object." alt="" coords="131,192,273,221"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="181,235,130,290,126,286,177,231"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="204,130,205,191,199,191,199,130"/>
+</map>

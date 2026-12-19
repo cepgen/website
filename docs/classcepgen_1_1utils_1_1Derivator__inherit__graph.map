@@ -1,0 +1,20 @@
+<map id="Derivator" name="Derivator">
+<area shape="rect" id="Node000001" title=" " alt="" coords="200,367,281,397"/>
+<area shape="rect" id="Node000007" href="$classGSLDerivator.html" title=" " alt="" coords="5,446,111,476"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="194,406,92,448,90,443,192,401"/>
+<area shape="rect" id="Node000008" href="$classcepgen_1_1boost_1_1FiniteDifferenceDerivator.html" title="Finite difference derivation algorithm." alt="" coords="135,446,347,476"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="243,412,243,446,238,446,238,412"/>
+<area shape="rect" id="Node000009" href="$classcepgen_1_1root_1_1Derivator.html" title=" " alt="" coords="371,446,452,476"/>
+<area shape="poly" id="edge9_Node000001_Node000009" title=" " alt="" coords="287,401,381,443,379,448,285,406"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="143,288,338,318"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="243,333,243,367,238,367,238,333"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="150,138,289,168"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="226,183,241,288,236,288,221,184"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="195,5,276,35"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="234,51,224,138,218,137,229,50"/>
+<area shape="rect" id="Node000006" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="256,84,396,114"/>
+<area shape="poly" id="edge6_Node000006_Node000004" title=" " alt="" coords="265,43,311,82,308,86,262,47"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1NamedModule.html" title="Base runtime module object." alt="" coords="256,192,399,221"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="306,235,255,290,252,286,302,231"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="329,130,330,191,324,191,324,130"/>
+</map>

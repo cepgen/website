@@ -1,0 +1,70 @@
+<map id="Parameterisation" name="Parameterisation">
+<area shape="rect" id="Node000001" title="Base object for the parameterisation of nucleon structure functions." alt="" coords="1074,459,1201,488"/>
+<area shape="rect" id="Node000007" href="$classcepgen_1_1apfel_1_1EvolutionStructureFunctions.html" title=" " alt="" coords="1250,5,1446,35"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="1140,443,1153,351,1175,232,1190,172,1207,118,1226,74,1248,45,1266,33,1269,38,1252,49,1231,77,1212,120,1195,173,1180,233,1158,352,1145,444"/>
+<area shape="rect" id="Node000008" href="$classcepgen_1_1apfelpp_1_1EvolutionStructureFunctions.html" title=" " alt="" coords="1250,59,1446,88"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="1135,443,1138,372,1153,278,1167,229,1187,181,1214,136,1249,98,1266,87,1269,91,1252,102,1218,140,1192,183,1172,230,1158,279,1144,372,1140,443"/>
+<area shape="rect" id="Node000009" href="$classcepgen_1_1herwig6_1_1StructureFunctions.html" title=" " alt="" coords="1279,112,1417,142"/>
+<area shape="poly" id="edge9_Node000001_Node000009" title=" " alt="" coords="1137,443,1144,381,1161,303,1176,261,1194,221,1219,184,1249,151,1277,135,1280,140,1252,156,1223,187,1199,224,1180,263,1166,304,1149,382,1142,444"/>
+<area shape="rect" id="Node000010" href="$classcepgen_1_1strfun_1_1ALLM.html" title="parameterisation by Abramowicz, Levin, Levy, and Maor" alt="" coords="1320,165,1376,195"/>
+<area shape="poly" id="edge10_Node000001_Node000010" title=" " alt="" coords="1140,442,1150,391,1170,327,1202,261,1223,231,1249,205,1265,194,1283,186,1319,179,1320,184,1285,191,1267,199,1252,209,1227,235,1207,264,1175,329,1156,392,1145,444"/>
+<area shape="rect" id="Node000017" href="$classcepgen_1_1strfun_1_1BlockDurandHa.html" title="parameterisation from Block, Durand, and Ha" alt="" coords="1289,219,1407,248"/>
+<area shape="poly" id="edge17_Node000001_Node000017" title=" " alt="" coords="1143,443,1157,402,1178,352,1208,301,1227,278,1249,258,1267,246,1288,239,1290,244,1270,251,1252,262,1231,282,1213,304,1183,354,1162,404,1148,445"/>
+<area shape="rect" id="Node000018" href="$classcepgen_1_1strfun_1_1BodekKangXu.html" title="modelling by Bodek, Kang, and Xu" alt="" coords="1294,272,1402,302"/>
+<area shape="poly" id="edge18_Node000001_Node000018" title=" " alt="" coords="1149,443,1187,376,1215,341,1249,311,1270,300,1292,292,1294,297,1272,305,1252,316,1219,345,1192,379,1154,446"/>
+<area shape="rect" id="Node000019" href="$classcepgen_1_1strfun_1_1CLAS.html" title="CLAS parameterisation for nucleon data at &#160;&gt; 0.5 GeV &#160;and &#160;&gt; 0.15." alt="" coords="1322,325,1374,355"/>
+<area shape="poly" id="edge19_Node000001_Node000019" title=" " alt="" coords="1158,445,1197,403,1222,382,1249,364,1286,349,1321,341,1322,346,1287,354,1252,369,1225,387,1201,407,1162,449"/>
+<area shape="rect" id="Node000020" href="$classcepgen_1_1strfun_1_1CapellaEtAl.html" title="Low&#45;x structure functions, valid for the range &#160;GeV^2 ." alt="" coords="1303,379,1393,408"/>
+<area shape="poly" id="edge20_Node000001_Node000020" title=" " alt="" coords="1180,449,1249,418,1302,401,1304,406,1251,423,1182,454"/>
+<area shape="rect" id="Node000021" href="$classcepgen_1_1strfun_1_1ChristyBosted.html" title="parameterisation by Christy and Bosted" alt="" coords="1294,432,1402,462"/>
+<area shape="poly" id="edge21_Node000001_Node000021" title=" " alt="" coords="1216,461,1293,451,1294,456,1217,466"/>
+<area shape="rect" id="Node000022" href="$classcepgen_1_1strfun_1_1DonnachieLandshoff.html" title="F2 parameterisation for Q^2 &lt; 10 GeV^2 ." alt="" coords="1274,485,1422,515"/>
+<area shape="poly" id="edge22_Node000001_Node000022" title=" " alt="" coords="1217,481,1274,488,1273,493,1217,486"/>
+<area shape="rect" id="Node000023" href="$classcepgen_1_1strfun_1_1FioreBrasse.html" title="structure functions parameterisation by Fiore et al &#160;and Brasse et al." alt="" coords="1301,539,1395,568"/>
+<area shape="poly" id="edge23_Node000001_Node000023" title=" " alt="" coords="1182,493,1251,524,1302,540,1300,545,1249,529,1180,498"/>
+<area shape="rect" id="Node000025" href="$classcepgen_1_1strfun_1_1KulaginBarinov.html" title="Kulagin and Barinov hybrid parameterisation ." alt="" coords="1291,592,1405,622"/>
+<area shape="poly" id="edge25_Node000001_Node000025" title=" " alt="" coords="1162,498,1201,540,1225,560,1252,578,1291,594,1289,599,1249,583,1222,565,1197,544,1158,502"/>
+<area shape="rect" id="Node000026" href="$classcepgen_1_1strfun_1_1PartonicParameterisation.html" title="Generic partonic level perturbative structure functions built from an external PDFs grid." alt="" coords="1259,645,1437,675"/>
+<area shape="poly" id="edge26_Node000001_Node000026" title=" " alt="" coords="1154,501,1192,568,1219,602,1252,631,1272,643,1270,647,1249,636,1215,606,1187,571,1149,504"/>
+<area shape="rect" id="Node000029" href="$classcepgen_1_1strfun_1_1Schaefer.html" title="LUX&#45;like hybrid modelling of &#160;structure functions." alt="" coords="1310,699,1386,728"/>
+<area shape="poly" id="edge29_Node000001_Node000029" title=" " alt="" coords="1148,502,1162,543,1183,593,1213,643,1231,665,1252,685,1280,700,1310,708,1309,713,1278,705,1249,689,1227,669,1208,646,1178,595,1157,545,1143,504"/>
+<area shape="rect" id="Node000030" href="$classcepgen_1_1strfun_1_1Shamov.html" title=" " alt="" coords="1313,752,1383,782"/>
+<area shape="poly" id="edge30_Node000001_Node000030" title=" " alt="" coords="1145,503,1156,555,1175,618,1207,683,1227,712,1252,738,1281,755,1313,762,1312,767,1279,759,1249,742,1223,716,1202,686,1170,620,1151,556,1140,504"/>
+<area shape="rect" id="Node000031" href="$classcepgen_1_1strfun_1_1SuriYennie.html" title="modelling by Suri and Yennie" alt="" coords="1304,805,1392,835"/>
+<area shape="poly" id="edge31_Node000001_Node000031" title=" " alt="" coords="1143,504,1150,564,1168,642,1182,683,1200,723,1224,759,1252,791,1277,807,1305,815,1303,820,1275,812,1249,796,1219,763,1196,725,1177,685,1163,644,1145,565,1138,504"/>
+<area shape="rect" id="Node000033" href="$classcepgen_1_1strfun_1_1SzczurekUleshchenko.html" title="Szczurek and Uleshchenko modelling of &#160;based on GRV parton content ." alt="" coords="1271,859,1425,888"/>
+<area shape="poly" id="edge33_Node000001_Node000033" title=" " alt="" coords="1141,504,1145,574,1160,666,1174,715,1194,762,1219,806,1252,845,1272,858,1269,862,1249,849,1215,810,1189,765,1169,717,1155,667,1140,575,1136,504"/>
+<area shape="rect" id="Node000034" href="$classmstw_1_1Grid.html" title="A MSTW &#160;structure functions grid interpolator." alt="" coords="1324,912,1372,942"/>
+<area shape="poly" id="edge34_Node000001_Node000034" title=" " alt="" coords="1145,503,1159,594,1181,713,1213,826,1232,869,1252,898,1268,910,1287,917,1324,924,1323,929,1285,922,1266,914,1248,902,1227,872,1208,828,1176,714,1153,595,1140,504"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="783,459,1024,488"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1040,471,1073,471,1073,476,1040,476"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="298,436,438,466"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="453,452,783,466,783,471,453,457"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="5,463,86,492"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="101,468,109,467,298,452,298,457,110,472,102,473"/>
+<area shape="rect" id="Node000006" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="135,488,274,518"/>
+<area shape="poly" id="edge6_Node000006_Node000004" title=" " alt="" coords="102,484,135,489,134,494,101,489"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1NamedModule.html" title="Base runtime module object." alt="" coords="462,488,604,518"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="619,496,759,486,782,484,783,489,759,491,620,501"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="290,500,461,500,461,506,290,506"/>
+<area shape="rect" id="Node000011" href="$structcepgen_1_1strfun_1_1ALLM91.html" title="Pre&#45;HERA data fit (694 data points)" alt="" coords="1554,32,1626,62"/>
+<area shape="poly" id="edge11_Node000010_Node000011" title=" " alt="" coords="1391,173,1419,165,1444,151,1460,133,1468,113,1476,92,1493,71,1522,56,1553,48,1554,53,1524,61,1497,76,1480,94,1473,114,1465,135,1447,156,1421,170,1392,178"/>
+<area shape="rect" id="Node000012" href="$structcepgen_1_1strfun_1_1ALLM97.html" title="Fixed target and HERA photoproduction total cross&#45;sections (1356 points)" alt="" coords="1554,85,1626,115"/>
+<area shape="poly" id="edge12_Node000010_Node000012" title=" " alt="" coords="1390,168,1445,151,1469,138,1494,124,1552,106,1554,111,1496,129,1472,143,1447,156,1392,173"/>
+<area shape="rect" id="Node000013" href="$structcepgen_1_1strfun_1_1GD07p.html" title=" " alt="" coords="1557,139,1622,168"/>
+<area shape="poly" id="edge13_Node000010_Node000013" title=" " alt="" coords="1391,173,1556,154,1557,160,1392,178"/>
+<area shape="rect" id="Node000014" href="$structcepgen_1_1strfun_1_1GD11p.html" title=" " alt="" coords="1557,192,1622,222"/>
+<area shape="poly" id="edge14_Node000010_Node000014" title=" " alt="" coords="1392,182,1557,201,1556,206,1391,188"/>
+<area shape="rect" id="Node000015" href="$structcepgen_1_1strfun_1_1HHTALLM.html" title=" " alt="" coords="1549,245,1631,275"/>
+<area shape="poly" id="edge15_Node000010_Node000015" title=" " alt="" coords="1392,187,1447,204,1472,218,1496,231,1549,248,1547,253,1494,236,1469,222,1445,209,1390,192"/>
+<area shape="rect" id="Node000016" href="$structcepgen_1_1strfun_1_1HHTALLMFT.html" title=" " alt="" coords="1542,299,1638,328"/>
+<area shape="poly" id="edge16_Node000010_Node000016" title=" " alt="" coords="1392,182,1421,190,1447,205,1465,225,1473,246,1480,266,1497,285,1518,297,1542,305,1540,310,1516,302,1493,289,1476,269,1468,248,1460,228,1444,209,1419,195,1391,187"/>
+<area shape="rect" id="Node000024" href="$classcepgen_1_1strfun_1_1FioreBrasseAlt.html" title="Alternative Fiore&#45;Brasse parameterisation." alt="" coords="1535,539,1645,568"/>
+<area shape="poly" id="edge24_Node000023_Node000024" title=" " alt="" coords="1410,551,1534,551,1534,556,1410,556"/>
+<area shape="rect" id="Node000027" href="$classcepgen_1_1apfel_1_1PartonicStructureFunctions.html" title="Generic partonic level perturbative structure functions built from an external PDFs grid." alt="" coords="1495,619,1684,648"/>
+<area shape="poly" id="edge27_Node000026_Node000027" title=" " alt="" coords="1452,646,1494,641,1495,647,1453,651"/>
+<area shape="rect" id="Node000028" href="$classcepgen_1_1strfun_1_1LHAPDFPartonic.html" title="Generic partonic level perturbative structure functions built from an external PDFs grid." alt="" coords="1528,672,1651,702"/>
+<area shape="poly" id="edge28_Node000026_Node000028" title=" " alt="" coords="1453,669,1528,677,1527,683,1452,674"/>
+<area shape="rect" id="Node000032" href="$structcepgen_1_1strfun_1_1SuriYennieAlt.html" title=" " alt="" coords="1538,805,1642,835"/>
+<area shape="poly" id="edge32_Node000031_Node000032" title=" " alt="" coords="1407,818,1537,818,1537,823,1407,823"/>
+</map>

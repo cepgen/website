@@ -1,0 +1,100 @@
+<map id="NamedModule&lt; T &gt;" name="NamedModule&lt; T &gt;">
+<area shape="rect" id="Node000001" title="Base runtime module object." alt="" coords="324,619,466,648"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="723,149,928,198"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="396,603,407,517,425,406,452,301,469,261,488,233,513,213,541,197,601,175,663,165,722,162,723,167,664,170,602,180,543,202,516,217,492,237,473,263,457,303,430,407,412,517,402,603"/>
+<area shape="rect" id="Node000008" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="731,245,920,275"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="398,603,409,528,428,435,455,347,471,314,488,291,506,281,530,273,591,262,661,257,730,255,730,261,662,262,591,267,531,278,508,286,492,296,475,317,460,349,434,436,415,529,403,604"/>
+<area shape="rect" id="Node000028" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="716,299,936,328"/>
+<area shape="poly" id="edge16_Node000001_Node000028" title=" " alt="" coords="393,603,398,546,411,476,423,439,440,404,461,372,488,345,505,335,527,327,583,317,649,311,715,309,715,315,649,317,584,322,528,333,507,340,492,349,465,375,444,407,428,441,416,477,403,547,399,603"/>
+<area shape="rect" id="Node000058" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="726,352,926,382"/>
+<area shape="poly" id="edge18_Node000001_Node000058" title=" " alt="" coords="396,603,404,556,419,500,447,444,466,419,488,398,506,389,529,381,589,370,657,365,725,363,725,368,658,370,589,376,531,386,508,393,492,402,469,423,451,447,424,502,409,557,401,604"/>
+<area shape="rect" id="Node000077" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="725,405,927,435"/>
+<area shape="poly" id="edge20_Node000001_Node000077" title=" " alt="" coords="400,603,411,567,428,525,454,484,489,451,530,435,589,425,724,417,724,423,589,431,531,440,491,456,458,488,433,527,416,569,405,604"/>
+<area shape="rect" id="Node000098" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="705,459,946,488"/>
+<area shape="poly" id="edge22_Node000001_Node000098" title=" " alt="" coords="407,603,438,551,461,525,489,504,527,491,580,482,704,473,705,478,581,487,528,496,491,509,465,529,443,554,411,606"/>
+<area shape="rect" id="Node000104" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="715,512,937,542"/>
+<area shape="poly" id="edge24_Node000001_Node000104" title=" " alt="" coords="421,606,452,583,489,563,545,545,603,534,714,523,714,528,604,539,546,551,491,568,455,587,425,610"/>
+<area shape="rect" id="Node000110" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="722,565,929,595"/>
+<area shape="poly" id="edge26_Node000001_Node000110" title=" " alt="" coords="473,612,490,610,609,594,721,584,722,589,610,599,490,615,474,618"/>
+<area shape="rect" id="Node000114" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="701,619,951,648"/>
+<area shape="poly" id="edge28_Node000001_Node000114" title=" " alt="" coords="481,631,700,631,700,636,481,636"/>
+<area shape="rect" id="Node000130" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="733,672,918,702"/>
+<area shape="poly" id="edge30_Node000001_Node000130" title=" " alt="" coords="464,650,490,655,617,672,733,680,732,686,616,677,490,660,463,655"/>
+<area shape="rect" id="Node000139" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="705,752,946,782"/>
+<area shape="poly" id="edge32_Node000001_Node000139" title=" " alt="" coords="425,657,455,680,491,701,544,720,599,736,705,755,704,760,597,741,542,725,489,706,452,685,421,661"/>
+<area shape="rect" id="Node000186" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="735,885,917,915"/>
+<area shape="poly" id="edge36_Node000001_Node000186" title=" " alt="" coords="410,661,441,719,464,748,492,773,516,787,538,796,580,802,624,805,677,818,746,850,802,883,799,887,744,855,675,823,623,810,579,807,537,801,514,792,488,777,460,752,437,722,405,664"/>
+<area shape="rect" id="Node000194" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="728,940,923,970"/>
+<area shape="poly" id="edge40_Node000001_Node000194" title=" " alt="" coords="403,663,413,704,430,753,455,802,472,824,492,842,515,857,538,863,582,862,628,860,652,866,678,881,687,892,691,904,694,915,702,925,729,940,726,944,698,929,689,917,685,906,682,895,674,885,650,871,627,866,582,867,537,868,513,862,488,847,468,827,451,805,425,755,408,706,398,664"/>
+<area shape="rect" id="Node000199" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="716,996,936,1045"/>
+<area shape="poly" id="edge42_Node000001_Node000199" title=" " alt="" coords="400,664,407,716,422,781,449,848,468,878,492,905,514,922,536,932,578,938,624,940,650,946,677,958,690,969,701,979,731,993,728,998,699,984,686,973,675,962,648,951,624,945,578,943,534,937,511,927,488,909,464,882,444,850,417,783,402,717,395,664"/>
+<area shape="rect" id="Node000204" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="735,1072,916,1102"/>
+<area shape="poly" id="edge44_Node000001_Node000204" title=" " alt="" coords="398,664,401,729,413,815,425,860,441,904,464,946,492,983,509,996,533,1009,597,1032,671,1053,742,1069,741,1074,670,1058,595,1037,530,1013,506,1000,488,986,459,949,437,906,420,861,408,816,395,730,393,664"/>
+<area shape="rect" id="Node000215" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="727,1133,925,1163"/>
+<area shape="poly" id="edge46_Node000001_Node000215" title=" " alt="" coords="401,664,410,758,427,882,440,944,454,1000,472,1046,492,1076,584,1097,746,1130,745,1135,582,1102,488,1080,467,1048,449,1002,434,945,422,883,405,759,396,664"/>
+<area shape="rect" id="Node000226" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="700,1204,951,1234"/>
+<area shape="poly" id="edge48_Node000001_Node000226" title=" " alt="" coords="400,663,407,770,423,913,435,985,451,1051,470,1104,492,1140,513,1159,537,1175,589,1198,645,1212,700,1219,699,1225,644,1218,587,1203,534,1179,510,1163,488,1144,465,1107,446,1052,430,986,418,914,402,770,395,664"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="135,619,274,648"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="290,631,323,631,323,636,290,636"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="5,619,86,648"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="101,631,135,631,135,636,101,636"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1CentralPhaseSpace.html" title="Central system phase space mapper: builds the momenta of the N central particles produced in the two&#45;..." alt="" coords="1023,59,1161,88"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="906,141,1049,86,1051,91,908,146"/>
+<area shape="rect" id="Node000006" href="$classCentralPhaseSpace2to1.html" title="2&#45;to&#45;1 central system phase space mapper" alt="" coords="1232,5,1400,35"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="1171,52,1250,33,1251,38,1173,57"/>
+<area shape="rect" id="Node000007" href="$classCentralPhaseSpace2to2.html" title="Two&#45;parton to two&#45;particle central system phase space mapper." alt="" coords="1232,59,1400,88"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="1176,71,1232,71,1232,76,1176,76"/>
+<area shape="rect" id="Node000009" href="$classcepgen_1_1Coupling.html" title="A generic &#160;evaluation algorithm." alt="" coords="1054,245,1130,275"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="936,258,1054,258,1054,263,936,263"/>
+<area shape="rect" id="Node000010" href="$classAlphaEMBurkhardt.html" title="Electromagnetic alpha running calculator." alt="" coords="1247,112,1385,142"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="1118,233,1169,192,1231,151,1257,140,1259,145,1234,156,1172,196,1122,237"/>
+<area shape="rect" id="Node000011" href="$classAlphaEMFixed.html" title=" " alt="" coords="1262,165,1370,195"/>
+<area shape="poly" id="edge10_Node000009_Node000011" title=" " alt="" coords="1143,238,1231,204,1265,193,1267,198,1233,209,1145,242"/>
+<area shape="rect" id="Node000012" href="$classAlphaEMRunning.html" title="Running electromagnetic alpha calculator." alt="" coords="1253,219,1379,248"/>
+<area shape="poly" id="edge11_Node000009_Node000012" title=" " alt="" coords="1144,251,1252,238,1253,244,1145,257"/>
+<area shape="rect" id="Node000013" href="$classAlphaSPEGASUS.html" title=" " alt="" coords="1255,272,1377,302"/>
+<area shape="poly" id="edge12_Node000009_Node000013" title=" " alt="" coords="1145,264,1255,277,1255,282,1144,269"/>
+<area shape="rect" id="Node000014" href="$classAlphaSREvolver.html" title=" " alt="" coords="1257,325,1375,355"/>
+<area shape="poly" id="edge13_Node000009_Node000014" title=" " alt="" coords="1145,271,1184,284,1233,311,1263,322,1261,327,1231,316,1182,289,1144,276"/>
+<area shape="rect" id="Node000015" href="$classAlphaSWebber.html" title="Simple parameterisation of the QCD running coupling at low scales ." alt="" coords="1259,379,1373,408"/>
+<area shape="poly" id="edge14_Node000009_Node000015" title=" " alt="" coords="1146,266,1166,274,1185,285,1202,305,1210,326,1218,346,1234,365,1260,379,1258,384,1231,369,1213,348,1205,328,1198,308,1181,289,1164,278,1144,271"/>
+<area shape="rect" id="Node000016" href="$classcepgen_1_1apfel_1_1AlphaS.html" title=" " alt="" coords="1284,432,1348,462"/>
+<area shape="poly" id="edge15_Node000009_Node000016" title=" " alt="" coords="1145,264,1166,272,1185,285,1199,302,1206,319,1211,353,1214,386,1221,402,1234,418,1258,433,1285,441,1283,446,1256,438,1231,422,1217,405,1209,388,1205,354,1201,320,1194,305,1181,289,1164,277,1144,269"/>
+<area shape="rect" id="Node000029" href="$classcepgen_1_1EventHandler.html" title="Class template for modules interacting with events." alt="" coords="1039,299,1145,328"/>
+<area shape="poly" id="edge17_Node000028_Node000029" title=" " alt="" coords="951,311,1038,311,1038,316,951,316"/>
+<area shape="rect" id="Node000059" href="$classcepgen_1_1Integrator.html" title="Integration algorithm." alt="" coords="1049,352,1135,382"/>
+<area shape="poly" id="edge19_Node000058_Node000059" title=" " alt="" coords="941,364,1048,364,1048,370,941,370"/>
+<area shape="rect" id="Node000078" href="$classcepgen_1_1PartonFlux.html" title="A general factorised parton flux modelling." alt="" coords="1048,405,1136,435"/>
+<area shape="poly" id="edge21_Node000077_Node000078" title=" " alt="" coords="943,418,1047,418,1047,423,943,423"/>
+<area shape="rect" id="Node000099" href="$classcepgen_1_1ResonanceModel.html" title="Mass lineshape of a resonance: probability density p(m) in the resonance mass m, normalised to 1 over..." alt="" coords="1028,459,1156,488"/>
+<area shape="poly" id="edge23_Node000098_Node000099" title=" " alt="" coords="962,471,1028,471,1028,476,962,476"/>
+<area shape="rect" id="Node000105" href="$classcepgen_1_1SurvivalFactor.html" title="A generic (soft) gap survival factor &#160;modelling." alt="" coords="1038,512,1146,542"/>
+<area shape="poly" id="edge25_Node000104_Node000105" title=" " alt="" coords="952,524,1037,524,1037,530,952,530"/>
+<area shape="rect" id="Node000111" href="$structcepgen_1_1amplitudes_1_1FormFactor.html" title="Form factor taming the growth of anomalous couplings with the two&#45;photon invariant mass ." alt="" coords="1045,565,1139,595"/>
+<area shape="poly" id="edge27_Node000110_Node000111" title=" " alt="" coords="945,578,1045,578,1045,583,945,583"/>
+<area shape="rect" id="Node000115" href="$classcepgen_1_1amplitudes_1_1HelicityAmplitudes.html" title="Amplitudes computational tool, as developed by Nachtmann et al. ." alt="" coords="1024,619,1160,648"/>
+<area shape="poly" id="edge29_Node000114_Node000115" title=" " alt="" coords="967,631,1023,631,1023,636,967,636"/>
+<area shape="rect" id="Node000131" href="$classcepgen_1_1card_1_1Handler.html" title="Base steering card module." alt="" coords="1056,672,1128,702"/>
+<area shape="poly" id="edge31_Node000130_Node000131" title=" " alt="" coords="934,684,1056,684,1056,690,934,690"/>
+<area shape="rect" id="Node000140" href="$classcepgen_1_1formfac_1_1Parameterisation.html" title="Nucleon electromagnetic form factors parameterisation." alt="" coords="1028,725,1156,755"/>
+<area shape="poly" id="edge33_Node000139_Node000140" title=" " alt="" coords="962,751,1027,744,1028,749,962,756"/>
+<area shape="rect" id="Node000152" href="$classcepgen_1_1sigrat_1_1Parameterisation.html" title="A generic modelling of the &#160;ratio." alt="" coords="1028,779,1156,808"/>
+<area shape="poly" id="edge34_Node000139_Node000152" title=" " alt="" coords="962,778,1028,784,1027,790,962,783"/>
+<area shape="rect" id="Node000157" href="$classcepgen_1_1strfun_1_1Parameterisation.html" title="Base object for the parameterisation of nucleon structure functions." alt="" coords="1028,832,1156,862"/>
+<area shape="poly" id="edge35_Node000139_Node000157" title=" " alt="" coords="892,784,1001,818,1039,829,1037,834,1000,823,890,789"/>
+<area shape="rect" id="Node000187" href="$classcepgen_1_1mg5amc_1_1Process.html" title="Wrapper around a generic MadGraph process definition." alt="" coords="1058,885,1126,915"/>
+<area shape="poly" id="edge37_Node000186_Node000187" title=" " alt="" coords="932,906,1057,904,1057,909,932,912"/>
+<area shape="poly" id="edge38_Node000186_Node000187" title=" " alt="" coords="932,889,1057,891,1057,897,932,894"/>
+<area shape="rect" id="Node000190" href="$classcepgen_1_1proc_1_1Process.html" title="Class template to define any process to compute using this MC integrator/events generator." alt="" coords="1058,939,1126,968"/>
+<area shape="poly" id="edge39_Node000186_Node000190" title=" " alt="" coords="919,916,1058,944,1057,949,918,921"/>
+<area shape="rect" id="Node000195" href="$classcepgen_1_1utils_1_1Derivator.html" title=" " alt="" coords="1051,992,1133,1022"/>
+<area shape="poly" id="edge41_Node000194_Node000195" title=" " alt="" coords="921,971,1051,996,1050,1002,920,976"/>
+<area shape="rect" id="Node000200" href="$classcepgen_1_1utils_1_1DocumentationGenerator.html" title="Documentation generator object." alt="" coords="1001,1045,1183,1075"/>
+<area shape="poly" id="edge43_Node000199_Node000200" title=" " alt="" coords="952,1036,1001,1044,1000,1049,951,1042"/>
+<area shape="rect" id="Node000205" href="$classcepgen_1_1utils_1_1Drawer.html" title=" " alt="" coords="1058,1099,1126,1128"/>
+<area shape="poly" id="edge45_Node000204_Node000205" title=" " alt="" coords="932,1095,1058,1108,1057,1113,932,1100"/>
+<area shape="rect" id="Node000216" href="$classcepgen_1_1utils_1_1Functional.html" title="A string&#45;to&#45;functional parser." alt="" coords="1050,1152,1134,1182"/>
+<area shape="poly" id="edge47_Node000215_Node000216" title=" " alt="" coords="941,1154,1049,1161,1049,1167,941,1159"/>
+<area shape="rect" id="Node000227" href="$classcepgen_1_1utils_1_1RandomGenerator.html" title="A random number generator." alt="" coords="1023,1205,1161,1235"/>
+<area shape="poly" id="edge49_Node000226_Node000227" title=" " alt="" coords="967,1217,1023,1217,1023,1222,967,1222"/>
+</map>

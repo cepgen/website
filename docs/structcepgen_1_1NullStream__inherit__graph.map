@@ -1,0 +1,5 @@
+<map id="NullStream" name="NullStream">
+<area shape="rect" id="Node000001" title="Placeholder for debugging messages if logging threshold is not reached." alt="" coords="5,83,95,113"/>
+<area shape="rect" id="Node000002" href="$structcepgen_1_1Message.html" title="A generic message type." alt="" coords="12,5,88,35"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="53,51,53,82,47,82,47,51"/>
+</map>

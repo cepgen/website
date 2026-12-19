@@ -1,0 +1,26 @@
+<map id="Hadroniser" name="Hadroniser">
+<area shape="rect" id="Node000001" title="Class template to define any hadroniser as a general object with defined methods." alt="" coords="177,525,268,555"/>
+<area shape="rect" id="Node000009" href="$classcepgen_1_1herwig6_1_1Hadroniser.html" title="Interface to the Herwig 6 cluster hadronisation algorithm for the dissociated beam systems." alt="" coords="5,604,96,634"/>
+<area shape="poly" id="edge9_Node000001_Node000009" title=" " alt="" coords="178,564,83,606,81,601,176,559"/>
+<area shape="rect" id="Node000010" href="$classcepgen_1_1pythia6_1_1Hadroniser.html" title="Interface to the Pythia 6 algorithm." alt="" coords="120,604,210,634"/>
+<area shape="poly" id="edge10_Node000001_Node000010" title=" " alt="" coords="205,569,178,606,173,602,201,566"/>
+<area shape="rect" id="Node000011" href="$classcepgen_1_1pythia8_1_1Hadroniser.html" title="Interface to the Pythia 8 hadronisation algorithm." alt="" coords="235,604,325,634"/>
+<area shape="poly" id="edge11_Node000001_Node000011" title=" " alt="" coords="244,566,272,602,267,606,240,569"/>
+<area shape="rect" id="Node000012" href="$classcepgen_1_1sherpa_1_1Hadroniser.html" title="Interface to the Sherpa fragmentation (AHADIC++ cluster model by default) and hadron decays (HADRONS+..." alt="" coords="349,604,440,634"/>
+<area shape="poly" id="edge12_Node000001_Node000012" title=" " alt="" coords="269,559,364,601,362,606,267,564"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1EventModifier.html" title="Class template to interface (external/internal) events modification algorithms." alt="" coords="168,446,277,476"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="225,491,225,525,220,525,220,491"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1EventHandler.html" title="Class template for modules interacting with events." alt="" coords="169,367,276,397"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="225,412,225,446,220,446,220,412"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="112,288,333,318"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="225,333,225,367,220,367,220,333"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="132,138,271,168"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="208,183,223,288,218,288,203,184"/>
+<area shape="rect" id="Node000006" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="177,5,257,35"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="216,51,206,138,200,137,211,50"/>
+<area shape="rect" id="Node000008" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="238,84,378,114"/>
+<area shape="poly" id="edge8_Node000008_Node000006" title=" " alt="" coords="247,43,293,82,290,86,243,47"/>
+<area shape="rect" id="Node000007" href="$classcepgen_1_1NamedModule.html" title="Base runtime module object." alt="" coords="238,192,380,221"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="288,235,237,290,233,286,284,231"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="311,130,312,191,306,191,306,130"/>
+</map>

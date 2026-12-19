@@ -1,0 +1,5 @@
+<map id="Drawable::coord_t" name="Drawable::coord_t">
+<area shape="rect" id="Node000001" title="Generic bin coordinate and its human&#45;readable label." alt="" coords="5,102,139,132"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="43,5,101,35"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="75,51,75,102,69,102,69,51"/>
+</map>

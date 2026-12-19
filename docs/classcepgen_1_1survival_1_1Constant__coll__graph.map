@@ -1,0 +1,18 @@
+<map id="Constant" name="Constant">
+<area shape="rect" id="Node000001" title="Constant survival factor, independent of kinematics." alt="" coords="78,543,155,573"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1SurvivalFactor.html" title="A generic (soft) gap survival factor &#160;modelling." alt="" coords="62,464,171,494"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="119,509,119,543,114,543,114,509"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="5,385,228,415"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="119,430,119,464,114,464,114,430"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="26,235,165,264"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="102,280,117,384,112,385,97,280"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="71,102,151,132"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="110,147,100,235,94,234,105,147"/>
+<area shape="rect" id="Node000008" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="132,181,272,211"/>
+<area shape="poly" id="edge8_Node000008_Node000005" title=" " alt="" coords="141,140,187,179,184,183,137,144"/>
+<area shape="rect" id="Node000006" href="$classcepgen_1_1ParametersList.html" title=" " alt="" coords="54,5,168,35"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="114,51,114,102,109,102,109,51"/>
+<area shape="rect" id="Node000007" href="$classcepgen_1_1NamedModule.html" title="Base runtime module object." alt="" coords="132,288,274,318"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="182,331,131,386,127,383,178,328"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="205,226,206,288,200,288,200,227"/>
+</map>

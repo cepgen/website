@@ -1,0 +1,10 @@
+<map id="ParticleProperties" name="ParticleProperties">
+<area shape="rect" id="Node000001" title=" " alt="" coords="61,260,193,290"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1SteeredObject.html" title=" " alt="" coords="5,181,249,211"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="130,226,130,260,124,260,124,226"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="82,5,162,35"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="125,51,129,181,124,181,120,51"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="143,84,282,114"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="151,43,198,82,194,86,148,47"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="192,127,142,182,138,179,188,124"/>
+</map>

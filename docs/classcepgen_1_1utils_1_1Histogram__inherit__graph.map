@@ -1,0 +1,7 @@
+<map id="Histogram" name="Histogram">
+<area shape="rect" id="Node000001" title="Generic container for binned distributions." alt="" coords="38,5,124,35"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1utils_1_1Hist1D.html" title="1D histogram container" alt="" coords="5,83,69,113"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="67,50,48,84,43,81,63,47"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1utils_1_1Hist2D.html" title="2D histogram container" alt="" coords="93,83,157,113"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="99,47,119,81,114,84,95,50"/>
+</map>

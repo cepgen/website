@@ -1,0 +1,16 @@
+<map id="AlphaEMBurkhardt" name="AlphaEMBurkhardt">
+<area shape="rect" id="Node000001" title="Electromagnetic alpha running calculator." alt="" coords="31,446,169,476"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1Coupling.html" title="A generic &#160;evaluation algorithm." alt="" coords="62,367,138,397"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="103,412,103,446,97,446,97,412"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="5,288,195,318"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="103,333,103,367,97,367,97,333"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="9,138,148,168"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="86,183,101,288,95,288,80,184"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="55,5,135,35"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="94,51,83,138,78,137,88,50"/>
+<area shape="rect" id="Node000007" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="116,84,255,114"/>
+<area shape="poly" id="edge7_Node000007_Node000005" title=" " alt="" coords="124,43,171,82,167,86,121,47"/>
+<area shape="rect" id="Node000006" href="$classcepgen_1_1NamedModule.html" title="Base runtime module object." alt="" coords="116,192,258,221"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="166,235,115,290,111,286,162,231"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="188,130,189,191,184,191,183,130"/>
+</map>

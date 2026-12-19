@@ -1,0 +1,18 @@
+<map id="Parameterisation" name="Parameterisation">
+<area shape="rect" id="Node000001" title="Nucleon electromagnetic form factors parameterisation." alt="" coords="160,482,287,511"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="5,385,247,415"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="153,423,211,479,207,483,149,427"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="35,235,174,264"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="112,280,127,384,121,385,106,280"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="81,102,161,132"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="120,147,109,235,104,234,114,147"/>
+<area shape="rect" id="Node000007" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="142,181,281,211"/>
+<area shape="poly" id="edge7_Node000007_Node000004" title=" " alt="" coords="150,140,197,179,193,183,147,144"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1ParametersList.html" title=" " alt="" coords="64,5,178,35"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="123,51,123,102,118,102,118,51"/>
+<area shape="rect" id="Node000006" href="$classcepgen_1_1NamedModule.html" title="Base runtime module object." alt="" coords="142,288,284,318"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="192,331,141,386,137,383,188,328"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="214,226,215,288,210,288,209,227"/>
+<area shape="rect" id="Node000008" href="$namespacecepgen_1_1formfac.html#structcepgen_1_1formfac_1_1FormFactors" title="Form factors values." alt="" coords="271,385,370,415"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="298,427,240,483,236,479,294,423"/>
+</map>

@@ -1,0 +1,26 @@
+var structPhiBModel =
+[
+    [ "PhiBModel", "structPhiBModel.html#a7d7a06955f984d1aca9fd3d0a8c67146", null ],
+    [ "amplitude", "structPhiBModel.html#a3c029cceb0f69fa33eb0dba5c2b2fee6", null ],
+    [ "amplitudeLinearPolarisations", "structPhiBModel.html#aacce5db3d6339295fb9ab2697229a1c3", null ],
+    [ "c1", "structPhiBModel.html#aa0cf69d004c5657dcf2601661041a656", null ],
+    [ "description", "structPhiBModel.html#a8004d5d39dd15b14f1ef867f03a4c419", null ],
+    [ "hasAAFF", "structPhiBModel.html#a4f79c27f535f852ab2508866814c35b3", null ],
+    [ "hasAASS", "structPhiBModel.html#a34cd2d23559630ccf3d348fab6ab188e", null ],
+    [ "hasAAWW", "structPhiBModel.html#a72e68b443487d869afd7a8f85c50bd39", null ],
+    [ "hasAAZZ", "structPhiBModel.html#a0ade717ebb9adf4edc8ccace0dcb1311", null ],
+    [ "name", "structPhiBModel.html#a24dcbf29c0d6cd766009a182a6484e3b", null ],
+    [ "operator!=", "structPhiBModel.html#ae578581d9ff89db5bb489dcd13998fee", null ],
+    [ "operator==", "structPhiBModel.html#a9e630321bf9085c9c70b0699dffb827b", null ],
+    [ "parameters", "structPhiBModel.html#ac69e49aa9b8baf9e2d293550c3b7617e", null ],
+    [ "s1", "structPhiBModel.html#a150b08bb3546bdfd5c04372e406b9e88", null ],
+    [ "setDescribedParameters", "structPhiBModel.html#a171f4e35731ba252f0b18f4374a9f05d", null ],
+    [ "setParameters", "structPhiBModel.html#aaf564c310033a85ac48a26637411c3eb", null ],
+    [ "singleThreaded", "structPhiBModel.html#ada8cf874e838b0b07a6f0a00782c5707", null ],
+    [ "steer", "structPhiBModel.html#afc7e8cc9c61474c08e7cf49aae94de02", null ],
+    [ "steerAs", "structPhiBModel.html#a56e6227286981ac09b14f0d4f11c2465", null ],
+    [ "steerName", "structPhiBModel.html#a19b7692e1a2bc9c7fc94cb42931ad246", null ],
+    [ "steerPath", "structPhiBModel.html#adef57ea86345bdc0b63fb0fa7fe6c50e", null ],
+    [ "name_", "structPhiBModel.html#a723d30392e2c4f36252de0528a1b246d", null ],
+    [ "params_", "structPhiBModel.html#a6e7d01d5cedf376930b50d74505f9471", null ]
+];

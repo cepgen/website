@@ -1,0 +1,22 @@
+<map id="GSLIntegrator" name="GSLIntegrator">
+<area shape="rect" id="Node000001" title=" " alt="" coords="157,446,267,476"/>
+<area shape="rect" id="Node000008" href="$classMISERIntegrator.html" title="MISER integration algorithm developed by W.H. Press and G.R. Farrar, as documented in ." alt="" coords="5,525,131,555"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="173,486,95,527,93,523,171,481"/>
+<area shape="rect" id="Node000009" href="$classPlainIntegrator.html" title="Plain integration algorithm randomly sampling points in the phase space." alt="" coords="154,525,270,555"/>
+<area shape="poly" id="edge9_Node000001_Node000009" title=" " alt="" coords="215,491,215,525,209,525,209,491"/>
+<area shape="rect" id="Node000010" href="$classVegasIntegrator.html" title="Vegas integration algorithm developed by P. Lepage, as documented in ." alt="" coords="294,525,418,555"/>
+<area shape="poly" id="edge10_Node000001_Node000010" title=" " alt="" coords="253,481,331,523,329,527,251,486"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1Integrator.html" title="Integration algorithm." alt="" coords="169,367,255,397"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="215,412,215,446,209,446,209,412"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="112,288,312,318"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="215,333,215,367,209,367,209,333"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="121,138,260,168"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="198,183,213,288,207,288,192,184"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="167,5,247,35"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="206,51,195,138,190,137,200,50"/>
+<area shape="rect" id="Node000007" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="228,84,367,114"/>
+<area shape="poly" id="edge7_Node000007_Node000005" title=" " alt="" coords="236,43,283,82,279,86,233,47"/>
+<area shape="rect" id="Node000006" href="$classcepgen_1_1NamedModule.html" title="Base runtime module object." alt="" coords="228,192,370,221"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="278,235,227,290,223,286,274,231"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="300,130,301,191,296,191,295,130"/>
+</map>

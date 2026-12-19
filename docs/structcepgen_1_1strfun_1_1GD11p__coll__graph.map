@@ -1,0 +1,22 @@
+<map id="GD11p" name="GD11p">
+<area shape="rect" id="Node000001" title=" " alt="" coords="235,640,300,669"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1strfun_1_1ALLM.html" title="parameterisation by Abramowicz, Levin, Levy, and Maor" alt="" coords="239,561,296,590"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="270,606,270,639,265,639,265,606"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1strfun_1_1Parameterisation.html" title="Base object for the parameterisation of nucleon structure functions." alt="" coords="204,482,331,511"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="270,527,270,560,265,560,265,527"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="5,385,247,415"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="161,421,248,479,245,483,158,426"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="35,235,174,264"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="112,280,127,384,121,385,106,280"/>
+<area shape="rect" id="Node000006" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="81,102,161,132"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="120,147,109,235,104,234,114,147"/>
+<area shape="rect" id="Node000009" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="142,181,281,211"/>
+<area shape="poly" id="edge9_Node000009_Node000006" title=" " alt="" coords="150,140,197,179,193,183,147,144"/>
+<area shape="rect" id="Node000007" href="$classcepgen_1_1ParametersList.html" title=" " alt="" coords="64,5,178,35"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="123,51,123,102,118,102,118,51"/>
+<area shape="rect" id="Node000008" href="$classcepgen_1_1NamedModule.html" title="Base runtime module object." alt="" coords="142,288,284,318"/>
+<area shape="poly" id="edge7_Node000004_Node000008" title=" " alt="" coords="192,331,141,386,137,383,188,328"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="214,226,215,288,210,288,209,227"/>
+<area shape="rect" id="Node000010" href="$structcepgen_1_1strfun_1_1Parameterisation_1_1Arguments.html" title=" " alt="" coords="270,385,361,415"/>
+<area shape="poly" id="edge10_Node000003_Node000010" title=" " alt="" coords="304,429,277,482,272,480,299,427"/>
+</map>

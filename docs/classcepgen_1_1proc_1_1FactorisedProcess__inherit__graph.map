@@ -1,0 +1,20 @@
+<map id="FactorisedProcess" name="FactorisedProcess">
+<area shape="rect" id="Node000001" title="Generic parton emission&#45;factorised process." alt="" coords="80,446,212,476"/>
+<area shape="rect" id="Node000008" href="$classcepgen_1_1mg5amc_1_1ProcessBuilder.html" title=" " alt="" coords="5,525,119,555"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="121,489,79,527,76,523,117,485"/>
+<area shape="rect" id="Node000009" href="$classcepgen_1_1proc_1_1FortranFactorisedProcess.html" title="Compute the matrix element for a generic factorised process defined in a Fortran weighting function." alt="" coords="142,525,321,555"/>
+<area shape="poly" id="edge9_Node000001_Node000009" title=" " alt="" coords="175,484,218,523,214,527,171,488"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1proc_1_1Process.html" title="Class template to define any process to compute using this MC integrator/events generator." alt="" coords="112,367,180,397"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="149,412,149,446,143,446,143,412"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="55,288,237,318"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="149,333,149,367,143,367,143,333"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="55,138,194,168"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="132,183,147,288,141,288,126,184"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="101,5,181,35"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="140,51,129,138,124,137,134,50"/>
+<area shape="rect" id="Node000007" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="162,84,301,114"/>
+<area shape="poly" id="edge7_Node000007_Node000005" title=" " alt="" coords="170,43,217,82,213,86,167,47"/>
+<area shape="rect" id="Node000006" href="$classcepgen_1_1NamedModule.html" title="Base runtime module object." alt="" coords="162,192,304,221"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="212,235,161,290,157,286,208,231"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="234,130,235,191,230,191,229,130"/>
+</map>

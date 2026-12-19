@@ -1,0 +1,70 @@
+<map id="EventHandler" name="EventHandler">
+<area shape="rect" id="Node000001" title="Class template for modules interacting with events." alt="" coords="1032,645,1138,675"/>
+<area shape="rect" id="Node000007" href="$classcepgen_1_1EventExporter.html" title="Output format handler for events export." alt="" coords="1189,299,1300,328"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="1097,630,1234,328,1239,330,1102,632"/>
+<area shape="rect" id="Node000021" href="$classcepgen_1_1EventImporter.html" title="Base event importer module." alt="" coords="1187,645,1302,675"/>
+<area shape="poly" id="edge21_Node000001_Node000021" title=" " alt="" coords="1154,658,1187,658,1187,663,1154,663"/>
+<area shape="rect" id="Node000026" href="$classcepgen_1_1EventModifier.html" title="Class template to interface (external/internal) events modification algorithms." alt="" coords="1190,805,1299,835"/>
+<area shape="poly" id="edge26_Node000001_Node000026" title=" " alt="" coords="1114,685,1230,803,1226,807,1110,688"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="762,645,982,675"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="998,658,1031,658,1031,663,998,663"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="298,623,438,652"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="453,639,762,653,762,658,453,644"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="5,649,86,679"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="101,654,109,654,298,639,298,644,110,659,102,660"/>
+<area shape="rect" id="Node000006" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="135,675,274,704"/>
+<area shape="poly" id="edge6_Node000006_Node000004" title=" " alt="" coords="102,670,135,676,134,681,101,676"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1NamedModule.html" title="Base runtime module object." alt="" coords="462,675,604,704"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="620,682,738,673,761,670,762,676,738,678,620,687"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="290,687,461,687,461,692,290,692"/>
+<area shape="rect" id="Node000008" href="$classEventHarvester.html" title="Generic per&#45;event information output handler." alt="" coords="1381,5,1500,35"/>
+<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="1246,283,1256,231,1274,167,1304,102,1325,71,1349,45,1379,28,1382,32,1353,49,1329,75,1309,104,1279,169,1261,232,1252,284"/>
+<area shape="rect" id="Node000010" href="$classProMCHandler.html" title="Handler for the ProMC file output." alt="" coords="1384,59,1496,88"/>
+<area shape="poly" id="edge10_Node000007_Node000010" title=" " alt="" coords="1250,283,1262,242,1282,192,1311,142,1329,119,1349,98,1383,80,1385,85,1353,102,1333,122,1315,145,1287,195,1267,244,1255,285"/>
+<area shape="rect" id="Node000011" href="$classROOTHistsHandler.html" title="Handler for the generic ROOT file output." alt="" coords="1372,112,1508,142"/>
+<area shape="poly" id="edge11_Node000007_Node000011" title=" " alt="" coords="1255,283,1291,217,1317,182,1349,151,1370,139,1373,144,1353,156,1321,185,1295,220,1260,286"/>
+<area shape="rect" id="Node000012" href="$classTextEventHandler.html" title="Simple event dump module." alt="" coords="1375,165,1506,195"/>
+<area shape="poly" id="edge12_Node000007_Node000012" title=" " alt="" coords="1264,285,1301,244,1350,205,1373,193,1376,198,1352,209,1305,247,1268,288"/>
+<area shape="rect" id="Node000013" href="$classTextVariablesHandler.html" title="Handler for the generic text file output." alt="" coords="1364,219,1516,248"/>
+<area shape="poly" id="edge13_Node000007_Node000013" title=" " alt="" coords="1285,289,1350,258,1382,246,1383,251,1352,263,1287,293"/>
+<area shape="rect" id="Node000014" href="$classcepgen_1_1DelphesHandler.html" title="Export handler for Delphes." alt="" coords="1379,272,1501,302"/>
+<area shape="poly" id="edge14_Node000007_Node000014" title=" " alt="" coords="1315,301,1378,293,1379,298,1316,307"/>
+<area shape="rect" id="Node000015" href="$classcepgen_1_1YODAHistsHandler.html" title="Handler for the generic YODA file output." alt="" coords="1358,325,1523,355"/>
+<area shape="poly" id="edge15_Node000007_Node000015" title=" " alt="" coords="1316,320,1357,326,1357,331,1315,326"/>
+<area shape="rect" id="Node000016" href="$classcepgen_1_1hepmc2_1_1EventExporter.html" title="Handler for the HepMC file output." alt="" coords="1370,379,1510,408"/>
+<area shape="poly" id="edge16_Node000007_Node000016" title=" " alt="" coords="1287,334,1352,364,1383,376,1382,381,1350,369,1285,338"/>
+<area shape="rect" id="Node000017" href="$classcepgen_1_1hepmc3_1_1EventExporter.html" title="Handler for the HepMC3 file output." alt="" coords="1370,432,1510,462"/>
+<area shape="poly" id="edge17_Node000007_Node000017" title=" " alt="" coords="1268,339,1305,380,1352,418,1376,429,1373,434,1350,422,1301,383,1264,342"/>
+<area shape="rect" id="Node000019" href="$classcepgen_1_1pythia8_1_1LHEFEventExporter.html" title="Pythia8 handler for the LHE file output." alt="" coords="1369,485,1511,515"/>
+<area shape="poly" id="edge19_Node000007_Node000019" title=" " alt="" coords="1260,341,1295,407,1321,442,1353,471,1372,483,1369,487,1349,476,1317,445,1291,410,1255,344"/>
+<area shape="rect" id="Node000020" href="$classcepgen_1_1root_1_1EventExporter.html" title="Handler for the storage of events in a ROOT format." alt="" coords="1385,539,1496,568"/>
+<area shape="poly" id="edge20_Node000007_Node000020" title=" " alt="" coords="1255,342,1267,383,1287,432,1315,482,1333,505,1353,525,1368,535,1385,542,1383,547,1365,540,1349,529,1329,508,1311,485,1282,435,1262,385,1250,344"/>
+<area shape="rect" id="Node000009" href="$structTextHarvester.html" title=" " alt="" coords="1597,5,1706,35"/>
+<area shape="poly" id="edge9_Node000008_Node000009" title=" " alt="" coords="1515,18,1596,18,1596,23,1515,23"/>
+<area shape="rect" id="Node000018" href="$classcepgen_1_1hepmc3_1_1LHEFEventExporter.html" title="Handler for the LHE file output." alt="" coords="1580,432,1723,462"/>
+<area shape="poly" id="edge18_Node000017_Node000018" title=" " alt="" coords="1526,444,1580,444,1580,450,1526,450"/>
+<area shape="rect" id="Node000022" href="$classcepgen_1_1hepmc2_1_1EventImporter.html" title="Handler for the HepMC file output." alt="" coords="1383,592,1497,622"/>
+<area shape="poly" id="edge22_Node000021_Node000022" title=" " alt="" coords="1316,638,1382,620,1384,625,1317,643"/>
+<area shape="rect" id="Node000023" href="$classcepgen_1_1hepmc3_1_1EventImporter.html" title="Handler for the HepMC file output." alt="" coords="1369,645,1512,675"/>
+<area shape="poly" id="edge23_Node000021_Node000023" title=" " alt="" coords="1317,658,1368,658,1368,663,1317,663"/>
+<area shape="rect" id="Node000025" href="$classcepgen_1_1root_1_1EventImporter.html" title="ROOT handler for an event tree import." alt="" coords="1383,699,1497,728"/>
+<area shape="poly" id="edge25_Node000021_Node000025" title=" " alt="" coords="1317,677,1384,695,1382,701,1316,682"/>
+<area shape="rect" id="Node000024" href="$classcepgen_1_1hepmc3_1_1LHEFEventImporter.html" title="HepMC3 handler for the LHEF file import." alt="" coords="1579,645,1724,675"/>
+<area shape="poly" id="edge24_Node000023_Node000024" title=" " alt="" coords="1527,658,1578,658,1578,663,1527,663"/>
+<area shape="rect" id="Node000027" href="$classResonanceMassSmearing.html" title="À&#45;posteriori Breit&#45;Wigner smearing of the masses of an on&#45;shell resonance pair." alt="" coords="1351,752,1529,782"/>
+<area shape="poly" id="edge27_Node000026_Node000027" title=" " alt="" coords="1313,799,1382,780,1384,785,1315,804"/>
+<area shape="rect" id="Node000028" href="$classcepgen_1_1hadr_1_1Hadroniser.html" title="Class template to define any hadroniser as a general object with defined methods." alt="" coords="1395,805,1485,835"/>
+<area shape="poly" id="edge28_Node000026_Node000028" title=" " alt="" coords="1315,818,1394,818,1394,823,1315,823"/>
+<area shape="rect" id="Node000033" href="$classcepgen_1_1photos_1_1PhotosFilter.html" title="Interface to the Photos decay routine." alt="" coords="1392,859,1488,888"/>
+<area shape="poly" id="edge33_Node000026_Node000033" title=" " alt="" coords="1315,837,1393,858,1391,863,1314,842"/>
+<area shape="rect" id="Node000034" href="$classcepgen_1_1tauola_1_1TauolaFilter.html" title="Interface to the Tauola decay routine." alt="" coords="1394,912,1486,942"/>
+<area shape="poly" id="edge34_Node000026_Node000034" title=" " alt="" coords="1275,843,1311,872,1352,898,1394,914,1392,919,1350,903,1308,876,1272,848"/>
+<area shape="rect" id="Node000029" href="$classcepgen_1_1herwig6_1_1Hadroniser.html" title="Interface to the Herwig 6 cluster hadronisation algorithm for the dissociated beam systems." alt="" coords="1606,725,1697,755"/>
+<area shape="poly" id="edge29_Node000028_Node000029" title=" " alt="" coords="1500,802,1528,791,1578,764,1605,753,1607,758,1580,769,1530,796,1501,807"/>
+<area shape="rect" id="Node000030" href="$classcepgen_1_1pythia6_1_1Hadroniser.html" title="Interface to the Pythia 6 algorithm." alt="" coords="1606,779,1697,808"/>
+<area shape="poly" id="edge30_Node000028_Node000030" title=" " alt="" coords="1501,810,1606,797,1606,802,1501,815"/>
+<area shape="rect" id="Node000031" href="$classcepgen_1_1pythia8_1_1Hadroniser.html" title="Interface to the Pythia 8 hadronisation algorithm." alt="" coords="1606,832,1697,862"/>
+<area shape="poly" id="edge31_Node000028_Node000031" title=" " alt="" coords="1501,825,1606,839,1606,844,1501,830"/>
+<area shape="rect" id="Node000032" href="$classcepgen_1_1sherpa_1_1Hadroniser.html" title="Interface to the Sherpa fragmentation (AHADIC++ cluster model by default) and hadron decays (HADRONS+..." alt="" coords="1606,885,1697,915"/>
+<area shape="poly" id="edge32_Node000028_Node000032" title=" " alt="" coords="1501,834,1530,844,1580,871,1607,882,1605,887,1578,876,1528,849,1500,839"/>
+</map>

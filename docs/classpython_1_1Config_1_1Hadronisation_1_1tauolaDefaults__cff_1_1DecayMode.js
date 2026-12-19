@@ -1,0 +1,26 @@
+var classpython_1_1Config_1_1Hadronisation_1_1tauolaDefaults__cff_1_1DecayMode =
+[
+    [ "A1Mode", "classpython_1_1Config_1_1Hadronisation_1_1tauolaDefaults__cff_1_1DecayMode.html#af51d64588ce92bc87e439f533e4a14fa", null ],
+    [ "All", "classpython_1_1Config_1_1Hadronisation_1_1tauolaDefaults__cff_1_1DecayMode.html#a66be17c5d41837665ca3958d617436ae", null ],
+    [ "ElectronMode", "classpython_1_1Config_1_1Hadronisation_1_1tauolaDefaults__cff_1_1DecayMode.html#a28d2140a4b2e3022d191f0de72410bd5", null ],
+    [ "FivePionMode", "classpython_1_1Config_1_1Hadronisation_1_1tauolaDefaults__cff_1_1DecayMode.html#a0dd37f60358cbbb154466b0333798066", null ],
+    [ "FivePionNeutralMode", "classpython_1_1Config_1_1Hadronisation_1_1tauolaDefaults__cff_1_1DecayMode.html#a42f4cf7246aacd36696e32c5cb48728f", null ],
+    [ "FourPionMode", "classpython_1_1Config_1_1Hadronisation_1_1tauolaDefaults__cff_1_1DecayMode.html#ab878576ef7de07012bb3af16b4517274", null ],
+    [ "FourPionNeutralMode", "classpython_1_1Config_1_1Hadronisation_1_1tauolaDefaults__cff_1_1DecayMode.html#a1c30224c3112335e90f9d0e4396a09fa", null ],
+    [ "KMode", "classpython_1_1Config_1_1Hadronisation_1_1tauolaDefaults__cff_1_1DecayMode.html#a56f36c16f4a390ecf38a7604da5e8f18", null ],
+    [ "KStarMode", "classpython_1_1Config_1_1Hadronisation_1_1tauolaDefaults__cff_1_1DecayMode.html#ad4a0a45dd027925bf77ccc184513454b", null ],
+    [ "MuonMode", "classpython_1_1Config_1_1Hadronisation_1_1tauolaDefaults__cff_1_1DecayMode.html#a3b2edce481db6119bab1757b81f3c366", null ],
+    [ "PionMode", "classpython_1_1Config_1_1Hadronisation_1_1tauolaDefaults__cff_1_1DecayMode.html#a2861e4217c77bca4d92c577825dcf5b9", null ],
+    [ "RhoMode", "classpython_1_1Config_1_1Hadronisation_1_1tauolaDefaults__cff_1_1DecayMode.html#a8b8d0da1e5a548b5548212f9ca177522", null ],
+    [ "SixPionMode", "classpython_1_1Config_1_1Hadronisation_1_1tauolaDefaults__cff_1_1DecayMode.html#a49cefd8036dde021d9b62886ee41f6e4", null ],
+    [ "SixPionNeutralMode", "classpython_1_1Config_1_1Hadronisation_1_1tauolaDefaults__cff_1_1DecayMode.html#a593b740447bd2dafebae6d150aca31c9", null ],
+    [ "TwoKMode", "classpython_1_1Config_1_1Hadronisation_1_1tauolaDefaults__cff_1_1DecayMode.html#a89a34ba3868b79948684b5c34db14952", null ],
+    [ "TwoKNeutralPionMode", "classpython_1_1Config_1_1Hadronisation_1_1tauolaDefaults__cff_1_1DecayMode.html#a73137731c8f918e5e67b94a66f267b02", null ],
+    [ "TwoKPionMode", "classpython_1_1Config_1_1Hadronisation_1_1tauolaDefaults__cff_1_1DecayMode.html#a2c3c125ba6cc0d6311f7c205f8985e02", null ],
+    [ "TwoKPionNeutralMode", "classpython_1_1Config_1_1Hadronisation_1_1tauolaDefaults__cff_1_1DecayMode.html#a6190357d05c6b2e6ce57175e2670d366", null ],
+    [ "TwoPionEtaMode", "classpython_1_1Config_1_1Hadronisation_1_1tauolaDefaults__cff_1_1DecayMode.html#ab9df1b781c65ed0ee6ed47325345ba99", null ],
+    [ "TwoPionGammaMode", "classpython_1_1Config_1_1Hadronisation_1_1tauolaDefaults__cff_1_1DecayMode.html#a5f5717ded9a782e4af892b2e99ce461e", null ],
+    [ "TwoPionKMode", "classpython_1_1Config_1_1Hadronisation_1_1tauolaDefaults__cff_1_1DecayMode.html#a8ffddb9eb90679f610acdf0016d0b34c", null ],
+    [ "TwoPionKNeutralMode", "classpython_1_1Config_1_1Hadronisation_1_1tauolaDefaults__cff_1_1DecayMode.html#aa95be5b88eea375bf0d36ee88cff9761", null ],
+    [ "TwoPionNeutralKMode", "classpython_1_1Config_1_1Hadronisation_1_1tauolaDefaults__cff_1_1DecayMode.html#ace1a66f24788a1a115483a7619920c49", null ]
+];

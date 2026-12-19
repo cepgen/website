@@ -1,0 +1,97 @@
+<map id="/Package/addons" name="/Package/addons">
+<area shape="rect" id="node2" href="dir_3190cb54f7a8144a6c2845f745519caa.html" title="APFELppWrapper" alt="" coords="4379,27,4509,56"/>
+<area shape="rect" id="node33" href="dir_5c761713bf5d0875d267b95dac50e2aa.html" title="include" alt="" coords="2245,104,2310,134"/>
+<area shape="poly" id="edge1" href="dir_000003_000061.html" alt="" coords="4408,59,4368,70,4233,82,4003,92,3380,107,2326,120,2326,115,3380,102,4003,87,4233,76,4368,64,4406,54"/>
+<area shape="rect" id="edge1-headlabel" href="dir_000003_000061.html" title="10" alt="" coords="2321,116,2337,135"/>
+<area shape="rect" id="node3" href="dir_aace6b0a9892e8293b11c4ed40e6622a.html" title="APFELWrapper" alt="" coords="4242,27,4355,56"/>
+<area shape="poly" id="edge2" href="dir_000004_000061.html" alt="" coords="4266,59,4231,70,4105,82,3892,92,3312,107,2326,120,2326,115,3312,102,3892,87,4105,77,4230,64,4265,54"/>
+<area shape="rect" id="edge2-headlabel" href="dir_000004_000061.html" title="15" alt="" coords="2321,116,2337,135"/>
+<area shape="rect" id="node4" href="dir_2ad32e6f27de0fb812f40383fbefab75.html" title="asciichartWrapper" alt="" coords="4086,27,4218,56"/>
+<area shape="poly" id="edge3" href="dir_000005_000061.html" alt="" coords="4115,60,4075,70,3960,80,3765,90,3235,105,2326,120,2326,115,3235,99,3765,84,3960,75,4074,64,4113,54"/>
+<area shape="rect" id="edge3-headlabel" href="dir_000005_000061.html" title="8" alt="" coords="2325,116,2333,135"/>
+<area shape="rect" id="node5" href="dir_da460c6b51b66337ef980e75235124e0.html" title="BasesWrapper" alt="" coords="3951,27,4062,56"/>
+<area shape="poly" id="edge4" href="dir_000006_000061.html" alt="" coords="3974,59,3939,70,3834,80,3654,90,3168,105,2326,120,2326,115,3167,100,3654,85,3833,75,3938,64,3973,54"/>
+<area shape="rect" id="edge4-headlabel" href="dir_000006_000061.html" title="14" alt="" coords="2321,116,2337,135"/>
+<area shape="rect" id="node6" href="dir_27309f9af889937305714dfce7b1d88f.html" title="BoostWrapper" alt="" coords="3815,27,3926,56"/>
+<area shape="poly" id="edge5" href="dir_000007_000061.html" alt="" coords="3838,60,3803,70,3665,88,3480,101,3266,111,3039,117,2610,121,2325,121,2325,116,2610,116,3039,111,3266,105,3480,96,3664,83,3802,64,3837,54"/>
+<area shape="rect" id="edge5-headlabel" href="dir_000007_000061.html" title="40" alt="" coords="2320,117,2336,136"/>
+<area shape="rect" id="node7" href="dir_dc12ee7d54d278432d593f37e41cf490.html" title="CLHEPWrapper" alt="" coords="3676,27,3791,56"/>
+<area shape="poly" id="edge6" href="dir_000036_000061.html" alt="" coords="3700,60,3665,70,3539,86,3373,99,2975,114,2587,120,2325,121,2325,115,2587,115,2975,109,3373,93,3539,81,3663,64,3699,54"/>
+<area shape="rect" id="edge6-headlabel" href="dir_000036_000061.html" title="6" alt="" coords="2324,117,2332,136"/>
+<area shape="rect" id="node8" href="dir_8dad773b441d5ad79db59711a4f033ad.html" title="CTMLWrapper" alt="" coords="3543,27,3652,56"/>
+<area shape="poly" id="edge7" href="dir_000040_000061.html" alt="" coords="3565,59,3531,70,3419,85,3271,97,2914,112,2565,119,2325,121,2325,115,2565,114,2914,107,3270,92,3419,80,3530,64,3564,54"/>
+<area shape="rect" id="edge7-headlabel" href="dir_000040_000061.html" title="5" alt="" coords="2324,117,2332,136"/>
+<area shape="rect" id="node9" href="dir_adb44f5464804d057b66a4f6a0ec905f.html" title="CubaWrapper" alt="" coords="3412,27,3519,56"/>
+<area shape="poly" id="edge8" href="dir_000041_000061.html" alt="" coords="3434,59,3401,70,3301,84,3170,95,2854,111,2543,118,2326,120,2326,115,2543,113,2854,105,3170,90,3301,79,3399,64,3433,54"/>
+<area shape="rect" id="edge8-headlabel" href="dir_000041_000061.html" title="15" alt="" coords="2321,117,2337,136"/>
+<area shape="rect" id="node10" href="dir_5231f0fd3aef1bc88ff7f4926874275d.html" title="DelphesWrapper" alt="" coords="3262,27,3389,56"/>
+<area shape="poly" id="edge9" href="dir_000042_000061.html" alt="" coords="3289,60,3251,70,3166,81,3054,91,2785,106,2326,120,2326,114,2784,101,3054,86,3166,76,3250,64,3288,54"/>
+<area shape="rect" id="edge9-headlabel" href="dir_000042_000061.html" title="7" alt="" coords="2325,116,2333,135"/>
+<area shape="rect" id="node11" href="dir_fc84df4f74557a72eefa2cafa2e05d64.html" title="Functionals" alt="" coords="3148,27,3239,56"/>
+<area shape="poly" id="edge10" href="dir_000052_000061.html" alt="" coords="3166,59,3137,70,3063,82,2966,92,2731,107,2325,120,2325,114,2731,102,2965,87,3062,77,3135,64,3165,54"/>
+<area shape="rect" id="edge10-headlabel" href="dir_000052_000061.html" title="23" alt="" coords="2320,116,2336,135"/>
+<area shape="rect" id="node12" href="dir_3fee93df4c3c6399ffc3959863c8eaa9.html" title="GammaUPCWrapper" alt="" coords="2975,27,3124,56"/>
+<area shape="poly" id="edge11" href="dir_000053_000061.html" alt="" coords="3006,60,2963,70,2780,95,2598,110,2440,117,2326,120,2326,115,2439,112,2598,105,2779,89,2962,64,3005,54"/>
+<area shape="rect" id="edge11-headlabel" href="dir_000053_000061.html" title="41" alt="" coords="2321,116,2337,135"/>
+<area shape="rect" id="node13" href="dir_4b9b648a13f5d0bc0ddd87da3668aaf5.html" title="GnuplotWrapper" alt="" coords="2825,27,2951,56"/>
+<area shape="poly" id="edge12" href="dir_000054_000061.html" alt="" coords="2851,59,2814,70,2676,92,2539,107,2326,119,2325,114,2538,102,2675,87,2813,64,2849,54"/>
+<area shape="rect" id="edge12-headlabel" href="dir_000054_000061.html" title="8" alt="" coords="2325,116,2333,135"/>
+<area shape="rect" id="node14" href="dir_d16aa09c8910e03e17488bdaf49bd2de.html" title="HepMC2Wrapper" alt="" coords="2671,27,2801,56"/>
+<area shape="poly" id="edge13" href="dir_000058_000061.html" alt="" coords="2697,60,2661,70,2568,87,2476,101,2326,117,2325,112,2475,96,2567,82,2659,64,2695,54"/>
+<area shape="rect" id="edge13-headlabel" href="dir_000058_000061.html" title="14" alt="" coords="2321,113,2337,132"/>
+<area shape="rect" id="node15" href="dir_65e73e2ab7d24f2c5b4acf57b1630873.html" title="HepMC3Wrapper" alt="" coords="2518,27,2647,56"/>
+<area shape="poly" id="edge14" href="dir_000059_000061.html" alt="" coords="2541,59,2506,70,2326,111,2324,106,2505,64,2539,54"/>
+<area shape="rect" id="edge14-headlabel" href="dir_000059_000061.html" title="25" alt="" coords="2322,107,2338,126"/>
+<area shape="rect" id="node16" href="dir_b27a756b2ceb72f2c201176bc61aed38.html" title="Herwig6Wrapper" alt="" coords="2365,27,2494,56"/>
+<area shape="poly" id="edge15" href="dir_000060_000061.html" alt="" coords="2402,59,2321,99,2318,95,2400,55"/>
+<area shape="rect" id="edge15-headlabel" href="dir_000060_000061.html" title="41" alt="" coords="2318,94,2334,113"/>
+<area shape="rect" id="node17" href="dir_6b1ea6ee094082fa2216f249e58a6d70.html" title="LHAPDFWrapper" alt="" coords="2214,27,2341,56"/>
+<area shape="poly" id="edge16" href="dir_000066_000061.html" alt="" coords="2280,57,2280,89,2275,89,2275,57"/>
+<area shape="rect" id="edge16-headlabel" href="dir_000066_000061.html" title="16" alt="" coords="2278,76,2294,95"/>
+<area shape="rect" id="node18" href="dir_8fb319adf084dbade69223d1be24737d.html" title="MadGraphWrapper" alt="" coords="2050,27,2190,56"/>
+<area shape="poly" id="edge17" href="dir_000067_000061.html" alt="" coords="2151,55,2235,95,2233,100,2148,59"/>
+<area shape="rect" id="edge17-headlabel" href="dir_000067_000061.html" title="47" alt="" coords="2227,79,2243,98"/>
+<area shape="rect" id="node19" href="dir_f6529ae91ed9278b63b4c3ba73911cf7.html" title="MatplotlibWrapper" alt="" coords="1889,27,2026,56"/>
+<area shape="poly" id="edge18" href="dir_000068_000061.html" alt="" coords="2002,54,2038,64,2230,106,2229,112,2037,70,2001,59"/>
+<area shape="rect" id="edge18-headlabel" href="dir_000068_000061.html" title="6" alt="" coords="2224,91,2232,110"/>
+<area shape="rect" id="node20" href="dir_524ae5b4660e1b14b9f23a22002dd301.html" title="PhotosWrapper" alt="" coords="1746,27,1865,56"/>
+<area shape="poly" id="edge19" href="dir_000076_000061.html" alt="" coords="1843,54,1878,64,1975,83,2072,97,2230,112,2229,117,2072,102,1974,88,1877,70,1842,59"/>
+<area shape="rect" id="edge19-headlabel" href="dir_000076_000061.html" title="8" alt="" coords="2223,97,2231,116"/>
+<area shape="rect" id="node21" href="dir_49d5c32f9164d46eb010a52b98d76e9e.html" title="ProMCWrapper" alt="" coords="1606,27,1722,56"/>
+<area shape="poly" id="edge20" href="dir_000082_000061.html" alt="" coords="1701,54,1735,64,1875,88,2014,103,2137,111,2229,114,2229,120,2137,116,2013,108,1874,93,1734,70,1699,59"/>
+<area shape="rect" id="edge20-headlabel" href="dir_000082_000061.html" title="10" alt="" coords="2219,99,2235,118"/>
+<area shape="rect" id="node22" href="dir_421a14c2368e49f6598857ac8342f991.html" title="Pythia6Wrapper" alt="" coords="1461,27,1582,56"/>
+<area shape="poly" id="edge21" href="dir_000083_000061.html" alt="" coords="1558,54,1594,64,1684,80,1776,92,1957,108,2115,114,2229,116,2229,121,2115,120,1957,113,1776,98,1683,85,1593,70,1557,59"/>
+<area shape="rect" id="edge21-headlabel" href="dir_000083_000061.html" title="38" alt="" coords="2218,100,2234,119"/>
+<area shape="rect" id="node23" href="dir_9136077040ff7c58200d3381791f14ec.html" title="Pythia8Wrapper" alt="" coords="1315,27,1437,56"/>
+<area shape="poly" id="edge22" href="dir_000084_000061.html" alt="" coords="1413,54,1450,64,1520,75,1614,84,1839,98,2229,114,2229,119,1838,104,1613,89,1520,80,1449,70,1412,59"/>
+<area shape="rect" id="edge22-headlabel" href="dir_000084_000061.html" title="67" alt="" coords="2218,98,2234,117"/>
+<area shape="rect" id="node24" href="dir_47f909414a478fb3d7a1c927e348e4f7.html" title="PythonWrapper" alt="" coords="1172,27,1292,56"/>
+<area shape="poly" id="edge23" href="dir_000087_000061.html" alt="" coords="1268,54,1305,64,1389,76,1501,86,1770,101,2229,114,2229,120,1770,106,1500,92,1388,82,1303,70,1267,60"/>
+<area shape="rect" id="edge23-headlabel" href="dir_000087_000061.html" title="87" alt="" coords="2218,99,2234,118"/>
+<area shape="rect" id="node25" href="dir_00788fe81b2a0bd52773b00ad09d55d1.html" title="REvolverWrapper" alt="" coords="1019,27,1149,56"/>
+<area shape="poly" id="edge24" href="dir_000089_000061.html" alt="" coords="1122,54,1161,64,1259,77,1390,88,1704,103,2229,115,2229,120,1704,108,1389,93,1258,82,1159,70,1121,60"/>
+<area shape="rect" id="edge24-headlabel" href="dir_000089_000061.html" title="2" alt="" coords="2222,99,2230,118"/>
+<area shape="rect" id="node26" href="dir_3bb5fbc3963144b50d920562768a1cd6.html" title="RivetWrapper" alt="" coords="890,27,996,56"/>
+<area shape="poly" id="edge25" href="dir_000090_000061.html" alt="" coords="975,54,1009,64,1122,80,1272,93,1633,108,1987,114,2229,115,2229,121,1987,119,1633,113,1272,98,1121,86,1007,70,974,59"/>
+<area shape="rect" id="edge25-headlabel" href="dir_000090_000061.html" title="14" alt="" coords="2218,100,2234,119"/>
+<area shape="rect" id="node27" href="dir_67f3a88ac702e4a1e1f7b3d791fae575.html" title="ROOTWrapper" alt="" coords="756,27,866,56"/>
+<area shape="poly" id="edge26" href="dir_000091_000061.html" alt="" coords="844,54,878,64,1004,81,1171,94,1573,110,1965,115,2229,115,2229,121,1965,120,1573,115,1171,100,1003,87,877,70,843,60"/>
+<area shape="rect" id="edge26-headlabel" href="dir_000091_000061.html" title="74" alt="" coords="2218,100,2234,119"/>
+<area shape="rect" id="node28" href="dir_e029dfce1aaccbb81b7a449a6b1f4c52.html" title="SciplotWrapper" alt="" coords="616,27,731,56"/>
+<area shape="poly" id="edge27" href="dir_000092_000061.html" alt="" coords="709,54,745,64,884,82,1069,95,1284,105,1512,111,1943,116,2229,115,2229,121,1943,121,1512,116,1284,110,1069,101,883,87,743,70,707,60"/>
+<area shape="rect" id="edge27-headlabel" href="dir_000092_000061.html" title="8" alt="" coords="2222,100,2230,119"/>
+<area shape="rect" id="node29" href="dir_fd69062f6a8320f28cae2ac2c2d6dbff.html" title="SherpaWrapper" alt="" coords="472,27,592,56"/>
+<area shape="poly" id="edge28" href="dir_000094_000061.html" alt="" coords="568,54,604,64,710,75,891,84,1381,99,2229,115,2229,120,1381,104,891,89,710,80,604,70,567,60"/>
+<area shape="rect" id="edge28-headlabel" href="dir_000094_000061.html" title="30" alt="" coords="2218,99,2234,118"/>
+<area shape="rect" id="node30" href="dir_50250328f733a23fa470f93124caaee4.html" title="TauolaWrapper" alt="" coords="334,27,448,56"/>
+<area shape="poly" id="edge29" href="dir_000132_000061.html" alt="" coords="425,54,460,64,576,76,774,86,1310,101,2229,115,2229,120,1310,106,773,91,576,81,460,70,424,59"/>
+<area shape="rect" id="edge29-headlabel" href="dir_000132_000061.html" title="56" alt="" coords="2218,99,2234,118"/>
+<area shape="rect" id="node31" href="dir_850261947a4299395d1272b8756bd658.html" title="TMDlibWrapper" alt="" coords="192,27,310,56"/>
+<area shape="poly" id="edge30" href="dir_000144_000061.html" alt="" coords="286,54,322,64,447,76,661,87,1242,102,2229,115,2229,120,1242,107,661,92,447,82,321,70,284,59"/>
+<area shape="rect" id="edge30-headlabel" href="dir_000144_000061.html" title="10" alt="" coords="2218,99,2234,118"/>
+<area shape="rect" id="node32" href="dir_c9a21bd61f4be3bf1bc518d91269b33f.html" title="TopdrawerWrapper" alt="" coords="27,27,168,56"/>
+<area shape="poly" id="edge31" href="dir_000145_000061.html" alt="" coords="138,54,180,64,316,76,547,86,1172,101,2229,115,2229,120,1172,106,547,91,316,81,180,70,137,59"/>
+<area shape="rect" id="edge31-headlabel" href="dir_000145_000061.html" title="8" alt="" coords="2222,99,2230,118"/>
+<area shape="rect" id="clust1" href="dir_1233bc0a3e869c10318208e4553a4fcb.html" alt="" coords="16,16,4609,67"/>
+</map>

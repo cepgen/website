@@ -1,0 +1,6 @@
+<map id="ObjectPtr" name="ObjectPtr">
+<area shape="rect" id="Node000001" title="Smart pointer to a Python object and its dereferencing operator." alt="" coords="13,83,93,113"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,101,35"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="47,51,48,82,43,83,42,51"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="64,51,63,83,58,82,59,51"/>
+</map>

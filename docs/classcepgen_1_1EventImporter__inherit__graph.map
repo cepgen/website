@@ -1,0 +1,24 @@
+<map id="EventImporter" name="EventImporter">
+<area shape="rect" id="Node000001" title="Base event importer module." alt="" coords="159,446,273,476"/>
+<area shape="rect" id="Node000008" href="$classcepgen_1_1hepmc2_1_1EventImporter.html" title="Handler for the HepMC file output." alt="" coords="5,525,120,555"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="175,486,92,527,89,523,173,481"/>
+<area shape="rect" id="Node000009" href="$classcepgen_1_1hepmc3_1_1EventImporter.html" title="Handler for the HepMC file output." alt="" coords="144,525,288,555"/>
+<area shape="poly" id="edge9_Node000001_Node000009" title=" " alt="" coords="219,491,219,525,213,525,213,491"/>
+<area shape="rect" id="Node000011" href="$classcepgen_1_1root_1_1EventImporter.html" title="ROOT handler for an event tree import." alt="" coords="312,525,426,555"/>
+<area shape="poly" id="edge11_Node000001_Node000011" title=" " alt="" coords="259,481,342,523,340,527,256,486"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1EventHandler.html" title="Class template for modules interacting with events." alt="" coords="163,367,269,397"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="219,412,219,446,213,446,213,412"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="106,288,326,318"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="219,333,219,367,213,367,213,333"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="125,138,264,168"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="201,183,216,288,211,288,196,184"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="170,5,251,35"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="210,51,199,138,194,137,204,50"/>
+<area shape="rect" id="Node000007" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="232,84,371,114"/>
+<area shape="poly" id="edge7_Node000007_Node000005" title=" " alt="" coords="240,43,286,82,283,86,237,47"/>
+<area shape="rect" id="Node000006" href="$classcepgen_1_1NamedModule.html" title="Base runtime module object." alt="" coords="231,192,374,221"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="281,235,231,290,227,286,277,231"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="304,130,305,191,300,191,299,130"/>
+<area shape="rect" id="Node000010" href="$classcepgen_1_1hepmc3_1_1LHEFEventImporter.html" title="HepMC3 handler for the LHEF file import." alt="" coords="143,604,289,634"/>
+<area shape="poly" id="edge10_Node000009_Node000010" title=" " alt="" coords="219,570,219,604,213,604,213,570"/>
+</map>
