@@ -55,7 +55,7 @@ All keys currently handled by this parser are listed below, along with their def
 
 ## Configuration card example
 
-The generation of 100k single-dissociative \$\\gg{\\mu^+\\mu^-}\$ events at 13 TeV with the [LPAIR matrix element](/processes.md#lpair) implementation with the following phase space cuts:
+The generation of 100k single-dissociative \$\\gg{\\mu^+\\mu^-}\$ events at 13 TeV with the [LPAIR matrix element](/processes-lpair.md) implementation with the following phase space cuts:
 
 - $\pt(\mu^\pm)>$ 25 GeV, $\lvert\eta(\mu^\pm)\rvert< $ 2.5
 - 1.07 \$\< M_X \<\$ 1000 GeV

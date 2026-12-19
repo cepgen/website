@@ -109,4 +109,4 @@ survivalFactor = cepgen.Module('grid1D',
 
 The `gammaUPC` module, provided by the `CepGenGammaUPC` add-on, computes the beam-beam non-overlap correction from the two-photon fluxes of the [gamma-UPC](https://www.lpthe.jussieu.fr/~hshao/gammaupc.html) library, for proton-proton, proton-ion, and ion-ion collisions.
 
-It is designed to be used in combination with the `gammaUPC` single-beam [collinear flux](/processes.md#factorised-processes), as illustrated in [this steering card](https://github.com/cepgen/cepgen/blob/main/Cards/pptoll_coll_gammaUPC_cfg.py).
+It is designed to be used in combination with the `gammaUPC` single-beam [collinear flux](/processes-factorised.md#collinear-fluxes), as illustrated in [this steering card](https://github.com/cepgen/cepgen/blob/main/Cards/pptoll_coll_gammaUPC_cfg.py).

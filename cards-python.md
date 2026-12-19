@@ -186,7 +186,7 @@ In older versions of CepGen, this set was a collection of enumerated values, sta
 Please update your scripts accordingly.
 ```
 
-Similarly, the `formFactors` attribute specifies the pair of [elastic form factors](/raw-modules.md#formfac) to use for the two beams, and `partonFluxes` the pair of [parton fluxes](/processes.md#factorised-processes) for all factorised processes.
+Similarly, the `formFactors` attribute specifies the pair of [elastic form factors](/raw-modules.md#formfac) to use for the two beams, and `partonFluxes` the pair of [parton fluxes](/processes-factorised.md#parton-fluxes) for all factorised processes.
 The `Config.ktFluxes_cff` and `Config.collinearFluxes_cff` fragments are collecting the most common definitions of the latter.
 
 ### `process.outKinematics` parameters block
@@ -235,7 +235,7 @@ Even for one single module, this latter has to be enclosed in a `cepgen.Sequence
 
 ## Configuration card example
 
-The generation of 100k single-dissociative $\gg{\mu^+\mu^-}$ events at 13 TeV with the [LPAIR matrix element](/processes.md#lpair) implementation with the following phase space cuts:
+The generation of 100k single-dissociative $\gg{\mu^+\mu^-}$ events at 13 TeV with the [LPAIR matrix element](/processes-lpair.md) implementation with the following phase space cuts:
 
 - $\pt(\mu^\pm)>$ 25 GeV, $\lvert\eta(\mu^\pm)\rvert< $ 2.5
 - 1.07 \$\< M_X \<\$ 1000 GeV
