@@ -198,6 +198,8 @@ Its parameters are:
 
 The two latter are only used by the processes in which the pomeron couples to an off-shell quark, as for the [pomeron-induced production of quark pairs](processes-central.md#pomeron-induced-ff).
 
+(common-options)=
+
 ## Common options
 
 On top of the [common process parameters](/processes.md), all factorised processes can be steered through the following attributes:
@@ -205,6 +207,6 @@ On top of the [common process parameters](/processes.md), all factorised process
 - `partonsGenerator` (string): factorisation scheme for the incoming partons, either `kt` (default) or `coll` ;
 - `centralPhaseSpace` ({cepgen}`cepgen::ParametersList`): steering of the central phase space mapper (by default chosen from the central system multiplicity) ;
 - `logPartonVirtuality` (bool): sample the parton virtualities (or transverse momenta) logarithmically instead of linearly (enabled by default) ;
-- `symmetrise` (bool): in the single-dissociative regimes, symmetrise the outgoing system along the $z$-axis, doubling the generator-level cross section ;
+- `symmetrise` (bool): in the single-dissociative regimes, or when the two incoming partons differ (e.g. for photon-gluon, or photon-pomeron collisions), symmetrise the outgoing system along the $z$-axis. Both orientations are then accounted for, doubling the generator-level cross section, and the event kinematics, along with the incoming partons identities, is randomly mirrored ;
 - `randomiseCharge` (bool): randomise the charges of a particle-antiparticle central system (enabled by default) ;
 - `storeAlphas` (bool): store the electromagnetic and strong couplings evaluated at the two-parton mass in the event metadata.

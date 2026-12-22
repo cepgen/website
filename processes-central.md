@@ -73,6 +73,7 @@ process = kt.process.clone('pptoff',
 )
 ```
 
+With the `symmetrise` option of [factorised processes](/processes-factorised.md#common-options) enabled, the two photon-pomeron and pomeron-photon orientations are both accounted for, and randomly mirrored at the event generation stage.
 The pomeron-pomeron production is obtained with a `(kt.ProtonFlux.PomeronElastic, kt.ProtonFlux.PomeronElastic)` pair of fluxes.
 The full steering card is [also provided](https://github.com/cepgen/cepgen/blob/main/Cards/pptoqq_pomeron_cfg.py).
 
