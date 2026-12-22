@@ -77,6 +77,12 @@ With the `symmetrise` option of [factorised processes](/processes-factorised.md#
 The pomeron-pomeron production is obtained with a `(kt.ProtonFlux.PomeronElastic, kt.ProtonFlux.PomeronElastic)` pair of fluxes.
 The full steering card is [also provided](https://github.com/cepgen/cepgen/blob/main/Cards/pptoqq_pomeron_cfg.py).
 
+```{validation} comparison_qq_pomeron_kt_
+:no-chi2:
+:collapsed:
+:title: Validation: photon-photon, photon-pomeron, and pomeron-pomeron quark pair productions
+```
+
 ### Process-specific options
 
 - `method` (integer): one of the [matrix element computation methods](#matrix-element-computation-methods) listed above (default: `1`) ;
@@ -117,6 +123,13 @@ process = kt.process.clone('pptoss',
         sqrtS = 14.e3,
     ),
 )
+```
+
+Its distributions are [validated](/processes-comparisons.md#validation-scalar-pairs) against the same process generated through the MadGraph5_aMC@NLO interface.
+
+```{validation} comparison_slepton_kt_
+:collapsed:
+:title: Validation: comparison with MadGraph5_aMC@NLO
 ```
 
 ### Process-specific options

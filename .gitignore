@@ -2,3 +2,7 @@
 build
 conf.py
 _site
+
+# validation plots retrieved from the CepGen build
+_static/validation/
+__pycache__/

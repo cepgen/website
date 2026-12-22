@@ -72,3 +72,44 @@ body.full-height, body > .row, #hepforge-content-nosidebar, #hepforge-content {
 #hepforge-content .bd-article h4 { font-size: var(--pst-font-size-h4) !important; }
 #hepforge-content .bd-article h5 { font-size: var(--pst-font-size-h5) !important; }
 #hepforge-content .bd-article h6 { font-size: var(--pst-font-size-h6) !important; }
+
+/* validation plots, as rendered by the cepgen_validation extension */
+.cg-validation-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
+  gap: 1rem;
+  margin: 0.5rem 0 1rem;
+}
+.cg-validation-plot {
+  margin: 0;
+  text-align: center;
+}
+.cg-validation-plot img {
+  display: block;
+  margin: 0;
+  width: 100%;
+  background-color: #fff;  /* plots are drawn on a transparent/white canvas */
+  border-radius: 0.25rem;
+}
+.cg-validation-plot figcaption {
+  font-size: 0.85em;
+  margin-top: 0.25rem;
+}
+.cg-validation-title, .cg-validation-provenance {
+  font-style: italic;
+  margin: 0.75rem 0 0.25rem;
+}
+.cg-validation-provenance {
+  font-size: 0.85em;
+}
+details.cg-validation > summary, details.cg-validation-chi2 > summary, details.cg-validation-summary > summary {
+  cursor: pointer;
+  font-weight: 600;
+  margin: 0.5rem 0;
+}
+.cg-validation-warning {
+  background-color: rgba(var(--pst-color-warning-rgb, 238, 144, 64), 0.25);
+}
+.cg-validation-set table td, .cg-validation-set table th {
+  padding: 0.15rem 0.75rem;
+}

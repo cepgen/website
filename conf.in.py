@@ -12,9 +12,11 @@
 # add these directories to sys.path here. If the directory is relative to the
 # documentation root, use os.path.abspath to make it absolute, like shown here.
 #
-# import os
+import os
+import sys
 # import sys
 # sys.path.insert(0, os.path.abspath('.'))
+sys.path.insert(0, os.path.join('@CMAKE_CURRENT_SOURCE_DIR@', '_ext'))
 
 
 # -- Project information -----------------------------------------------------
@@ -40,6 +42,7 @@ author = u'Laurent Forthomme'
 # ones.
 extensions = [
     'breathe',
+    'cepgen_validation',
     'myst_parser',
     'sphinx_git',
     'sphinx_github_changelog',
@@ -82,7 +85,7 @@ language = 'en'
 # directories to ignore when looking for source files.
 # This pattern also affects html_static_path and html_extra_path.
 exclude_patterns = [u'_build',
-                    'README.md', 'CMakeLists.txt', 'requirements.txt', 'build', 'doxygen-awesome-css',
+                    'README.md', 'CMakeLists.txt', 'requirements.txt', 'build', 'doxygen-awesome-css', '_ext', '_static/validation',
                     'Doxygen_index.md',
                     'Thumbs.db', '.DS_Store']
 

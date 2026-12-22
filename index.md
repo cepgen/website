@@ -51,6 +51,7 @@ processes
 LPAIR <processes-lpair>
 processes-factorised
 processes-central
+Validation <processes-comparisons>
 processes-devel
 ```
 

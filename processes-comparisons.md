@@ -1,158 +1,67 @@
-# Comparison of processes
+# Validation
 
-## $\ggll$ production processes in pp collisions
+The plots below are produced by the validation tests of the CepGen continuous integration, run for every change of its main branch, and are refreshed with every rebuild of this website.
+Each of them compares the distributions of the central system obtained with several implementations of a same process, or with several modellings of its ingredients, one of them being taken as a reference.
+Whenever available, the cross sections computed for each sample, and the $\chi^2$ tests of all distributions with respect to the reference sample, are also given.
 
-### $\kt$-factorised matrix elements & LPAIR
+Click on any plot to retrieve it in PDF format.
 
-Dilepton invariant mass (left) and transverse momentum (right):
+## $\ggll$ production in pp collisions
 
-```{image} _static/validation/comparison_dilepton_kt_invmass.png
-:width: 48%
-:target: _static/validation/comparison_dilepton_kt_invmass.pdf
-```
+### $\kt$-factorised matrix elements and LPAIR
 
-```{image} _static/validation/comparison_dilepton_kt_ptpair.png
-:width: 48%
-:target: _static/validation/comparison_dilepton_kt_ptpair.pdf
-```
+The [LPAIR](/processes-lpair.md) full matrix element is compared with the three [matrix element computation methods](processes-central.md#ggff-process) of the $\kt$-factorised `pptoff` process, at $\sqrt s$ = 14 TeV.
 
-Dilepton azimuthal angle difference, or acoplanarity $1-|\Delta\phi/\pi|$ (left), and diffractive mass for dissociative case (right):
-
-```{image} _static/validation/comparison_dilepton_kt_acop.png
-:width: 48%
-:target: _static/validation/comparison_dilepton_kt_acop.pdf
-```
-
-```{image} _static/validation/comparison_dilepton_kt_mx.png
-:width: 48%
-:target: _static/validation/comparison_dilepton_kt_mx.pdf
-```
-
-Single lepton transverse momentum: for the leading (left), and subleading (right) lepton.
-
-```{image} _static/validation/comparison_dilepton_kt_ptlead.png
-:width: 48%
-:target: _static/validation/comparison_dilepton_kt_ptlead.pdf
-```
-
-```{image} _static/validation/comparison_dilepton_kt_ptsublead.png
-:width: 48%
-:target: _static/validation/comparison_dilepton_kt_ptsublead.pdf
-```
-
-Single lepton pseudorapidity $\eta$: for the leading (left), and subleading (right) lepton.
-
-```{image} _static/validation/comparison_dilepton_kt_etalead.png
-:width: 48%
-:target: _static/validation/comparison_dilepton_kt_etalead.pdf
-```
-
-```{image} _static/validation/comparison_dilepton_kt_etasublead.png
-:width: 48%
-:target: _static/validation/comparison_dilepton_kt_etasublead.pdf
+```{validation} comparison_dilepton_kt_
 ```
 
 ### Collinear factorisation
 
-Dilepton invariant mass (left) and transverse momentum (right):
+The [LPAIR](/processes-lpair.md) full matrix element is compared with the collinear on-shell `pptoff` process, and with the same process generated through the [MadGraph5_aMC@NLO interface](/processes-madgraph.md), at $\sqrt s$ = 14 TeV.
 
-```{image} _static/validation/comparison_dilepton_coll_invmass.png
-:width: 48%
-:target: _static/validation/comparison_dilepton_coll_invmass.pdf
+```{validation} comparison_dilepton_coll_
 ```
 
-```{image} _static/validation/comparison_dilepton_coll_ptpair.png
-:width: 48%
-:target: _static/validation/comparison_dilepton_coll_ptpair.pdf
-```
-
-Dilepton azimuthal angle difference, or acoplanarity $1-|\Delta\phi/\pi|$ (left), and diffractive mass for dissociative case (right):
-
-```{image} _static/validation/comparison_dilepton_coll_acop.png
-:width: 48%
-:target: _static/validation/comparison_dilepton_coll_acop.pdf
-```
-
-```{image} _static/validation/comparison_dilepton_coll_mx.png
-:width: 48%
-:target: _static/validation/comparison_dilepton_coll_mx.pdf
-```
-
-Single lepton transverse momentum: for the leading (left), and subleading (right) lepton.
-
-```{image} _static/validation/comparison_dilepton_coll_ptlead.png
-:width: 48%
-:target: _static/validation/comparison_dilepton_coll_ptlead.pdf
-```
-
-```{image} _static/validation/comparison_dilepton_coll_ptsublead.png
-:width: 48%
-:target: _static/validation/comparison_dilepton_coll_ptsublead.pdf
-```
-
-Single lepton pseudorapidity $\eta$: for the leading (left), and subleading (right) lepton.
-
-```{image} _static/validation/comparison_dilepton_coll_etalead.png
-:width: 48%
-:target: _static/validation/comparison_dilepton_coll_etalead.pdf
-```
-
-```{image} _static/validation/comparison_dilepton_coll_etasublead.png
-:width: 48%
-:target: _static/validation/comparison_dilepton_coll_etasublead.pdf
-```
-
-## $\ggll$ production processes in ep collisions
+## $\ggll$ production in ep collisions
 
 Assuming a "LHeC-like" kinematics: $E_p$ = 7 TeV, $E_e$ = 50 GeV, minimum $p_{\rm T}$ of leptons at 2.5 GeV.
 
-### $\kt$-factorised matrix elements & LPAIR
-
-Dilepton invariant mass (left) and transverse momentum (right):
-
-```{image} _static/validation/comparison_dilepton_ep_kt_invmass.png
-:width: 48%
-:target: _static/validation/comparison_dilepton_ep_kt_invmass.pdf
+```{validation} comparison_dilepton_ep_kt_
 ```
 
-```{image} _static/validation/comparison_dilepton_ep_kt_ptpair.png
-:width: 48%
-:target: _static/validation/comparison_dilepton_ep_kt_ptpair.pdf
+## Elastic $\gamma\gamma$ productions for various beams
+
+For each beams configuration (pp, pPb, PbPb, ep), and for lepton or $W$ boson pairs, the central system distributions are compared between [LPAIR](/processes-lpair.md) (for lepton pairs only), and the $\kt$-factorised processes run with several [unintegrated photon fluxes](/processes-factorised.md#parton-fluxes).
+
+```{validation} comparison_pair_initial_states_
 ```
 
-Dilepton azimuthal angle difference, or acoplanarity $1-|\Delta\phi/\pi|$ (left), and diffractive mass for dissociative case (right):
+## Pomeron-induced quark pairs
 
-```{image} _static/validation/comparison_dilepton_ep_kt_acop.png
-:width: 48%
-:target: _static/validation/comparison_dilepton_ep_kt_acop.pdf
+The $\gamma\gamma$, $\gamma\Pom$, and $\Pom\Pom$ [productions of a quark pair](processes-central.md#pomeron-induced-ff) are compared over the same phase space.
+As these are different processes, only the shapes of their distributions and their cross sections are compared, without any $\chi^2$ test.
+
+```{validation} comparison_qq_pomeron_kt_
+:no-chi2:
 ```
 
-```{image} _static/validation/comparison_dilepton_ep_kt_mx.png
-:width: 48%
-:target: _static/validation/comparison_dilepton_ep_kt_mx.pdf
+(validation-scalar-pairs)=
+
+## Charged scalar pairs
+
+The $\kt$-factorised [$\gg{S^+S^-}$ process](processes-central.md#ggss-process) is compared with the same process generated through the [MadGraph5_aMC@NLO interface](/processes-madgraph.md), with its `MSSM_SLHA2` model.
+
+```{validation} comparison_slepton_kt_
 ```
 
-Single lepton transverse momentum: for the leading (left), and subleading (right) lepton.
+## TMDlib photon fluxes
 
-```{image} _static/validation/comparison_dilepton_ep_kt_ptlead.png
-:width: 48%
-:target: _static/validation/comparison_dilepton_ep_kt_ptlead.pdf
+The $\kt$-dependent photon densities provided through [TMDlib](https://tmdlib.hepforge.org/) are compared with the Budnev elastic and inelastic fluxes, and, in the collinear limit, with a collinear photon PDF.
+
+```{validation} tmd_vs_budnev_
 ```
 
-```{image} _static/validation/comparison_dilepton_ep_kt_ptsublead.png
-:width: 48%
-:target: _static/validation/comparison_dilepton_ep_kt_ptsublead.pdf
+## Other validations
+
+```{validation-unlisted}
 ```
-
-Single lepton pseudorapidity $\eta$: for the leading (left), and subleading (right) lepton.
-
-```{image} _static/validation/comparison_dilepton_ep_kt_etalead.png
-:width: 48%
-:target: _static/validation/comparison_dilepton_ep_kt_etalead.pdf
-```
-
-```{image} _static/validation/comparison_dilepton_ep_kt_etasublead.png
-:width: 48%
-:target: _static/validation/comparison_dilepton_ep_kt_etasublead.pdf
-```
-

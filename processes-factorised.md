@@ -165,6 +165,13 @@ Along with the elastic and inelastic photon emissions from protons described abo
 
   As these are already integrated over the remnants' states, the diffractive mass $M_X$ is not part of the phase space integrated by the process in that case.
 
+  ```{validation} tmd_vs_budnev_
+  :collapsed:
+  :title: Validation: TMDlib photon densities against the Budnev fluxes
+  ```
+
+The distributions obtained with the various elastic photon fluxes, for pp, pPb, PbPb, and ep collisions, are also [continuously compared](/processes-comparisons.md).
+
 (pomeron-flux)=
 
 ### Pomeron flux

@@ -9,7 +9,12 @@ In CepGen, it can be reached through the [`lpair`](/raw-modules.md#proclpair) pr
 It allows to compute the cross-section and generate events for the $\ggll$ process for ee, ep, and pp collisions.
 All charged fermions may be produced, as from version 1.2.0, and asymmetric beams (e.g. ep, or pPb) are supported since version 1.2.2.
 
-A detailed comparison of this implementation with the original Fortran code, and with the other $\ggll$ implementations of CepGen, may be found [here](/processes-comparisons.md).
+Its distributions are continuously [validated](/processes-comparisons.md) against the other $\ggll$ implementations of CepGen, for pp, ep, and heavy ion collisions.
+
+```{validation} comparison_dilepton_kt_
+:collapsed:
+:title: Comparison with the kT-factorised pptoff process (pp, 14 TeV)
+```
 
 ## Matrix element
 
