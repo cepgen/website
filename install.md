@@ -102,8 +102,7 @@ It can further be extended through a set of add-ons loaded through shared librar
 
 For instance, it is highly recommended to install the following dependencies to ease your first steps:
 
-- `CepGenPython`: complex Python 3 steering cards parsing ; it requires the `python3-devel` or `python3-dev` development headers to be built.
-  If [pybind11](https://pybind11.readthedocs.io) is also found on your system, the [`pycepgen`](/usage.md#pycepgen) Python module will be built along,
+- `CepGenPython`: complex Python 3 steering cards parsing, and the [`pycepgen`](/usage.md#pycepgen) Python module ; it requires both the Python 3 development headers (`python3-devel` or `python3-dev` packages), and [pybind11](https://pybind11.readthedocs.io) (`pybind11-devel` or `pybind11-dev` packages) to be built,
 - `CepGenLHAPDF` with [LHAPDF](https://lhapdf.hepforge.org/) version 5 or above, for definition of partonic-level nucleon structure functions, and its $\alpha_S(Q)$ strong coupling constant evolution algorithm.
 
 A set of add-ons specifically designed to ease your workflow when generating and storing events is also provided, given the following libraries are available on your system:

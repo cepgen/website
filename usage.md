@@ -89,23 +89,50 @@ This module was previously provided by the `CepGenBoost` add-on.
 ```
 
 In addition to the steering cards described above, a few of the CepGen modellings can be directly accessed from Python through the `pycepgen` module.
-This latter is built along with the `CepGenPython` add-on if [pybind11](https://pybind11.readthedocs.io) is found on your system.
-The installation path of the CepGen libraries has to be part of your `PYTHONPATH`.
+This latter is built along with the `CepGenPython` add-on, and installed alongside the CepGen libraries: their installation path has to be part of your `PYTHONPATH`.
 
 For instance, to evaluate the Suri-Yennie structure functions, and the standard dipole form factors:
 
 ```python
 import pycepgen as cepgen
 
-sf = cepgen.StructureFunctionsFactory.build('SuriYennie')
+sf = cepgen.StructureFunctions.build('SuriYennie')
 print(sf.F2(0.1, 10.), sf.FL(0.1, 10.))  # arguments are xbj, and Q^2 (in GeV^2)
 
-ff = cepgen.FormFactorsFactory.build('StandardDipole')
+ff = cepgen.FormFactors.build('StandardDipole', {'scale': 0.5})
 print(ff(1.).GE, ff(1.).GM)  # argument is Q^2 (in GeV^2)
 ```
 
-The following factories are exposed: `StructureFunctionsFactory`, `SigmaRatiosFactory`, `FormFactorsFactory`, `CollinearFluxFactory`, and `KTFluxFactory`.
-For each of them, the list of modules handled is given by the `modules` attribute, and a description of their parameters by the `describe` method.
+### Modules builders
+
+The following builders are exposed, each of them giving access to all modules of one [modules family](/raw-modules.md):
+
+| Builder               | Modules family                                                          | Built object methods                                              |
+| --------------------- | ----------------------------------------------------------------------- | ----------------------------------------------------------------- |
+| `StructureFunctions`  | [structure functions](/structure-functions.md)                          | `F2(xbj, Q2)`, `FL(xbj, Q2)`, `F1(xbj, Q2)`                       |
+| `SigmaRatios`         | [$\sigma_L/\sigma_T$ ratios](/raw-modules.md#sigrat)                    | `(xbj, Q2)`, returning a `(ratio, uncertainty)` tuple             |
+| `FormFactors`         | [form factors](/raw-modules.md#formfac)                                 | `(Q2)`, returning the `FE`, `FM`, `GE`, and `GM` values           |
+| `CollinearFluxes`     | [collinear parton fluxes](/processes-factorised.md#collinear-fluxes)    | `fluxQ2(x, Q2)`, `fluxMX2(x, MX2)`                                |
+| `KTFluxes`            | [$\kt$-dependent parton fluxes](/processes-factorised.md#parton-fluxes) | `fluxQ2(x, kt2, Q2)`, `fluxMX2(x, kt2, MX2)`                      |
+
+All builders share the same interface:
+
+- `build(...)` builds a module, either from its name, or from its integer index, with an optional dictionary of parameters (e.g. `build('StandardDipole', {'scale': 0.5})`, or `build(name='StandardDipole', params={'scale': 0.5})`).
+  The module may equivalently be built from a single dictionary, holding its name as the `mod_name` key (e.g. `build({'mod_name': 'StandardDipole', 'scale': 0.5})`) ;
+- `modules` gives the list of all modules names handled ;
+- `describe(...)` gives a human-readable description of a module and its parameters, from its name or index.
+
+Each built object further exposes its `name`, and its full set of `parameters`, as a dictionary which can also be modified to re-steer it.
+The parton fluxes also provide their `partonPdgId`, and whether they are `fragmenting`, or `ktFactorised`.
+
+The properties of all particles known to CepGen are finally reachable through the `PDG` object, and its `mass`, `width`, `charge`, and `colours` methods (e.g. `cepgen.PDG.mass(13)` for the muon mass, in GeV).
+
+Errors raised by CepGen (e.g. an unknown module name, or invalid parameters) are translated into Python `RuntimeError` exceptions, which can be caught without terminating the Python session.
+
+```{important}
+The builders were previously exposed with a `Factory` suffix (e.g. `StructureFunctionsFactory`, `FormFactorsFactory`, `CollinearFluxFactory`, or `KTFluxFactory`), now dropped.
+The parton fluxes ones are also renamed in the plural form (`CollinearFluxes`, and `KTFluxes`), and the values returned by the form factors evaluation are now of `FormFactorsValues` type.
+```
 
 ## User support
 

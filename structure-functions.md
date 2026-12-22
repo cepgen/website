@@ -24,6 +24,7 @@ All of these may be used and linked against any external code.
 ```
 
 The parameterisation types handled in CepGen are listed in the {code}`cepgen::StructureFunctionsFactory`.
+They may also be listed, and evaluated, from Python through the `StructureFunctions` builder of the [`pycepgen` module](/usage.md#pycepgen).
 
 Below, a semi-detailed review of a subset of the modellings handled in CepGen is presented.
 
