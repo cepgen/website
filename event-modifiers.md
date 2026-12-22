@@ -21,6 +21,8 @@ Detailed description
 
 As for all named modules, an automatically generated list of the algorithms interfaces and their steering parameters can be found [here](/raw-modules.md#evtmod).
 
+(hadronisers)=
+
 ## Hadronisers
 
 Hadronisers are a sub-class of modifiers that are affecting the outgoing particles kinematics, and possibly induce a reweighting of each event.
@@ -47,6 +49,13 @@ It can be steered through the following parameters:
 - `primordialKt`: RMS of the transverse momentum (in GeV) of the spectator system, relative to the beam axis,
 - `maxTrials`: maximal number of hadronisation attempts for each dissociated system,
 - `momentumTolerance`: maximal relative difference in the momentum balance between this system and its products.
+
+The products of this fragmentation are continuously [compared](/processes-comparisons.md#validation-hadronisers) between all these algorithms.
+
+```{validation} comparison_hadronisers_
+:collapsed:
+:title: Validation: comparison of the remnants fragmentation algorithms
+```
 
 A non-exhaustive list of hadroniser interfacing modules is described below.
 

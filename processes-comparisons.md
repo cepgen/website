@@ -61,6 +61,18 @@ The $\kt$-dependent photon densities provided through [TMDlib](https://tmdlib.he
 ```{validation} tmd_vs_budnev_
 ```
 
+(validation-hadronisers)=
+
+## Remnants fragmentation
+
+The stable products of the dissociated proton are compared between all [hadronisers](/event-modifiers.md#hadronisers) interfaced to CepGen, for single-dissociative $\ggll$ events generated with [LPAIR](/processes-lpair.md) at $\sqrt s$ = 14 TeV (minimum muon $p_{\rm T}$ of 25 GeV, $|\eta|$ < 2.5).
+All algorithms are run with their default parameters, except for the maximal lifetime of the hadrons decayed by `sherpa`, extended for $K^0_S$ and hyperons to be decayed by all of them.
+
+As these fragmentation models are expected to differ, no $\chi^2$ test is performed.
+
+```{validation} comparison_hadronisers_
+```
+
 ## Other validations
 
 ```{validation-unlisted}
