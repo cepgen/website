@@ -10,14 +10,14 @@ Click on any plot to retrieve it in PDF format.
 
 ### $\kt$-factorised matrix elements and LPAIR
 
-The [LPAIR](/processes-lpair.md) full matrix element is compared with the three [matrix element computation methods](processes-central.md#ggff-process) of the $\kt$-factorised `pptoff` process, at $\sqrt s$ = 14 TeV.
+The [LPAIR](/processes-lpair.md) full matrix element is compared with the three [matrix element computation methods](processes-central.md#ggff-process) of the $\kt$-factorised `pptoff` process, and with the on-shell matrix element [written in Python](/processes-devel.md#python-interface) (`python` sample), at $\sqrt s$ = 14 TeV.
 
 ```{validation} comparison_dilepton_kt_
 ```
 
 ### Collinear factorisation
 
-The [LPAIR](/processes-lpair.md) full matrix element is compared with the collinear on-shell `pptoff` process, and with the same process generated through the [MadGraph5_aMC@NLO interface](/processes-madgraph.md), at $\sqrt s$ = 14 TeV.
+The [LPAIR](/processes-lpair.md) full matrix element is compared with the collinear on-shell `pptoff` process, with the same process generated through the [MadGraph5_aMC@NLO interface](/processes-madgraph.md), and with its on-shell matrix element [written in Python](/processes-devel.md#python-interface) (`python` sample), at $\sqrt s$ = 14 TeV.
 
 ```{validation} comparison_dilepton_coll_
 ```

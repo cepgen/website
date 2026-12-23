@@ -12,6 +12,7 @@ The processes built through the [MadGraph5_aMC@NLO interface](/processes-madgrap
 | [$\gg{ZZ}$](#ggzz-process)             | [`pptozz`](/raw-modules.md#procpptozz)      | $ZZ$ (anomalous couplings only)   | helicity amplitudes    |
 
 For the production of lepton pairs, the full $2\to4$ matrix element of the [LPAIR process](/processes-lpair.md), which does not rely on any factorisation, may also be used.
+Any other factorised process may also be defined by the user, either in C++, or directly [in Python](/processes-devel.md#python-interface) for a quick prototyping, as illustrated with the on-shell $\ggll$ example process provided along with CepGen.
 
 ## Matrix element computation methods
 
