@@ -28,10 +28,11 @@ Therefore, the so-called factorised processes definition can be useful for most 
 ```
 
 We recommend the implementation of all new processes in C++, as described below.
-However, we conveniently provide an interface to Fortran implementations for historical reasons.
+For prototyping, or for a quick test of a new matrix element, factorised processes can also be [written in Python](#python-interface), without any compilation step.
+Finally, we conveniently provide an interface to Fortran implementations for historical reasons.
 A general description of this latter can be seen down this page.
 
-For both languages, a template repository is provided to ease your first steps: [CepGenProcessExample](https://github.com/cepgen/CepGenProcessExample) for C++, and [CepGenFortranProcessExample](https://github.com/cepgen/CepGenFortranProcessExample) for Fortran.
+For both compiled languages, a template repository is provided to ease your first steps: [CepGenProcessExample](https://github.com/cepgen/CepGenProcessExample) for C++, and [CepGenFortranProcessExample](https://github.com/cepgen/CepGenFortranProcessExample) for Fortran.
 These allow to build your process as a shared library, to be loaded into the runtime environment [with the `-a` flag](/usage.md) of the main executable, without any modification of the CepGen sources.
 
 (c-interface)=
@@ -107,6 +108,102 @@ REGISTER_PROCESS("my_process", MyProcess);
 As from version 1.4.0, events can be generated [on multiple threads](/usage.md#events-generation).
 If your process relies on an object which cannot be shared between threads (e.g. Fortran common blocks, or global variables), its `singleThreaded` method should be overridden to return `true`.
 ```
+
+(python-interface)=
+
+### Python interface
+
+```{versionadded} 1.4.0
+```
+
+Factorised processes can also be defined in Python, through the `pycepgen.FactorisedProcess` base class of the [`pycepgen` module](/usage.md#pycepgen).
+Only the central matrix element is written in Python: the parton fluxes, the phase space construction, the integration, and the event generation are all handled by CepGen, exactly as for a C++ factorised process.
+
+A Python process is a class deriving from `pycepgen.FactorisedProcess`, which:
+
+- passes its steering parameters (a dictionary), and the list of PDG identifiers of its central system, to the base class constructor ;
+- implements the `computeFactorisedMatrixElement(self) -> float` method, returning the central matrix element for the current phase space point ;
+- may optionally implement the `prepareFactorisedPhaseSpace(self)` method, called once the process kinematics is set, before the integration.
+
+For instance, the on-shell $\ggll$ matrix element of the `pptoff` process can be written as (see the full [`PhotonPhotonToLeptons`](https://github.com/cepgen/cepgen/blob/main/python/Processes/PhotonPhotonToLeptons.py) example, installed along with the CepGen Python configuration fragments):
+
+```python
+import math
+import pycepgen
+
+
+class PhotonPhotonToLeptons(pycepgen.FactorisedProcess):
+    def __init__(self, params):
+        pair = params.get('pair', 13)  # either a PDG id, or a set of particle properties
+        pdgid = abs(int(pair['pdgid'] if isinstance(pair, dict) else pair))
+        super().__init__(params, [pdgid, -pdgid])  # central system content
+        self._m2 = pycepgen.PDG.mass(pdgid)**2
+        self._q2 = pycepgen.PDG.charge(pdgid)**2
+
+    def computeFactorisedMatrixElement(self) -> float:
+        s_hat, t_hat, u_hat = self.shat(), self.that(), self.uhat()
+        g2 = 4. * math.pi * self._q2 * self.alphaEM(math.sqrt(abs(t_hat)))
+        ...  # squared amplitude, as a function of the partonic Mandelstam variables
+```
+
+The following accessors to the current phase space point are available from the process object:
+
+| Accessor                                     | Quantity                                                                  |
+| -------------------------------------------- | ------------------------------------------------------------------------- |
+| `sqrtS()`, `s()`                             | two-beam centre of mass energy, and its square                            |
+| `shat()`, `that()`, `uhat()`                 | partonic Mandelstam variables                                             |
+| `wCM()`                                      | two-parton centre of mass energy                                          |
+| `x1()`, `x2()`                               | longitudinal momentum fractions of the two incoming partons               |
+| `t1()`, `t2()`                               | virtualities of the two incoming partons                                  |
+| `q1()`, `q2()`                               | four-momenta of the two incoming partons                                  |
+| `pA()`, `pB()`, and `pX()`, `pY()`           | four-momenta of the incoming, and outgoing beam particles (or remnants)   |
+| `mA()`, `mB()`, and `mX()`, `mY()`           | masses of the incoming, and outgoing beam particles (or remnants)         |
+| `pc(i)`                                      | four-momentum of the `i`-th central particle (starting at 0)              |
+| `alphaEM(q)`, `alphaS(q)`                    | electromagnetic, and strong running couplings at the scale `q`            |
+
+All energies are expressed in GeV, and all four-momenta are `pycepgen.Momentum` objects.
+These accessors are only valid during the integration and the event generation, i.e. in the two methods listed above: a `ValueError` is raised otherwise.
+The steering parameters are also reachable from the `parameters` attribute of the process object.
+Note that particles given as `PDG` objects in a steering card (e.g. `pair = PDG.muon`) are passed to the process as a dictionary of particle properties, with their PDG identifier as the `pdgid` key.
+
+The process is steered as the `python` process, with its class given through the `processClass` parameter.
+In a Python steering card, the class object itself can be passed, along with the usual process, kinematics, and flux parameters:
+
+```python
+import Config.Core as cepgen
+import Config.collinearProcess_cfi as coll
+from Config.PDG_cfi import PDG
+from Processes.PhotonPhotonToLeptons import PhotonPhotonToLeptons
+
+process = coll.process.clone('python',
+    processClass = PhotonPhotonToLeptons,
+    processParameters = cepgen.Parameters(
+        pair = PDG.muon,
+    ),
+    inKinematics = cepgen.Parameters(
+        pdgIds = (PDG.proton, PDG.proton),
+        sqrtS = 14.e3,
+        partonFluxes = (coll.ProtonFlux.PhotonElastic, coll.ProtonFlux.PhotonElastic),
+    ),
+    outKinematics = coll.process.outKinematics.clone(
+        pt = (25.,),
+        eta = (-2.5, 2.5),
+    ),
+)
+```
+
+Outside of a Python steering card (e.g. from the command line, or from C++), the class is given by its importable reference, as a `'module:ClassName'` string (e.g. `processClass:'Processes.PhotonPhotonToLeptons:PhotonPhotonToLeptons'`).
+An additional location can be prepended to the Python modules search path through the `path` parameter of the process.
+In both cases, the class has to be defined at the level of a module (and not inside a function), so that it can be retrieved from its reference.
+
+A full steering card is [also provided](https://github.com/cepgen/cepgen/blob/main/Cards/pptoll_python_cfg.py).
+
+```{note}
+As all Python calls are serialised by the interpreter, Python processes are always integrated and generated on a single thread.
+Each phase space point also involves a call to the Python interpreter, making these processes slower than their C++ counterparts: we recommend porting your matrix element to C++ once validated, e.g. for large-scale productions.
+```
+
+The example process above is checked to reproduce, point by point, the on-shell matrix element of the C++ `pptoff` process, and is part of the [continuous validation](/processes-comparisons.md) of the $\ggll$ processes.
 
 ### Fortran interface
 
