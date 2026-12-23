@@ -50,8 +50,18 @@ PLOTS_ORDER = list(KNOWN_CAPTIONS)
 
 
 def _latex_to_mathjax(text):
-    """Convert $...$ inline formulas into MathJax-processed \\(...\\) delimiters"""
-    return re.sub(r'\$([^$]+)\$', r'\\(\1\\)', text)
+    """Convert $...$ inline formulas into MathJax-processed \\(...\\) delimiters
+
+    Superscripts and subscripts written outside of any formula (e.g. "SD^{+}", as in ROOT's TLatex syntax) are also
+    converted into formulas.
+    """
+    parts = re.split(r'(\$[^$]+\$)', text)
+    for i, part in enumerate(parts):
+        if part.startswith('$') and part.endswith('$') and len(part) > 1:
+            parts[i] = r'\(' + part[1:-1] + r'\)'
+        else:
+            parts[i] = re.sub(r'([A-Za-z]+)((?:[\^_]\{[^}]*\})+)', r'\\(\\mathrm{\1}\2\\)', part)
+    return ''.join(parts)
 
 
 def _static_dir(env):
