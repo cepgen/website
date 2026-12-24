@@ -1,0 +1,7 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" title=" " alt="" coords="5,32,59,62"/>
+<area shape="rect" id="Node000001" href="$classcepgen_1_1Momentum.html" title="Container for a particle&#39;s 4&#45;momentum, along with useful methods to ease the development of any matri..." alt="" coords="128,5,222,35"/>
+<area shape="poly" id="edge1_Node000000_Node000001" title=" " alt="" coords="74,36,127,26,128,32,75,42"/>
+<area shape="rect" id="Node000002" href="$structcepgen_1_1utils_1_1Hist2D_1_1contents__t.html" title=" " alt="" coords="107,59,243,88"/>
+<area shape="poly" id="edge2_Node000000_Node000002" title=" " alt="" coords="75,52,107,58,106,63,74,57"/>
+</map>

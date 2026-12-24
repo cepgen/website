@@ -1,0 +1,36 @@
+<map id="Parameterisation" name="Parameterisation">
+<area shape="rect" id="Node000001" title="Nucleon electromagnetic form factors parameterisation." alt="" coords="1074,192,1201,222"/>
+<area shape="rect" id="Node000007" href="$classcepgen_1_1formfac_1_1A1Elastic.html" title=" " alt="" coords="1274,5,1350,35"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="1150,177,1189,112,1217,76,1249,45,1272,30,1275,35,1252,49,1221,80,1194,115,1155,179"/>
+<area shape="rect" id="Node000008" href="$classcepgen_1_1formfac_1_1ArringtonEtAl.html" title=" " alt="" coords="1259,59,1365,88"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="1159,179,1199,138,1249,98,1269,86,1272,91,1252,102,1203,142,1163,182"/>
+<area shape="rect" id="Node000009" href="$classcepgen_1_1formfac_1_1BrashEtAl.html" title=" " alt="" coords="1272,112,1352,142"/>
+<area shape="poly" id="edge9_Node000001_Node000009" title=" " alt="" coords="1183,183,1249,151,1274,140,1277,145,1251,156,1185,187"/>
+<area shape="rect" id="Node000010" href="$classcepgen_1_1formfac_1_1InelasticNucleon.html" title=" " alt="" coords="1250,165,1374,195"/>
+<area shape="poly" id="edge10_Node000001_Node000010" title=" " alt="" coords="1216,192,1250,187,1251,192,1216,197"/>
+<area shape="rect" id="Node000011" href="$classcepgen_1_1formfac_1_1Kelly.html" title=" " alt="" coords="1287,219,1337,248"/>
+<area shape="poly" id="edge11_Node000001_Node000011" title=" " alt="" coords="1216,216,1287,227,1286,232,1216,221"/>
+<area shape="rect" id="Node000012" href="$classcepgen_1_1formfac_1_1MergellEtAl.html" title=" " alt="" coords="1266,272,1358,302"/>
+<area shape="poly" id="edge12_Node000001_Node000012" title=" " alt="" coords="1185,226,1251,258,1277,269,1274,274,1249,263,1183,231"/>
+<area shape="rect" id="Node000013" href="$classcepgen_1_1formfac_1_1PointLike.html" title=" " alt="" coords="1273,325,1351,355"/>
+<area shape="poly" id="edge13_Node000001_Node000013" title=" " alt="" coords="1163,231,1203,272,1252,311,1274,323,1271,328,1249,316,1199,275,1159,235"/>
+<area shape="rect" id="Node000016" href="$classcepgen_1_1formfac_1_1StandardDipole.html" title=" " alt="" coords="1254,379,1370,408"/>
+<area shape="poly" id="edge16_Node000001_Node000016" title=" " alt="" coords="1155,234,1194,299,1221,334,1252,365,1269,376,1267,380,1249,369,1217,337,1189,302,1150,237"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="783,192,1024,222"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1040,204,1073,204,1073,210,1040,210"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="298,169,438,199"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="453,185,783,199,783,204,453,190"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="5,196,86,226"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="101,201,109,200,298,185,298,191,110,205,102,206"/>
+<area shape="rect" id="Node000006" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="135,221,274,251"/>
+<area shape="poly" id="edge6_Node000006_Node000004" title=" " alt="" coords="102,217,135,222,134,228,101,222"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1NamedModule.html" title="Base runtime module object." alt="" coords="462,221,604,251"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="619,229,759,219,782,217,783,222,759,224,620,234"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="290,234,461,234,461,239,290,239"/>
+<area shape="rect" id="Node000014" href="$structcepgen_1_1formfac_1_1PointLikeFermion.html" title=" " alt="" coords="1423,272,1553,302"/>
+<area shape="poly" id="edge14_Node000013_Node000014" title=" " alt="" coords="1365,322,1436,300,1438,305,1366,327"/>
+<area shape="rect" id="Node000015" href="$structcepgen_1_1formfac_1_1PointLikeScalar.html" title=" " alt="" coords="1431,325,1545,355"/>
+<area shape="poly" id="edge15_Node000013_Node000015" title=" " alt="" coords="1366,338,1430,338,1430,343,1366,343"/>
+<area shape="rect" id="Node000017" href="$classcepgen_1_1formfac_1_1HeavyIonDipole.html" title=" " alt="" coords="1428,379,1549,408"/>
+<area shape="poly" id="edge17_Node000016_Node000017" title=" " alt="" coords="1386,391,1427,391,1427,396,1386,396"/>
+</map>

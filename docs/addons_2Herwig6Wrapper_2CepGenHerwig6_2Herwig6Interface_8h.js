@@ -1,0 +1,26 @@
+var addons_2Herwig6Wrapper_2CepGenHerwig6_2Herwig6Interface_8h =
+[
+    [ "compatibleVersion", "addons_2Herwig6Wrapper_2CepGenHerwig6_2Herwig6Interface_8h.html#a2fccd5326f17c97ada30a753be6bf1f0", null ],
+    [ "hwcdec", "addons_2Herwig6Wrapper_2CepGenHerwig6_2Herwig6Interface_8h.html#a7d562235347bc2e380033023d8b30494", null ],
+    [ "hwcfor", "addons_2Herwig6Wrapper_2CepGenHerwig6_2Herwig6Interface_8h.html#ac9183e45ed1d52b52ada1ee3ffaeb657", null ],
+    [ "hwdhad", "addons_2Herwig6Wrapper_2CepGenHerwig6_2Herwig6Interface_8h.html#a432e2a2cf077bc9da3e516364b16c198", null ],
+    [ "hwdhvy", "addons_2Herwig6Wrapper_2CepGenHerwig6_2Herwig6Interface_8h.html#a307ba2841033ecc562029fa5a1b6b3f4", null ],
+    [ "hweini", "addons_2Herwig6Wrapper_2CepGenHerwig6_2Herwig6Interface_8h.html#a66503415d471a9b318b346b151368ea8", null ],
+    [ "hwsfun", "addons_2Herwig6Wrapper_2CepGenHerwig6_2Herwig6Interface_8h.html#ab41ccd556b3f3afed2106594248347be", null ],
+    [ "hwuaem", "addons_2Herwig6Wrapper_2CepGenHerwig6_2Herwig6Interface_8h.html#aea67e06ce677e6af0f253846972dcca8", null ],
+    [ "hwualf", "addons_2Herwig6Wrapper_2CepGenHerwig6_2Herwig6Interface_8h.html#abae91c9cab3ece11aa8cbe223580aceb", null ],
+    [ "hwufne", "addons_2Herwig6Wrapper_2CepGenHerwig6_2Herwig6Interface_8h.html#aa6be5323ed25846b4c6a3afee5c55bc5", null ],
+    [ "hwuinc", "addons_2Herwig6Wrapper_2CepGenHerwig6_2Herwig6Interface_8h.html#a396c737dbe6cc6beae1b3ba41e80ebb4", null ],
+    [ "hwuine", "addons_2Herwig6Wrapper_2CepGenHerwig6_2Herwig6Interface_8h.html#a7e43d4533cbde25f78ce4be6a5b88729", null ],
+    [ "initialise", "addons_2Herwig6Wrapper_2CepGenHerwig6_2Herwig6Interface_8h.html#a18abf8b19283101238a77c9e6865b673", null ],
+    [ "hepevt_", "addons_2Herwig6Wrapper_2CepGenHerwig6_2Herwig6Interface_8h.html#a6e7a4b3df4a1e1eab10798f2c980cf92", null ],
+    [ "hwbmch_", "addons_2Herwig6Wrapper_2CepGenHerwig6_2Herwig6Interface_8h.html#a08ba2eec7844cc637c7a1574ae7df805", null ],
+    [ "hwdspn_", "addons_2Herwig6Wrapper_2CepGenHerwig6_2Herwig6Interface_8h.html#a4fe6fdb2c4c333fce311fe20d8fb4441", null ],
+    [ "hwevnt_", "addons_2Herwig6Wrapper_2CepGenHerwig6_2Herwig6Interface_8h.html#ac58784e963cdc497999fcbf40187471c", null ],
+    [ "hwpram_", "addons_2Herwig6Wrapper_2CepGenHerwig6_2Herwig6Interface_8h.html#a341cc9d90954ccfe6390b74cb0b9840c", null ],
+    [ "hwproc_", "addons_2Herwig6Wrapper_2CepGenHerwig6_2Herwig6Interface_8h.html#abc3c5324763e8a72860387158ad1a65d", null ],
+    [ "hwprop_", "addons_2Herwig6Wrapper_2CepGenHerwig6_2Herwig6Interface_8h.html#a00d98ca66b520aa92af8062c1701191d", null ],
+    [ "hwunam_", "addons_2Herwig6Wrapper_2CepGenHerwig6_2Herwig6Interface_8h.html#aa143af2d20dc284e19afa9b841a6a3a1", null ],
+    [ "NMXHEP", "addons_2Herwig6Wrapper_2CepGenHerwig6_2Herwig6Interface_8h.html#a7840d458d15bd62cbb6fe536f342eb1b", null ],
+    [ "NMXRES", "addons_2Herwig6Wrapper_2CepGenHerwig6_2Herwig6Interface_8h.html#a26975cb6ff0c7f151cda56af8525cd3a", null ]
+];

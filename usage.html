@@ -1,0 +1,586 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="./" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>General usage &#8212; CepGen  documentation</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=90905a2f556bf617f1a9" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=90905a2f556bf617f1a9" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=a746c00c" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=4418a689" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="_static/hacks.css?v=171731b5" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="_static/scripts/fontawesome.js?digest=90905a2f556bf617f1a9"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=90905a2f556bf617f1a9" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=90905a2f556bf617f1a9" />
+
+    <script src="_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="_static/togglebutton.js?v=b8b12719"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>window.MathJax = {"tex": {"inlineMath": [["\\(", "\\)"]], "displayMath": [["\\[", "\\]"]], "processEscapes": true, "macros": {"Pom": "{\\rm I\\!P}", "Reg": "{\\rm I\\!R}", "gg": ["{\\gamma\\gamma\\rightarrow #1}", 1], "ggx": "{\\gg{X}}", "ggll": "{\\gg{\\ell^+\\ell^-}}", "ggff": "{\\gg{f\\bar f}}", "ggww": "{\\gg{W^+W^-}}", "kt": "{k_{\\rm T}}", "pt": "{p_{\\rm T}}", "tot": "{\\rm tot}", "vecqt": "{\\bf q_{\\rm T}}", "xbj": "{x_{\\rm Bj}}"}}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'usage';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="Modules parameters" href="raw-modules.html" />
+    <link rel="prev" title="Installation procedure" href="install.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="_static/searchtools.js"></script>
+    <script src="_static/language_data.js"></script>
+    <script src="searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search..."
+         aria-label="Search..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+<header id="pst-header" class="bd-header d-none" aria-hidden="true"></header>
+
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="index.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="_static/small-cepgen-logo.png" class="logo__image only-light" alt="CepGen  documentation - Home"/>
+    <img src="_static/small-cepgen-logo-dark.png" class="logo__image only-dark pst-js-only" alt="CepGen  documentation - Home"/>
+  
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Basics:</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference external" href="https://github.com/cepgen/cepgen/releases">Downloads</a></li>
+<li class="toctree-l1"><a class="reference internal" href="changelog.html">Changelog</a></li>
+<li class="toctree-l1"><a class="reference internal" href="install.html">Installation procedure</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">General usage</a></li>
+<li class="toctree-l1"><a class="reference internal" href="raw-modules.html">Modules parameters</a></li>
+<li class="toctree-l1"><a class="reference internal" href="zz-bibliography.html">Bibliography</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://cepgen.hepforge.org/docs">Reference</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Configuration:</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="cards-python.html">Python configurations</a></li>
+<li class="toctree-l1"><a class="reference internal" href="event.html">Event content definition</a></li>
+<li class="toctree-l1"><a class="reference internal" href="event-modifiers.html">Event modification algorithms</a></li>
+<li class="toctree-l1"><a class="reference internal" href="output-formats.html">Output formats</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Processes:</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="processes.html">General concepts</a></li>
+<li class="toctree-l1"><a class="reference internal" href="processes-lpair.html">LPAIR</a></li>
+<li class="toctree-l1"><a class="reference internal" href="processes-factorised.html">Factorised processes: formalism</a></li>
+<li class="toctree-l1"><a class="reference internal" href="processes-central.html">Factorised processes: catalogue</a></li>
+<li class="toctree-l1"><a class="reference internal" href="processes-comparisons.html">Validation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="processes-devel.html">Development of new processes</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Advanced usage:</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="structure-functions.html">Structure functions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="survival-factors.html">Gap survival factors</a></li>
+<li class="toctree-l1"><a class="reference internal" href="helicity-amplitudes.html">Helicity amplitudes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="integrators.html">Monte Carlo numerical integrators</a></li>
+<li class="toctree-l1"><a class="reference internal" href="random-generators.html">Random number generators</a></li>
+<li class="toctree-l1"><a class="reference internal" href="processes-madgraph.html">MG5_aMC@NLO interface</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cards-lpair.html">LPAIR-like steering cards</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+<a href="https://github.com/cepgen/cepgen" target="_blank"
+   class="btn btn-sm btn-source-repository-button"
+   title="Source repository"
+   data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+
+</a>
+
+
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+  </ul>
+</div>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>General usage</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#events-generation">Events generation</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#steering">Steering</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pycepgen">Python module</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#modules-builders">Modules builders</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#user-support">User support</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section id="general-usage">
+<h1>General usage<a class="headerlink" href="#general-usage" title="Link to this heading">#</a></h1>
+<p>The installation guide for the library and general examples may be found <a class="reference internal" href="install.html"><span class="std std-doc">here</span></a>.</p>
+<p>Several tools are shipped to ease the user interaction with the library.
+All of these can be compiled (after the <code class="docutils literal notranslate"><span class="pre">CMake</span></code> environment is set as described <a class="reference internal" href="install.html"><span class="std std-doc">here</span></a>) through a simple <code class="docutils literal notranslate"><span class="pre">make</span> <span class="pre">&lt;tool_name&gt;</span></code>.
+The associated <strong>output executable</strong> may then be found in your <code class="docutils literal notranslate"><span class="pre">build/bin/</span></code> directory.
+Conventionally, a <code class="docutils literal notranslate"><span class="pre">make</span> <span class="pre">install</span></code> command can be run, either as administrator to install these system-wise, or locally by overriding the <code class="docutils literal notranslate"><span class="pre">CMAKE_INSTALL_PREFIX</span></code> environment variable.</p>
+<p>For instance, one may find the following:</p>
+<ul>
+<li><p><code class="docutils literal notranslate"><span class="pre">cepgen</span></code> (see <a class="reference external" href="https://github.com/cepgen/cepgen/blob/main/src/cepgen.cc">here</a>) is the main CepGen executable.
+It allows computing the <strong>process cross section</strong> and launching an <strong>events generation</strong>.
+According to the steering card content, the events may or may not be stored on disk after production.
+For instance, in <a class="reference external" href="https://github.com/cepgen/cepgen/blob/main/Cards/lpair_cfg.py">the LPAIR process Python steering card</a>, the event content is printed on screen by the <code class="docutils literal notranslate"><span class="pre">dump</span></code> module every 10’000 generations.</p>
+<p>A few extra arguments can be passed through the command line. As for other utilitaries, these are generally documented adding the <code class="docutils literal notranslate"><span class="pre">-h</span></code>, or <code class="docutils literal notranslate"><span class="pre">--help</span></code> flag after the command name.
+Beside this “help” flag a few additional “standard” flags are handled, i.e.</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">-d</span></code> or <code class="docutils literal notranslate"><span class="pre">--debug</span></code> turns on the verbose mode, and produces <em>a lot</em> of useful debugging information</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">-v</span></code> or <code class="docutils literal notranslate"><span class="pre">--version</span></code> shows the compiled CepGen version tag and returns.</p></li>
+</ul>
+<p>For the <code class="docutils literal notranslate"><span class="pre">cepgen</span></code> executable, one also finds:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">-i</span></code> or <code class="docutils literal notranslate"><span class="pre">--config</span></code> allows to provide the input steering card path,</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">-n</span></code> or <code class="docutils literal notranslate"><span class="pre">--num-events</span></code> lets the user override the number of events to be generated,</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">-o</span></code> or <code class="docutils literal notranslate"><span class="pre">--output</span></code> allows to define a semicolon-separated list of output modules names to which events shall be fed (with standard parameters values)</p></li>
+</ul>
+<p>In addition, the following flag is useful:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">-a</span></code> or <code class="docutils literal notranslate"><span class="pre">--add-ons</span></code>, to specify a semicolon-separated list of shared libraries to load at the runtime.
+For instance, it allows to load new processes generated and pre-compiled externally.</p></li>
+</ul>
+<p>As <code class="docutils literal notranslate"><span class="pre">;</span></code> is a special character for most shells, these lists have to be protected by quotes, e.g. <code class="docutils literal notranslate"><span class="pre">cepgen</span> <span class="pre">-i</span> <span class="pre">card_cfg.py</span> <span class="pre">-o</span> <span class="pre">&quot;dump;vars&quot;</span></code>.</p>
+<p>Finally, the <code class="docutils literal notranslate"><span class="pre">-l</span></code> or <code class="docutils literal notranslate"><span class="pre">--list-modules</span></code> flag allows to dump a list of modules (output, event modification, drawing, functional parser, …) accessible in the runtime environment after the loading of the various shared libraries.</p>
+</li>
+<li><p><code class="docutils literal notranslate"><span class="pre">cepgenDescribeModules</span></code> gives a user-readable description of one, or all modules defined in the runtime environment. By default, it produces a complete list of all modules, similar to the one given in <a class="reference internal" href="raw-modules.html"><span class="std std-doc">this raw list</span></a>.
+This latter can be restricted to a set of categories or modules using the <code class="docutils literal notranslate"><span class="pre">-C</span></code>/<code class="docutils literal notranslate"><span class="pre">--categories</span></code>, and <code class="docutils literal notranslate"><span class="pre">-m</span></code>/<code class="docutils literal notranslate"><span class="pre">--modules</span></code> flags respectively.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">cepgenScan</span></code> computes the cross section for a set of values of one of the process parameters, or kinematic cuts.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">cepgenCardsConverter</span></code> and <code class="docutils literal notranslate"><span class="pre">cepgenEventConverter</span></code> allow to translate a steering card, or an events sample, from one format to another.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">cepgenPlotXXX</span></code> is a collection of tools to draw the various physics modellings handled by CepGen (form and structure functions, parton fluxes, couplings evolution, …).</p></li>
+</ul>
+<section id="events-generation">
+<span id="id1"></span><h2>Events generation<a class="headerlink" href="#events-generation" title="Link to this heading">#</a></h2>
+<p>Once the process cross section is computed, unweighted events are by default generated using a grid-optimised algorithm.
+Other algorithms may be steered through the <code class="docutils literal notranslate"><span class="pre">worker</span></code> attribute of the <a class="reference internal" href="cards-python.html"><span class="std std-doc"><code class="docutils literal notranslate"><span class="pre">generator</span></code> block</span></a>; all modules handled are listed <a class="reference internal" href="raw-modules.html#evtgen"><span class="std std-ref">here</span></a>.</p>
+<div class="versionadded">
+<p><span class="versionmodified added">Added in version 1.4.0.</span></p>
+</div>
+<p>Events can now be generated <strong>on multiple threads</strong>, their number being steered by the <code class="docutils literal notranslate"><span class="pre">numThreads</span></code> attribute (<code class="docutils literal notranslate"><span class="pre">NTHR</span></code> for the LPAIR-like cards).
+If one of the modules used in the run cannot be shared between several threads (as for most of the Fortran-based algorithms), a warning is displayed and the generation falls back to a single thread.</p>
+<p>A <code class="docutils literal notranslate"><span class="pre">weighted</span></code> worker is also provided, to store all events along with their weight instead of unweighting them:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span> <span class="nn">Config.generator_cfi</span> <span class="kn">import</span> <span class="n">generator</span> <span class="k">as</span> <span class="n">_gen</span>
+
+<span class="n">generator</span> <span class="o">=</span> <span class="n">_gen</span><span class="o">.</span><span class="n">clone</span><span class="p">(</span>
+    <span class="n">numEvents</span> <span class="o">=</span> <span class="mi">10000</span><span class="p">,</span>
+    <span class="n">numThreads</span> <span class="o">=</span> <span class="mi">4</span><span class="p">,</span>
+    <span class="n">worker</span> <span class="o">=</span> <span class="n">cepgen</span><span class="o">.</span><span class="n">Module</span><span class="p">(</span><span class="s1">&#39;weighted&#39;</span><span class="p">),</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+<p>These weights are normalised to a unit mean value, and propagated to all <a class="reference internal" href="output-formats.html"><span class="std std-doc">output formats</span></a> supporting them.</p>
+</section>
+<section id="steering">
+<h2>Steering<a class="headerlink" href="#steering" title="Link to this heading">#</a></h2>
+<p>We suggest you to use CepGen through the main executable, in combination with the various <strong>steering modules</strong> available.
+These are, to explicitly name a few,</p>
+<ul class="simple">
+<li><p>Python, <a class="reference internal" href="cards-python.html"><span class="std std-doc">structured configurations</span></a></p></li>
+<li><p><a class="reference internal" href="cards-lpair.html"><span class="std std-doc">LPAIR-like steering cards</span></a></p></li>
+<li><p>JSON, XML, INFO-formatted configurations, as handled by the <a class="reference external" href="https://www.boost.org/doc/libs/release/doc/html/property_tree.html">Boost.PropertyTree</a> serialisation library (requires <code class="docutils literal notranslate"><span class="pre">CepGenBoost</span></code> to be loaded).</p></li>
+</ul>
+</section>
+<section id="pycepgen">
+<span id="python-module"></span><h2>Python module<a class="headerlink" href="#pycepgen" title="Link to this heading">#</a></h2>
+<div class="versionchanged">
+<p><span class="versionmodified changed">Changed in version 1.4.0: </span>This module was previously provided by the <code class="docutils literal notranslate"><span class="pre">CepGenBoost</span></code> add-on.</p>
+</div>
+<p>In addition to the steering cards described above, a few of the CepGen modellings can be directly accessed from Python through the <code class="docutils literal notranslate"><span class="pre">pycepgen</span></code> module.
+This latter is built along with the <code class="docutils literal notranslate"><span class="pre">CepGenPython</span></code> add-on, and installed alongside the CepGen libraries: their installation path has to be part of your <code class="docutils literal notranslate"><span class="pre">PYTHONPATH</span></code>.</p>
+<p>For instance, to evaluate the Suri-Yennie structure functions, and the standard dipole form factors:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span> <span class="nn">pycepgen</span> <span class="k">as</span> <span class="nn">cepgen</span>
+
+<span class="n">sf</span> <span class="o">=</span> <span class="n">cepgen</span><span class="o">.</span><span class="n">StructureFunctions</span><span class="o">.</span><span class="n">build</span><span class="p">(</span><span class="s1">&#39;SuriYennie&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">sf</span><span class="o">.</span><span class="n">F2</span><span class="p">(</span><span class="mf">0.1</span><span class="p">,</span> <span class="mf">10.</span><span class="p">),</span> <span class="n">sf</span><span class="o">.</span><span class="n">FL</span><span class="p">(</span><span class="mf">0.1</span><span class="p">,</span> <span class="mf">10.</span><span class="p">))</span>  <span class="c1"># arguments are xbj, and Q^2 (in GeV^2)</span>
+
+<span class="n">ff</span> <span class="o">=</span> <span class="n">cepgen</span><span class="o">.</span><span class="n">FormFactors</span><span class="o">.</span><span class="n">build</span><span class="p">(</span><span class="s1">&#39;StandardDipole&#39;</span><span class="p">,</span> <span class="p">{</span><span class="s1">&#39;scale&#39;</span><span class="p">:</span> <span class="mf">0.5</span><span class="p">})</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">ff</span><span class="p">(</span><span class="mf">1.</span><span class="p">)</span><span class="o">.</span><span class="n">GE</span><span class="p">,</span> <span class="n">ff</span><span class="p">(</span><span class="mf">1.</span><span class="p">)</span><span class="o">.</span><span class="n">GM</span><span class="p">)</span>  <span class="c1"># argument is Q^2 (in GeV^2)</span>
+</pre></div>
+</div>
+<section id="modules-builders">
+<h3>Modules builders<a class="headerlink" href="#modules-builders" title="Link to this heading">#</a></h3>
+<p>The following builders are exposed, each of them giving access to all modules of one <a class="reference internal" href="raw-modules.html"><span class="std std-doc">modules family</span></a>:</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Builder</p></th>
+<th class="head"><p>Modules family</p></th>
+<th class="head"><p>Built object methods</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">StructureFunctions</span></code></p></td>
+<td><p><a class="reference internal" href="structure-functions.html"><span class="std std-doc">structure functions</span></a></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">F2(xbj,</span> <span class="pre">Q2)</span></code>, <code class="docutils literal notranslate"><span class="pre">FL(xbj,</span> <span class="pre">Q2)</span></code>, <code class="docutils literal notranslate"><span class="pre">F1(xbj,</span> <span class="pre">Q2)</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">SigmaRatios</span></code></p></td>
+<td><p><a class="reference internal" href="raw-modules.html#sigrat"><span class="std std-ref"><span class="math notranslate nohighlight">\(\sigma_L/\sigma_T\)</span> ratios</span></a></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">(xbj,</span> <span class="pre">Q2)</span></code>, returning a <code class="docutils literal notranslate"><span class="pre">(ratio,</span> <span class="pre">uncertainty)</span></code> tuple</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">FormFactors</span></code></p></td>
+<td><p><a class="reference internal" href="raw-modules.html#formfac"><span class="std std-ref">form factors</span></a></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">(Q2)</span></code>, returning the <code class="docutils literal notranslate"><span class="pre">FE</span></code>, <code class="docutils literal notranslate"><span class="pre">FM</span></code>, <code class="docutils literal notranslate"><span class="pre">GE</span></code>, and <code class="docutils literal notranslate"><span class="pre">GM</span></code> values</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">CollinearFluxes</span></code></p></td>
+<td><p><a class="reference internal" href="processes-factorised.html#collinear-fluxes"><span class="std std-ref">collinear parton fluxes</span></a></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">fluxQ2(x,</span> <span class="pre">Q2)</span></code>, <code class="docutils literal notranslate"><span class="pre">fluxMX2(x,</span> <span class="pre">MX2)</span></code></p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">KTFluxes</span></code></p></td>
+<td><p><a class="reference internal" href="processes-factorised.html#parton-fluxes"><span class="std std-ref"><span class="math notranslate nohighlight">\(\kt\)</span>-dependent parton fluxes</span></a></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">fluxQ2(x,</span> <span class="pre">kt2,</span> <span class="pre">Q2)</span></code>, <code class="docutils literal notranslate"><span class="pre">fluxMX2(x,</span> <span class="pre">kt2,</span> <span class="pre">MX2)</span></code></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>All builders share the same interface:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">build(...)</span></code> builds a module, either from its name, or from its integer index, with an optional dictionary of parameters (e.g. <code class="docutils literal notranslate"><span class="pre">build('StandardDipole',</span> <span class="pre">{'scale':</span> <span class="pre">0.5})</span></code>, or <code class="docutils literal notranslate"><span class="pre">build(name='StandardDipole',</span> <span class="pre">params={'scale':</span> <span class="pre">0.5})</span></code>).
+The module may equivalently be built from a single dictionary, holding its name as the <code class="docutils literal notranslate"><span class="pre">mod_name</span></code> key (e.g. <code class="docutils literal notranslate"><span class="pre">build({'mod_name':</span> <span class="pre">'StandardDipole',</span> <span class="pre">'scale':</span> <span class="pre">0.5})</span></code>) ;</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">modules</span></code> gives the list of all modules names handled ;</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">describe(...)</span></code> gives a human-readable description of a module and its parameters, from its name or index.</p></li>
+</ul>
+<p>Each built object further exposes its <code class="docutils literal notranslate"><span class="pre">name</span></code>, and its full set of <code class="docutils literal notranslate"><span class="pre">parameters</span></code>, as a dictionary which can also be modified to re-steer it.
+The parton fluxes also provide their <code class="docutils literal notranslate"><span class="pre">partonPdgId</span></code>, and whether they are <code class="docutils literal notranslate"><span class="pre">fragmenting</span></code>, or <code class="docutils literal notranslate"><span class="pre">ktFactorised</span></code>.</p>
+<p>The <code class="docutils literal notranslate"><span class="pre">FactorisedProcess</span></code> base class also allows to <a class="reference internal" href="processes-devel.html#python-interface"><span class="std std-ref">define a factorised process in Python</span></a>, integrated and generated by CepGen.</p>
+<p>The properties of all particles known to CepGen are finally reachable through the <code class="docutils literal notranslate"><span class="pre">PDG</span></code> object, and its <code class="docutils literal notranslate"><span class="pre">mass</span></code>, <code class="docutils literal notranslate"><span class="pre">width</span></code>, <code class="docutils literal notranslate"><span class="pre">charge</span></code>, and <code class="docutils literal notranslate"><span class="pre">colours</span></code> methods (e.g. <code class="docutils literal notranslate"><span class="pre">cepgen.PDG.mass(13)</span></code> for the muon mass, in GeV).</p>
+<p>Errors raised by CepGen (e.g. an unknown module name, or invalid parameters) are translated into Python <code class="docutils literal notranslate"><span class="pre">RuntimeError</span></code> exceptions, which can be caught without terminating the Python session.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>The builders were previously exposed with a <code class="docutils literal notranslate"><span class="pre">Factory</span></code> suffix (e.g. <code class="docutils literal notranslate"><span class="pre">StructureFunctionsFactory</span></code>, <code class="docutils literal notranslate"><span class="pre">FormFactorsFactory</span></code>, <code class="docutils literal notranslate"><span class="pre">CollinearFluxFactory</span></code>, or <code class="docutils literal notranslate"><span class="pre">KTFluxFactory</span></code>), now dropped.
+The parton fluxes ones are also renamed in the plural form (<code class="docutils literal notranslate"><span class="pre">CollinearFluxes</span></code>, and <code class="docutils literal notranslate"><span class="pre">KTFluxes</span></code>), and the values returned by the form factors evaluation are now of <code class="docutils literal notranslate"><span class="pre">FormFactorsValues</span></code> type.</p>
+</div>
+</section>
+</section>
+<section id="user-support">
+<h2>User support<a class="headerlink" href="#user-support" title="Link to this heading">#</a></h2>
+<p>We can assist you in producing a packaged version, fitting to your event generation scheme.
+Please <a class="reference external" href="https://github.com/cepgen/cepgen/issues/new">fill in an issue</a> or contact us for more details.</p>
+</section>
+</section>
+
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="install.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Installation procedure</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="raw-modules.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Modules parameters</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#events-generation">Events generation</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#steering">Steering</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pycepgen">Python module</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#modules-builders">Modules builders</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#user-support">User support</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By Laurent Forthomme
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2013-2026, the CepGen Collaboration.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="_static/scripts/bootstrap.js?digest=90905a2f556bf617f1a9"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=90905a2f556bf617f1a9"></script>
+
+<!-- Matomo -->
+<script>
+  var _paq = window._paq = window._paq || [];
+  /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+  _paq.push(['trackPageView']);
+  _paq.push(['enableLinkTracking']);
+  (function() {
+    var u="https://track.laufor.cloud/";
+    _paq.push(['setTrackerUrl', u+'matomo.php']);
+    _paq.push(['setSiteId', '1']);
+    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+    g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+  })();
+</script>
+<!-- End Matomo Code -->
+
+  </body>
+</html>

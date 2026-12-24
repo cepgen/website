@@ -1,0 +1,22 @@
+<map id="BudnevElasticHeavyIonKTFlux" name="BudnevElasticHeavyIonKTFlux">
+<area shape="rect" id="Node000001" title="Budnev coherent photon emission from a heavy ion." alt="" coords="5,683,211,713"/>
+<area shape="rect" id="Node000002" href="$structBudnevElasticKTFlux.html" title="Budnev coherent photon emission from a beam particle." alt="" coords="35,604,181,634"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="111,649,111,683,105,683,105,649"/>
+<area shape="rect" id="Node000003" href="$classElasticKTFlux.html" title="Base class for all coherent, elastic kt&#45;dependent photon emission from beam modellings." alt="" coords="59,525,157,555"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="111,570,111,604,105,604,105,570"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1KTFlux.html" title=" " alt="" coords="77,446,139,476"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="111,491,111,525,105,525,105,491"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1PartonFlux.html" title="A general factorised parton flux modelling." alt="" coords="64,367,152,397"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="111,412,111,446,105,446,105,412"/>
+<area shape="rect" id="Node000006" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="7,288,209,318"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="111,333,111,367,105,367,105,333"/>
+<area shape="rect" id="Node000007" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="17,138,156,168"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="94,183,109,288,103,288,88,184"/>
+<area shape="rect" id="Node000008" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="63,5,143,35"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="102,51,91,138,86,137,96,50"/>
+<area shape="rect" id="Node000010" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="124,84,263,114"/>
+<area shape="poly" id="edge10_Node000010_Node000008" title=" " alt="" coords="132,43,179,82,175,86,129,47"/>
+<area shape="rect" id="Node000009" href="$classcepgen_1_1NamedModule.html" title="Base runtime module object." alt="" coords="124,192,266,221"/>
+<area shape="poly" id="edge8_Node000006_Node000009" title=" " alt="" coords="174,235,123,290,119,286,170,231"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="196,130,197,191,192,191,191,130"/>
+</map>

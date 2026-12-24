@@ -1,0 +1,1181 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="./" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Event content definition &#8212; CepGen  documentation</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=90905a2f556bf617f1a9" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=90905a2f556bf617f1a9" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=a746c00c" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=4418a689" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="_static/hacks.css?v=171731b5" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="_static/scripts/fontawesome.js?digest=90905a2f556bf617f1a9"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=90905a2f556bf617f1a9" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=90905a2f556bf617f1a9" />
+
+    <script src="_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="_static/togglebutton.js?v=b8b12719"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>window.MathJax = {"tex": {"inlineMath": [["\\(", "\\)"]], "displayMath": [["\\[", "\\]"]], "processEscapes": true, "macros": {"Pom": "{\\rm I\\!P}", "Reg": "{\\rm I\\!R}", "gg": ["{\\gamma\\gamma\\rightarrow #1}", 1], "ggx": "{\\gg{X}}", "ggll": "{\\gg{\\ell^+\\ell^-}}", "ggff": "{\\gg{f\\bar f}}", "ggww": "{\\gg{W^+W^-}}", "kt": "{k_{\\rm T}}", "pt": "{p_{\\rm T}}", "tot": "{\\rm tot}", "vecqt": "{\\bf q_{\\rm T}}", "xbj": "{x_{\\rm Bj}}"}}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'event';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="Event modification algorithms" href="event-modifiers.html" />
+    <link rel="prev" title="Python configurations" href="cards-python.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="_static/searchtools.js"></script>
+    <script src="_static/language_data.js"></script>
+    <script src="searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search..."
+         aria-label="Search..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+<header id="pst-header" class="bd-header d-none" aria-hidden="true"></header>
+
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="index.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="_static/small-cepgen-logo.png" class="logo__image only-light" alt="CepGen  documentation - Home"/>
+    <img src="_static/small-cepgen-logo-dark.png" class="logo__image only-dark pst-js-only" alt="CepGen  documentation - Home"/>
+  
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Basics:</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference external" href="https://github.com/cepgen/cepgen/releases">Downloads</a></li>
+<li class="toctree-l1"><a class="reference internal" href="changelog.html">Changelog</a></li>
+<li class="toctree-l1"><a class="reference internal" href="install.html">Installation procedure</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usage.html">General usage</a></li>
+<li class="toctree-l1"><a class="reference internal" href="raw-modules.html">Modules parameters</a></li>
+<li class="toctree-l1"><a class="reference internal" href="zz-bibliography.html">Bibliography</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://cepgen.hepforge.org/docs">Reference</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Configuration:</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="cards-python.html">Python configurations</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">Event content definition</a></li>
+<li class="toctree-l1"><a class="reference internal" href="event-modifiers.html">Event modification algorithms</a></li>
+<li class="toctree-l1"><a class="reference internal" href="output-formats.html">Output formats</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Processes:</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="processes.html">General concepts</a></li>
+<li class="toctree-l1"><a class="reference internal" href="processes-lpair.html">LPAIR</a></li>
+<li class="toctree-l1"><a class="reference internal" href="processes-factorised.html">Factorised processes: formalism</a></li>
+<li class="toctree-l1"><a class="reference internal" href="processes-central.html">Factorised processes: catalogue</a></li>
+<li class="toctree-l1"><a class="reference internal" href="processes-comparisons.html">Validation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="processes-devel.html">Development of new processes</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Advanced usage:</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="structure-functions.html">Structure functions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="survival-factors.html">Gap survival factors</a></li>
+<li class="toctree-l1"><a class="reference internal" href="helicity-amplitudes.html">Helicity amplitudes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="integrators.html">Monte Carlo numerical integrators</a></li>
+<li class="toctree-l1"><a class="reference internal" href="random-generators.html">Random number generators</a></li>
+<li class="toctree-l1"><a class="reference internal" href="processes-madgraph.html">MG5_aMC@NLO interface</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cards-lpair.html">LPAIR-like steering cards</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+<a href="https://github.com/cepgen/cepgen" target="_blank"
+   class="btn btn-sm btn-source-repository-button"
+   title="Source repository"
+   data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+
+</a>
+
+
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+  </ul>
+</div>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Event content definition</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#event-content-object">Event content object</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#particle-properties">Particle properties</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen8ParticleE"><code class="docutils literal notranslate"><span class="pre">cepgen::Particle</span></code></a><ul class="nav section-nav flex-column">
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen8Particle6StatusE"><code class="docutils literal notranslate"><span class="pre">Status</span></code></a><ul class="nav section-nav flex-column">
+<li class="toc-h6 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen8Particle6Status18PrimordialIncomingE"><code class="docutils literal notranslate"><span class="pre">PrimordialIncoming</span></code></a></li>
+<li class="toc-h6 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen8Particle6Status14DebugResonanceE"><code class="docutils literal notranslate"><span class="pre">DebugResonance</span></code></a></li>
+<li class="toc-h6 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen8Particle6Status9ResonanceE"><code class="docutils literal notranslate"><span class="pre">Resonance</span></code></a></li>
+<li class="toc-h6 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen8Particle6Status10FragmentedE"><code class="docutils literal notranslate"><span class="pre">Fragmented</span></code></a></li>
+<li class="toc-h6 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen8Particle6Status10PropagatorE"><code class="docutils literal notranslate"><span class="pre">Propagator</span></code></a></li>
+<li class="toc-h6 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen8Particle6Status8IncomingE"><code class="docutils literal notranslate"><span class="pre">Incoming</span></code></a></li>
+<li class="toc-h6 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen8Particle6Status9UndefinedE"><code class="docutils literal notranslate"><span class="pre">Undefined</span></code></a></li>
+<li class="toc-h6 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen8Particle6Status10FinalStateE"><code class="docutils literal notranslate"><span class="pre">FinalState</span></code></a></li>
+<li class="toc-h6 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen8Particle6Status9UndecayedE"><code class="docutils literal notranslate"><span class="pre">Undecayed</span></code></a></li>
+<li class="toc-h6 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen8Particle6Status12UnfragmentedE"><code class="docutils literal notranslate"><span class="pre">Unfragmented</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen8Particle8ParticleE4Role7pdgid_t6Status"><code class="docutils literal notranslate"><span class="pre">Particle()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK6cepgen8ParticleltERK8Particle"><code class="docutils literal notranslate"><span class="pre">operator&lt;()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK6cepgen8ParticleeqERK8Particle"><code class="docutils literal notranslate"><span class="pre">operator==()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK6cepgen8Particle2idEv"><code class="docutils literal notranslate"><span class="pre">id()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK6cepgen8Particle6chargeEv"><code class="docutils literal notranslate"><span class="pre">charge()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK6cepgen8Particle4roleEv"><code class="docutils literal notranslate"><span class="pre">role()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK6cepgen8Particle6statusEv"><code class="docutils literal notranslate"><span class="pre">status()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen8Particle9setStatusEi"><code class="docutils literal notranslate"><span class="pre">setStatus()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen8Particle8setPdgIdE7pdgid_ts"><code class="docutils literal notranslate"><span class="pre">setPdgId()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK6cepgen8Particle5pdgIdEv"><code class="docutils literal notranslate"><span class="pre">pdgId()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK6cepgen8Particle12integerPdgIdEv"><code class="docutils literal notranslate"><span class="pre">integerPdgId()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK6cepgen8Particle12polarisationEv"><code class="docutils literal notranslate"><span class="pre">polarisation()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen8Particle15setPolarisationEf"><code class="docutils literal notranslate"><span class="pre">setPolarisation()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen8Particle8momentumEv"><code class="docutils literal notranslate"><span class="pre">momentum()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen8Particle11setMomentumERK8Momentumb"><code class="docutils literal notranslate"><span class="pre">setMomentum()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen8Particle11setMomentumEdddd"><code class="docutils literal notranslate"><span class="pre">setMomentum()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen8Particle11setMomentumEAL4E_d"><code class="docutils literal notranslate"><span class="pre">setMomentum()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK6cepgen8Particle5validEv"><code class="docutils literal notranslate"><span class="pre">valid()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK6cepgen8Particle7primaryEv"><code class="docutils literal notranslate"><span class="pre">primary()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen8Particle9addMotherER8Particle"><code class="docutils literal notranslate"><span class="pre">addMother()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK6cepgen8Particle7mothersEv"><code class="docutils literal notranslate"><span class="pre">mothers()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen8Particle7mothersEv"><code class="docutils literal notranslate"><span class="pre">mothers()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen8Particle8addChildER8Particle"><code class="docutils literal notranslate"><span class="pre">addChild()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK6cepgen8Particle8childrenEv"><code class="docutils literal notranslate"><span class="pre">children()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen8Particle8childrenEv"><code class="docutils literal notranslate"><span class="pre">children()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen8ParticlelsERNSt7ostreamERK6Status"><code class="docutils literal notranslate"><span class="pre">operator&lt;&lt;</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen8ParticlelsERNSt7ostreamERK4Role"><code class="docutils literal notranslate"><span class="pre">operator&lt;&lt;</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen8ParticlelsERNSt7ostreamERK8Particle"><code class="docutils literal notranslate"><span class="pre">operator&lt;&lt;</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#event-properties">Event properties</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#event-accessors">Event accessors</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen12EventHandlerE"><code class="docutils literal notranslate"><span class="pre">cepgen::EventHandler</span></code></a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen12EventHandler10initialiseERK13RunParameters"><code class="docutils literal notranslate"><span class="pre">initialise()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK6cepgen12EventHandler13runParametersEv"><code class="docutils literal notranslate"><span class="pre">runParameters()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4I0EN6cepgen12EventHandler6engineEP1Tv"><code class="docutils literal notranslate"><span class="pre">engine()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK6cepgen12EventHandler4nameEv"><code class="docutils literal notranslate"><span class="pre">name()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK6cepgen12EventHandlereqERK13SteeredObject"><code class="docutils literal notranslate"><span class="pre">operator==()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK6cepgen12EventHandlerneERK13SteeredObject"><code class="docutils literal notranslate"><span class="pre">operator!=()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK6cepgen12EventHandler10parametersEv"><code class="docutils literal notranslate"><span class="pre">parameters()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen12EventHandler13setParametersERK14ParametersList"><code class="docutils literal notranslate"><span class="pre">setParameters()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen12EventHandler22setDescribedParametersERK14ParametersList"><code class="docutils literal notranslate"><span class="pre">setDescribedParameters()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK6cepgen12EventHandler14singleThreadedEv"><code class="docutils literal notranslate"><span class="pre">singleThreaded()</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#event-importer">Event importer</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen13EventImporterE"><code class="docutils literal notranslate"><span class="pre">cepgen::EventImporter</span></code></a><ul class="nav section-nav flex-column">
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen13EventImporterrsER5Event"><code class="docutils literal notranslate"><span class="pre">operator&gt;&gt;()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK6cepgen13EventImporter12crossSectionEv"><code class="docutils literal notranslate"><span class="pre">crossSection()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen13EventImporter10initialiseERK13RunParameters"><code class="docutils literal notranslate"><span class="pre">initialise()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK6cepgen13EventImporter13runParametersEv"><code class="docutils literal notranslate"><span class="pre">runParameters()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4I0EN6cepgen13EventImporter6engineEP1Tv"><code class="docutils literal notranslate"><span class="pre">engine()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK6cepgen13EventImporter4nameEv"><code class="docutils literal notranslate"><span class="pre">name()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK6cepgen13EventImportereqERK13SteeredObject"><code class="docutils literal notranslate"><span class="pre">operator==()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK6cepgen13EventImporterneERK13SteeredObject"><code class="docutils literal notranslate"><span class="pre">operator!=()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK6cepgen13EventImporter10parametersEv"><code class="docutils literal notranslate"><span class="pre">parameters()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen13EventImporter13setParametersERK14ParametersList"><code class="docutils literal notranslate"><span class="pre">setParameters()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen13EventImporter22setDescribedParametersERK14ParametersList"><code class="docutils literal notranslate"><span class="pre">setDescribedParameters()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK6cepgen13EventImporter14singleThreadedEv"><code class="docutils literal notranslate"><span class="pre">singleThreaded()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#event-modifier">Event modifier</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#event-exporter">Event exporter</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#event-browser">String-based event accessors</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen5utils12EventBrowser9role_str_E"><code class="docutils literal notranslate"><span class="pre">role_str_</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen5utils12EventBrowser10m_mom_str_E"><code class="docutils literal notranslate"><span class="pre">m_mom_str_</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen5utils12EventBrowser14m_two_mom_str_E"><code class="docutils literal notranslate"><span class="pre">m_two_mom_str_</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section id="event-content-definition">
+<h1>Event content definition<a class="headerlink" href="#event-content-definition" title="Link to this heading">#</a></h1>
+<section id="event-content-object">
+<h2>Event content object<a class="headerlink" href="#event-content-object" title="Link to this heading">#</a></h2>
+<p>A couple of specific objects containing the full information of a physics event at a given snapshot of its processing are defined.
+The <a class="reference external" href="/docs/classcepgen_1_1Event.html">cepgen::Event</a> object can be seen as an extended collection of <a class="reference external" href="/docs/classcepgen_1_1Particle.html">cepgen::Particle</a> components with the attributes defined hereafter.</p>
+<section id="particle-properties">
+<h3>Particle properties<a class="headerlink" href="#particle-properties" title="Link to this heading">#</a></h3>
+<p>The <a class="reference external" href="/docs/classcepgen_1_1Particle.html">cepgen::Particle</a> object holds the minimal amount of information needed to define a particle: a momentum (as a <a class="reference external" href="/docs/classcepgen_1_1Momentum.html">cepgen::Momentum</a> wrapper of the 4-momentum kinematics), some status (as a <a class="reference external" href="/docs/classcepgen_1_1Particle.html#a67a0db04d321a74b7e7fcfd3f1a3f70b">cepgen::Particle::Status</a> enum) and role in event (the <a class="reference external" href="/docs/classcepgen_1_1Particle.html#acdd79a1a4f81dd6ee5cddcb21149b951">cepgen::Particle::Role</a> enum) flags, a <a class="reference external" href="/docs/namespacecepgen.html#a4f20fb0075718948af217b1a574be8f6">cepgen::pdgid_t</a> PDG identifier, a mothers/daughters parentage, helicity, …</p>
+<p>The detailed description of the object’s attributes can be shown below:</p>
+<div class="toggle docutils container">
+<dl class="cpp class">
+<dt class="sig sig-object cpp" id="_CPPv4N6cepgen8ParticleE">
+<span id="_CPPv3N6cepgen8ParticleE"></span><span id="_CPPv2N6cepgen8ParticleE"></span><span id="cepgen::Particle"></span><span class="target" id="classcepgen_1_1Particle"></span><span class="k"><span class="pre">class</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">Particle</span></span></span><a class="headerlink" href="#_CPPv4N6cepgen8ParticleE" title="Link to this definition">#</a><br /></dt>
+<dd><p>Kinematic information for one particle. </p>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-types">Public Types</p>
+<dl class="cpp enum-class">
+<dt class="sig sig-object cpp" id="_CPPv4N6cepgen8Particle6StatusE">
+<span id="_CPPv3N6cepgen8Particle6StatusE"></span><span id="_CPPv2N6cepgen8Particle6StatusE"></span><span class="target" id="classcepgen_1_1Particle_1a67a0db04d321a74b7e7fcfd3f1a3f70b"></span><span class="k"><span class="pre">enum</span></span><span class="w"> </span><span class="k"><span class="pre">class</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">Status</span></span></span><a class="headerlink" href="#_CPPv4N6cepgen8Particle6StatusE" title="Link to this definition">#</a><br /></dt>
+<dd><p>Internal status code for a particle. </p>
+<p><em>Values:</em></p>
+<dl class="cpp enumerator">
+<dt class="sig sig-object cpp" id="_CPPv4N6cepgen8Particle6Status18PrimordialIncomingE">
+<span id="_CPPv3N6cepgen8Particle6Status18PrimordialIncomingE"></span><span id="_CPPv2N6cepgen8Particle6Status18PrimordialIncomingE"></span><span class="target" id="classcepgen_1_1Particle_1a67a0db04d321a74b7e7fcfd3f1a3f70ba3afe9e2b29a9bf42729a093459a41a12"></span><span class="k"><span class="pre">enumerator</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">PrimordialIncoming</span></span></span><a class="headerlink" href="#_CPPv4N6cepgen8Particle6Status18PrimordialIncomingE" title="Link to this definition">#</a><br /></dt>
+<dd><p>Incoming beam particle. </p>
+</dd></dl>
+
+<dl class="cpp enumerator">
+<dt class="sig sig-object cpp" id="_CPPv4N6cepgen8Particle6Status14DebugResonanceE">
+<span id="_CPPv3N6cepgen8Particle6Status14DebugResonanceE"></span><span id="_CPPv2N6cepgen8Particle6Status14DebugResonanceE"></span><span class="target" id="classcepgen_1_1Particle_1a67a0db04d321a74b7e7fcfd3f1a3f70babb1808eeeed89e3f0bde3598c2e7efec"></span><span class="k"><span class="pre">enumerator</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">DebugResonance</span></span></span><a class="headerlink" href="#_CPPv4N6cepgen8Particle6Status14DebugResonanceE" title="Link to this definition">#</a><br /></dt>
+<dd><p>Intermediate resonance (for processes developers) </p>
+</dd></dl>
+
+<dl class="cpp enumerator">
+<dt class="sig sig-object cpp" id="_CPPv4N6cepgen8Particle6Status9ResonanceE">
+<span id="_CPPv3N6cepgen8Particle6Status9ResonanceE"></span><span id="_CPPv2N6cepgen8Particle6Status9ResonanceE"></span><span class="target" id="classcepgen_1_1Particle_1a67a0db04d321a74b7e7fcfd3f1a3f70ba685328de133c45adec07a1effcd3fa88"></span><span class="k"><span class="pre">enumerator</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">Resonance</span></span></span><a class="headerlink" href="#_CPPv4N6cepgen8Particle6Status9ResonanceE" title="Link to this definition">#</a><br /></dt>
+<dd><p>Already decayed intermediate resonance. </p>
+</dd></dl>
+
+<dl class="cpp enumerator">
+<dt class="sig sig-object cpp" id="_CPPv4N6cepgen8Particle6Status10FragmentedE">
+<span id="_CPPv3N6cepgen8Particle6Status10FragmentedE"></span><span id="_CPPv2N6cepgen8Particle6Status10FragmentedE"></span><span class="target" id="classcepgen_1_1Particle_1a67a0db04d321a74b7e7fcfd3f1a3f70ba3adda33d09faff2ef5a05453bb405efb"></span><span class="k"><span class="pre">enumerator</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">Fragmented</span></span></span><a class="headerlink" href="#_CPPv4N6cepgen8Particle6Status10FragmentedE" title="Link to this definition">#</a><br /></dt>
+<dd><p>Already fragmented outgoing beam. </p>
+</dd></dl>
+
+<dl class="cpp enumerator">
+<dt class="sig sig-object cpp" id="_CPPv4N6cepgen8Particle6Status10PropagatorE">
+<span id="_CPPv3N6cepgen8Particle6Status10PropagatorE"></span><span id="_CPPv2N6cepgen8Particle6Status10PropagatorE"></span><span class="target" id="classcepgen_1_1Particle_1a67a0db04d321a74b7e7fcfd3f1a3f70bab832972100d3146333c02679be347d7b"></span><span class="k"><span class="pre">enumerator</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">Propagator</span></span></span><a class="headerlink" href="#_CPPv4N6cepgen8Particle6Status10PropagatorE" title="Link to this definition">#</a><br /></dt>
+<dd><p>Generic propagator. </p>
+</dd></dl>
+
+<dl class="cpp enumerator">
+<dt class="sig sig-object cpp" id="_CPPv4N6cepgen8Particle6Status8IncomingE">
+<span id="_CPPv3N6cepgen8Particle6Status8IncomingE"></span><span id="_CPPv2N6cepgen8Particle6Status8IncomingE"></span><span class="target" id="classcepgen_1_1Particle_1a67a0db04d321a74b7e7fcfd3f1a3f70ba589ab34e870b80c8c7d035805452df19"></span><span class="k"><span class="pre">enumerator</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">Incoming</span></span></span><a class="headerlink" href="#_CPPv4N6cepgen8Particle6Status8IncomingE" title="Link to this definition">#</a><br /></dt>
+<dd><p>Incoming parton. </p>
+</dd></dl>
+
+<dl class="cpp enumerator">
+<dt class="sig sig-object cpp" id="_CPPv4N6cepgen8Particle6Status9UndefinedE">
+<span id="_CPPv3N6cepgen8Particle6Status9UndefinedE"></span><span id="_CPPv2N6cepgen8Particle6Status9UndefinedE"></span><span class="target" id="classcepgen_1_1Particle_1a67a0db04d321a74b7e7fcfd3f1a3f70baec0fc0100c4fc1ce4eea230c3dc10360"></span><span class="k"><span class="pre">enumerator</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">Undefined</span></span></span><a class="headerlink" href="#_CPPv4N6cepgen8Particle6Status9UndefinedE" title="Link to this definition">#</a><br /></dt>
+<dd><p>Undefined particle. </p>
+</dd></dl>
+
+<dl class="cpp enumerator">
+<dt class="sig sig-object cpp" id="_CPPv4N6cepgen8Particle6Status10FinalStateE">
+<span id="_CPPv3N6cepgen8Particle6Status10FinalStateE"></span><span id="_CPPv2N6cepgen8Particle6Status10FinalStateE"></span><span class="target" id="classcepgen_1_1Particle_1a67a0db04d321a74b7e7fcfd3f1a3f70ba63058bee948da40527f52256c89d9fbf"></span><span class="k"><span class="pre">enumerator</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">FinalState</span></span></span><a class="headerlink" href="#_CPPv4N6cepgen8Particle6Status10FinalStateE" title="Link to this definition">#</a><br /></dt>
+<dd><p>Stable, final state particle. </p>
+</dd></dl>
+
+<dl class="cpp enumerator">
+<dt class="sig sig-object cpp" id="_CPPv4N6cepgen8Particle6Status9UndecayedE">
+<span id="_CPPv3N6cepgen8Particle6Status9UndecayedE"></span><span id="_CPPv2N6cepgen8Particle6Status9UndecayedE"></span><span class="target" id="classcepgen_1_1Particle_1a67a0db04d321a74b7e7fcfd3f1a3f70ba2e96f8acf45fccb7c985bca8ed56a9fe"></span><span class="k"><span class="pre">enumerator</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">Undecayed</span></span></span><a class="headerlink" href="#_CPPv4N6cepgen8Particle6Status9UndecayedE" title="Link to this definition">#</a><br /></dt>
+<dd><p><a class="reference internal" href="#classcepgen_1_1Particle"><span class="std std-ref">Particle</span></a> to be decayed externally. </p>
+</dd></dl>
+
+<dl class="cpp enumerator">
+<dt class="sig sig-object cpp" id="_CPPv4N6cepgen8Particle6Status12UnfragmentedE">
+<span id="_CPPv3N6cepgen8Particle6Status12UnfragmentedE"></span><span id="_CPPv2N6cepgen8Particle6Status12UnfragmentedE"></span><span class="target" id="classcepgen_1_1Particle_1a67a0db04d321a74b7e7fcfd3f1a3f70baa8bf28f1a90d559892772d6691ac462e"></span><span class="k"><span class="pre">enumerator</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">Unfragmented</span></span></span><a class="headerlink" href="#_CPPv4N6cepgen8Particle6Status12UnfragmentedE" title="Link to this definition">#</a><br /></dt>
+<dd><p><a class="reference internal" href="#classcepgen_1_1Particle"><span class="std std-ref">Particle</span></a> to be hadronised externally. </p>
+</dd></dl>
+
+</dd></dl>
+
+</div>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-functions">Public Functions</p>
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N6cepgen8Particle8ParticleE4Role7pdgid_t6Status">
+<span id="_CPPv3N6cepgen8Particle8ParticleE4Role7pdgid_t6Status"></span><span id="_CPPv2N6cepgen8Particle8ParticleE4Role7pdgid_t6Status"></span><span id="cepgen::Particle::Particle__Role.pdgid_t.Status"></span><span class="target" id="classcepgen_1_1Particle_1a68df0406c15fa4b5b0a3ae91bf45f8be"></span><span class="k"><span class="pre">explicit</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">Particle</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">Role</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">role</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="n"><span class="pre">Role</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">UnknownRole</span></span>, <span class="n"><span class="pre">pdgid_t</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">id</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">0</span></span>, <a class="reference internal" href="#_CPPv4N6cepgen8Particle6StatusE" title="cepgen::Particle::Status"><span class="n"><span class="pre">Status</span></span></a><span class="w"> </span><span class="n sig-param"><span class="pre">status</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv4N6cepgen8Particle6StatusE" title="cepgen::Particle::Status"><span class="n"><span class="pre">Status</span></span></a><span class="p"><span class="pre">::</span></span><a class="reference internal" href="#_CPPv4N6cepgen8Particle6Status9UndefinedE" title="cepgen::Particle::Status::Undefined"><span class="n"><span class="pre">Undefined</span></span></a><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N6cepgen8Particle8ParticleE4Role7pdgid_t6Status" title="Link to this definition">#</a><br /></dt>
+<dd><p>Build using the role of the particle in the process and its PDG id. </p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>role</strong> – <strong>[in]</strong> Role of the particle in the process </p></li>
+<li><p><strong>id</strong> – <strong>[in]</strong> PDG identifier </p></li>
+<li><p><strong>status</strong> – <strong>[in]</strong> Current status </p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4NK6cepgen8ParticleltERK8Particle">
+<span id="_CPPv3NK6cepgen8ParticleltERK8Particle"></span><span id="_CPPv2NK6cepgen8ParticleltERK8Particle"></span><span id="cepgen::Particle::lt-operator__ParticleCRC"></span><span class="target" id="classcepgen_1_1Particle_1a1ee40239a4e1827271dbfd768a3abf28"></span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="k"><span class="pre">operator</span></span><span class="o"><span class="pre">&lt;</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv4N6cepgen8ParticleE" title="cepgen::Particle"><span class="n"><span class="pre">Particle</span></span></a><span class="p"><span class="pre">&amp;</span></span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><a class="headerlink" href="#_CPPv4NK6cepgen8ParticleltERK8Particle" title="Link to this definition">#</a><br /></dt>
+<dd><p>Comparison operator (from unique identifier) </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4NK6cepgen8ParticleeqERK8Particle">
+<span id="_CPPv3NK6cepgen8ParticleeqERK8Particle"></span><span id="_CPPv2NK6cepgen8ParticleeqERK8Particle"></span><span id="cepgen::Particle::eq-operator__ParticleCRC"></span><span class="target" id="classcepgen_1_1Particle_1a989888f772f2cabc0636fe5e6976d790"></span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="k"><span class="pre">operator</span></span><span class="o"><span class="pre">==</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv4N6cepgen8ParticleE" title="cepgen::Particle"><span class="n"><span class="pre">Particle</span></span></a><span class="p"><span class="pre">&amp;</span></span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><a class="headerlink" href="#_CPPv4NK6cepgen8ParticleeqERK8Particle" title="Link to this definition">#</a><br /></dt>
+<dd><p>Equality operator. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4NK6cepgen8Particle2idEv">
+<span id="_CPPv3NK6cepgen8Particle2idEv"></span><span id="_CPPv2NK6cepgen8Particle2idEv"></span><span id="cepgen::Particle::idC"></span><span class="target" id="classcepgen_1_1Particle_1a67c5505c191c19aefa81f8f006267fa5"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">id</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><a class="headerlink" href="#_CPPv4NK6cepgen8Particle2idEv" title="Link to this definition">#</a><br /></dt>
+<dd><p>Unique identifier (in a Event object context) Set the particle unique identifier in an event. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4NK6cepgen8Particle6chargeEv">
+<span id="_CPPv3NK6cepgen8Particle6chargeEv"></span><span id="_CPPv2NK6cepgen8Particle6chargeEv"></span><span id="cepgen::Particle::chargeC"></span><span class="target" id="classcepgen_1_1Particle_1a96edf09a9a9770560c1abb2227b893ca"></span><span class="kt"><span class="pre">float</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">charge</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><a class="headerlink" href="#_CPPv4NK6cepgen8Particle6chargeEv" title="Link to this definition">#</a><br /></dt>
+<dd><p>Electric charge (given as a float number, for the quarks and bound states) Set whether we are coping with the particle or its antiparticle. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4NK6cepgen8Particle4roleEv">
+<span id="_CPPv3NK6cepgen8Particle4roleEv"></span><span id="_CPPv2NK6cepgen8Particle4roleEv"></span><span id="cepgen::Particle::roleC"></span><span class="target" id="classcepgen_1_1Particle_1ae8c71c870c6aacf96fe4d256ffc565a1"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="n"><span class="pre">Role</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">role</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><a class="headerlink" href="#_CPPv4NK6cepgen8Particle4roleEv" title="Link to this definition">#</a><br /></dt>
+<dd><p>Role in the considered process Set the particle role in the process. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4NK6cepgen8Particle6statusEv">
+<span id="_CPPv3NK6cepgen8Particle6statusEv"></span><span id="_CPPv2NK6cepgen8Particle6statusEv"></span><span id="cepgen::Particle::statusC"></span><span class="target" id="classcepgen_1_1Particle_1adb1490a44086db009cdb51f854a02a65"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv4N6cepgen8Particle6StatusE" title="cepgen::Particle::Status"><span class="n"><span class="pre">Status</span></span></a><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">status</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><a class="headerlink" href="#_CPPv4NK6cepgen8Particle6statusEv" title="Link to this definition">#</a><br /></dt>
+<dd><p><a class="reference internal" href="#classcepgen_1_1Particle"><span class="std std-ref">Particle</span></a> status Set the particle decay/stability status. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N6cepgen8Particle9setStatusEi">
+<span id="_CPPv3N6cepgen8Particle9setStatusEi"></span><span id="_CPPv2N6cepgen8Particle9setStatusEi"></span><span id="cepgen::Particle::setStatus__i"></span><span class="target" id="classcepgen_1_1Particle_1a1f8262cdb85a55ee825c9e2e77193f1e"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv4N6cepgen8ParticleE" title="cepgen::Particle"><span class="n"><span class="pre">Particle</span></span></a><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="sig-name descname"><span class="n"><span class="pre">setStatus</span></span></span><span class="sig-paren">(</span><span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">status</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N6cepgen8Particle9setStatusEi" title="Link to this definition">#</a><br /></dt>
+<dd><p>Set the particle decay/stability status. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N6cepgen8Particle8setPdgIdE7pdgid_ts">
+<span id="_CPPv3N6cepgen8Particle8setPdgIdE7pdgid_ts"></span><span id="_CPPv2N6cepgen8Particle8setPdgIdE7pdgid_ts"></span><span id="cepgen::Particle::setPdgId__pdgid_t.short"></span><span class="target" id="classcepgen_1_1Particle_1a5eb97d64d0c6ee85e78587eb518cff12"></span><a class="reference internal" href="#_CPPv4N6cepgen8ParticleE" title="cepgen::Particle"><span class="n"><span class="pre">Particle</span></span></a><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="sig-name descname"><span class="n"><span class="pre">setPdgId</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">pdgid_t</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">pdg</span></span>, <span class="kt"><span class="pre">short</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">charge_factor</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">0</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N6cepgen8Particle8setPdgIdE7pdgid_ts" title="Link to this definition">#</a><br /></dt>
+<dd><p>Set the PDG identifier (along with the particle’s electric charge) </p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>pdg</strong> – <strong>[in]</strong> PDG identifier </p></li>
+<li><p><strong>charge_factor</strong> – <strong>[in]</strong> Electric charge (0, 1, or -1) </p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4NK6cepgen8Particle5pdgIdEv">
+<span id="_CPPv3NK6cepgen8Particle5pdgIdEv"></span><span id="_CPPv2NK6cepgen8Particle5pdgIdEv"></span><span id="cepgen::Particle::pdgIdC"></span><span class="target" id="classcepgen_1_1Particle_1a01c26bbd8c1c1c430d95bdf2d3fe7c2c"></span><span class="n"><span class="pre">pdgid_t</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">pdgId</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><a class="headerlink" href="#_CPPv4NK6cepgen8Particle5pdgIdEv" title="Link to this definition">#</a><br /></dt>
+<dd><p>Retrieve the objectified PDG identifier Set the PDG identifier (along with the particle’s electric charge) </p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>pdg_id</strong> – <strong>[in]</strong> PDG identifier (incl. electric charge in e) </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4NK6cepgen8Particle12integerPdgIdEv">
+<span id="_CPPv3NK6cepgen8Particle12integerPdgIdEv"></span><span id="_CPPv2NK6cepgen8Particle12integerPdgIdEv"></span><span id="cepgen::Particle::integerPdgIdC"></span><span class="target" id="classcepgen_1_1Particle_1a549d956ef59a9b0aac938a4fd42180e5"></span><span class="kt"><span class="pre">long</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">integerPdgId</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><a class="headerlink" href="#_CPPv4NK6cepgen8Particle12integerPdgIdEv" title="Link to this definition">#</a><br /></dt>
+<dd><p>Retrieve the integer value of the PDG identifier. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4NK6cepgen8Particle12polarisationEv">
+<span id="_CPPv3NK6cepgen8Particle12polarisationEv"></span><span id="_CPPv2NK6cepgen8Particle12polarisationEv"></span><span id="cepgen::Particle::polarisationC"></span><span class="target" id="classcepgen_1_1Particle_1a43984942d881b69289f459c3191ca094"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="kt"><span class="pre">float</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">polarisation</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><a class="headerlink" href="#_CPPv4NK6cepgen8Particle12polarisationEv" title="Link to this definition">#</a><br /></dt>
+<dd><p><a class="reference internal" href="#classcepgen_1_1Particle"><span class="std std-ref">Particle</span></a>’s longitudinal polarisation. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N6cepgen8Particle15setPolarisationEf">
+<span id="_CPPv3N6cepgen8Particle15setPolarisationEf"></span><span id="_CPPv2N6cepgen8Particle15setPolarisationEf"></span><span id="cepgen::Particle::setPolarisation__float"></span><span class="target" id="classcepgen_1_1Particle_1a13ba4944e82ac9375e9efb6e98f0f138"></span><a class="reference internal" href="#_CPPv4N6cepgen8ParticleE" title="cepgen::Particle"><span class="n"><span class="pre">Particle</span></span></a><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="sig-name descname"><span class="n"><span class="pre">setPolarisation</span></span></span><span class="sig-paren">(</span><span class="kt"><span class="pre">float</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N6cepgen8Particle15setPolarisationEf" title="Link to this definition">#</a><br /></dt>
+<dd><p>Set the longitudinal polarisation of the particle. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N6cepgen8Particle8momentumEv">
+<span id="_CPPv3N6cepgen8Particle8momentumEv"></span><span id="_CPPv2N6cepgen8Particle8momentumEv"></span><span id="cepgen::Particle::momentum"></span><span class="target" id="classcepgen_1_1Particle_1a01388cb549aff3f2b3ee04f99ab46464"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="n"><span class="pre">Momentum</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="sig-name descname"><span class="n"><span class="pre">momentum</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N6cepgen8Particle8momentumEv" title="Link to this definition">#</a><br /></dt>
+<dd><p>Retrieve the momentum object associated with this particle Retrieve the momentum object associated with this particle. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N6cepgen8Particle11setMomentumERK8Momentumb">
+<span id="_CPPv3N6cepgen8Particle11setMomentumERK8Momentumb"></span><span id="_CPPv2N6cepgen8Particle11setMomentumERK8Momentumb"></span><span id="cepgen::Particle::setMomentum__MomentumCR.b"></span><span class="target" id="classcepgen_1_1Particle_1abff305fe88a7365981877fc7784e1699"></span><a class="reference internal" href="#_CPPv4N6cepgen8ParticleE" title="cepgen::Particle"><span class="n"><span class="pre">Particle</span></span></a><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="sig-name descname"><span class="n"><span class="pre">setMomentum</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">Momentum</span></span><span class="p"><span class="pre">&amp;</span></span>, <span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">off_shell</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">false</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N6cepgen8Particle11setMomentumERK8Momentumb" title="Link to this definition">#</a><br /></dt>
+<dd><p>Associate a momentum object with this particle. </p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>off_shell</strong> – <strong>[in]</strong> allow the 4-momentum mass to compensate for E-p balance? </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N6cepgen8Particle11setMomentumEdddd">
+<span id="_CPPv3N6cepgen8Particle11setMomentumEdddd"></span><span id="_CPPv2N6cepgen8Particle11setMomentumEdddd"></span><span id="cepgen::Particle::setMomentum__double.double.double.double"></span><span class="target" id="classcepgen_1_1Particle_1a1e56246e3ec914f64a990c0a3859339e"></span><a class="reference internal" href="#_CPPv4N6cepgen8ParticleE" title="cepgen::Particle"><span class="n"><span class="pre">Particle</span></span></a><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="sig-name descname"><span class="n"><span class="pre">setMomentum</span></span></span><span class="sig-paren">(</span><span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">px</span></span>, <span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">py</span></span>, <span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">pz</span></span>, <span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">energy</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="o"><span class="pre">-</span></span><span class="m"><span class="pre">1.</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N6cepgen8Particle11setMomentumEdddd" title="Link to this definition">#</a><br /></dt>
+<dd><p>Set the 3- or 4-momentum associated with the particle. </p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>px</strong> – <strong>[in]</strong> Momentum along the <span class="math notranslate nohighlight">\(x\)</span>-axis, in GeV/c </p></li>
+<li><p><strong>py</strong> – <strong>[in]</strong> Momentum along the <span class="math notranslate nohighlight">\(y\)</span>-axis, in GeV/c </p></li>
+<li><p><strong>pz</strong> – <strong>[in]</strong> Momentum along the <span class="math notranslate nohighlight">\(z\)</span>-axis, in GeV/c </p></li>
+<li><p><strong>energy</strong> – <strong>[in]</strong> Energy, in GeV </p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N6cepgen8Particle11setMomentumEAL4E_d">
+<span id="_CPPv3N6cepgen8Particle11setMomentumEAL4E_d"></span><span id="_CPPv2N6cepgen8Particle11setMomentumEA4_d"></span><span id="cepgen::Particle::setMomentum__doubleA"></span><span class="target" id="classcepgen_1_1Particle_1ac26f0a9cdf163ed17d0cd54bf865effc"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv4N6cepgen8ParticleE" title="cepgen::Particle"><span class="n"><span class="pre">Particle</span></span></a><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="sig-name descname"><span class="n"><span class="pre">setMomentum</span></span></span><span class="sig-paren">(</span><span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">p</span></span><span class="p"><span class="pre">[</span></span><span class="m"><span class="pre">4</span></span><span class="p"><span class="pre">]</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N6cepgen8Particle11setMomentumEAL4E_d" title="Link to this definition">#</a><br /></dt>
+<dd><p>Set the 4-momentum associated with the particle. </p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>p</strong> – <strong>[in]</strong> 4-momentum </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4NK6cepgen8Particle5validEv">
+<span id="_CPPv3NK6cepgen8Particle5validEv"></span><span id="_CPPv2NK6cepgen8Particle5validEv"></span><span id="cepgen::Particle::validC"></span><span class="target" id="classcepgen_1_1Particle_1a315419f26d3c59fa143b49b90a019049"></span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">valid</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><a class="headerlink" href="#_CPPv4NK6cepgen8Particle5validEv" title="Link to this definition">#</a><br /></dt>
+<dd><p>Is this particle a valid particle which can be used for kinematic computations? </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4NK6cepgen8Particle7primaryEv">
+<span id="_CPPv3NK6cepgen8Particle7primaryEv"></span><span id="_CPPv2NK6cepgen8Particle7primaryEv"></span><span id="cepgen::Particle::primaryC"></span><span class="target" id="classcepgen_1_1Particle_1a9d79913a7344c5a87d5ad9c555e7cdee"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">primary</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><a class="headerlink" href="#_CPPv4NK6cepgen8Particle7primaryEv" title="Link to this definition">#</a><br /></dt>
+<dd><p>Is this particle a primary particle? </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N6cepgen8Particle9addMotherER8Particle">
+<span id="_CPPv3N6cepgen8Particle9addMotherER8Particle"></span><span id="_CPPv2N6cepgen8Particle9addMotherER8Particle"></span><span id="cepgen::Particle::addMother__ParticleR"></span><span class="target" id="classcepgen_1_1Particle_1afbbcd7337674fa5e8eda6a9e1ea8c229"></span><a class="reference internal" href="#_CPPv4N6cepgen8ParticleE" title="cepgen::Particle"><span class="n"><span class="pre">Particle</span></span></a><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="sig-name descname"><span class="n"><span class="pre">addMother</span></span></span><span class="sig-paren">(</span><a class="reference internal" href="#_CPPv4N6cepgen8ParticleE" title="cepgen::Particle"><span class="n"><span class="pre">Particle</span></span></a><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">mother_particle</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N6cepgen8Particle9addMotherER8Particle" title="Link to this definition">#</a><br /></dt>
+<dd><p>Set the mother particle. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4NK6cepgen8Particle7mothersEv">
+<span id="_CPPv3NK6cepgen8Particle7mothersEv"></span><span id="_CPPv2NK6cepgen8Particle7mothersEv"></span><span id="cepgen::Particle::mothersC"></span><span class="target" id="classcepgen_1_1Particle_1a722af048d1d0626a42b0dc55be88d496"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="n"><span class="pre">ParticlesIds</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">mothers</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><a class="headerlink" href="#_CPPv4NK6cepgen8Particle7mothersEv" title="Link to this definition">#</a><br /></dt>
+<dd><p>Identifier to the mother particles. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N6cepgen8Particle7mothersEv">
+<span id="_CPPv3N6cepgen8Particle7mothersEv"></span><span id="_CPPv2N6cepgen8Particle7mothersEv"></span><span id="cepgen::Particle::mothers"></span><span class="target" id="classcepgen_1_1Particle_1a18e854b852980842d4f6c04c8fd34891"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="n"><span class="pre">ParticlesIds</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="sig-name descname"><span class="n"><span class="pre">mothers</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N6cepgen8Particle7mothersEv" title="Link to this definition">#</a><br /></dt>
+<dd><p>Identifier to the mother particles. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N6cepgen8Particle8addChildER8Particle">
+<span id="_CPPv3N6cepgen8Particle8addChildER8Particle"></span><span id="_CPPv2N6cepgen8Particle8addChildER8Particle"></span><span id="cepgen::Particle::addChild__ParticleR"></span><span class="target" id="classcepgen_1_1Particle_1a07e4fba836bdd68c1e1f65f19bf44ab6"></span><a class="reference internal" href="#_CPPv4N6cepgen8ParticleE" title="cepgen::Particle"><span class="n"><span class="pre">Particle</span></span></a><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="sig-name descname"><span class="n"><span class="pre">addChild</span></span></span><span class="sig-paren">(</span><a class="reference internal" href="#_CPPv4N6cepgen8ParticleE" title="cepgen::Particle"><span class="n"><span class="pre">Particle</span></span></a><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">child_particle</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N6cepgen8Particle8addChildER8Particle" title="Link to this definition">#</a><br /></dt>
+<dd><p>Add a decay product. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4NK6cepgen8Particle8childrenEv">
+<span id="_CPPv3NK6cepgen8Particle8childrenEv"></span><span id="_CPPv2NK6cepgen8Particle8childrenEv"></span><span id="cepgen::Particle::childrenC"></span><span class="target" id="classcepgen_1_1Particle_1a5eeb3e04b5c803a77f3a57abf4eaf32d"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="n"><span class="pre">ParticlesIds</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">children</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><a class="headerlink" href="#_CPPv4NK6cepgen8Particle8childrenEv" title="Link to this definition">#</a><br /></dt>
+<dd><p>Identifiers list of all child particles. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N6cepgen8Particle8childrenEv">
+<span id="_CPPv3N6cepgen8Particle8childrenEv"></span><span id="_CPPv2N6cepgen8Particle8childrenEv"></span><span id="cepgen::Particle::children"></span><span class="target" id="classcepgen_1_1Particle_1ab47debda8d2a52ca3742b0337127354c"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="n"><span class="pre">ParticlesIds</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="sig-name descname"><span class="n"><span class="pre">children</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N6cepgen8Particle8childrenEv" title="Link to this definition">#</a><br /></dt>
+<dd><p>Identifiers list of all child particles. </p>
+</dd></dl>
+
+</div>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-friends">Friends</p>
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N6cepgen8ParticlelsERNSt7ostreamERK6Status">
+<span id="_CPPv3N6cepgen8ParticlelsERNSt7ostreamERK6Status"></span><span id="_CPPv2N6cepgen8ParticlelsERNSt7ostreamERK6Status"></span><span id="cepgen::Particle::lshift-operator__osR.StatusCR"></span><span class="target" id="classcepgen_1_1Particle_1a0bfc3cd60c3bd0f99de03569b178a089"></span><span class="k"><span class="pre">friend</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">ostream</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="sig-name descname"><span class="k"><span class="pre">operator</span></span><span class="o"><span class="pre">&lt;&lt;</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">ostream</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">os</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv4N6cepgen8Particle6StatusE" title="cepgen::Particle::Status"><span class="n"><span class="pre">Status</span></span></a><span class="p"><span class="pre">&amp;</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N6cepgen8ParticlelsERNSt7ostreamERK6Status" title="Link to this definition">#</a><br /></dt>
+<dd><p>Human-readable particle’s status Role of the particle in the process. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N6cepgen8ParticlelsERNSt7ostreamERK4Role">
+<span id="_CPPv3N6cepgen8ParticlelsERNSt7ostreamERK4Role"></span><span id="_CPPv2N6cepgen8ParticlelsERNSt7ostreamERK4Role"></span><span id="cepgen::Particle::lshift-operator__osR.RoleCR"></span><span class="target" id="classcepgen_1_1Particle_1a1d17f89606df54163b92ba07db7608e0"></span><span class="k"><span class="pre">friend</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">ostream</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="sig-name descname"><span class="k"><span class="pre">operator</span></span><span class="o"><span class="pre">&lt;&lt;</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">ostream</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">os</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">Role</span></span><span class="p"><span class="pre">&amp;</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N6cepgen8ParticlelsERNSt7ostreamERK4Role" title="Link to this definition">#</a><br /></dt>
+<dd><p>Human-readable particle’s role in the event. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N6cepgen8ParticlelsERNSt7ostreamERK8Particle">
+<span id="_CPPv3N6cepgen8ParticlelsERNSt7ostreamERK8Particle"></span><span id="_CPPv2N6cepgen8ParticlelsERNSt7ostreamERK8Particle"></span><span id="cepgen::Particle::lshift-operator__osR.ParticleCR"></span><span class="target" id="classcepgen_1_1Particle_1a4e7f6fac1687ce00f5ec82bb4a894883"></span><span class="k"><span class="pre">friend</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">ostream</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="sig-name descname"><span class="k"><span class="pre">operator</span></span><span class="o"><span class="pre">&lt;&lt;</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">ostream</span></span><span class="p"><span class="pre">&amp;</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv4N6cepgen8ParticleE" title="cepgen::Particle"><span class="n"><span class="pre">Particle</span></span></a><span class="p"><span class="pre">&amp;</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N6cepgen8ParticlelsERNSt7ostreamERK8Particle" title="Link to this definition">#</a><br /></dt>
+<dd><p>Human-readable dump of particle information. </p>
+</dd></dl>
+
+</div>
+</dd></dl>
+
+</div>
+</section>
+<section id="event-properties">
+<h3>Event properties<a class="headerlink" href="#event-properties" title="Link to this heading">#</a></h3>
+<p>In addition to a map between a particles’ role in the event and a collection of all particles with this role, the event object <a class="reference external" href="/docs/classcepgen_1_1Event.html">cepgen::Event</a> also handles a few useful accessors, helpers, and properties.
+To quote a few:</p>
+<ul class="simple">
+<li><p><a class="reference external" href="/docs/classcepgen_1_1Event.html#a365eb31a94ffed02fe9d21709769a4fa">cepgen::Event::cmEnergy()</a> allows to compute the centre-of-mass energy of the incoming particles states,</p></li>
+<li><p><a class="reference external" href="/docs/classcepgen_1_1Event.html#a0567cd5021bb9db74c13a44460691133">cepgen::Event::compress()</a> returns a <code class="docutils literal notranslate"><span class="pre">compressed</span></code> event, where all intermediate “vertex-like” states are skipped, only to keep the minimal 2-to-N event content,</p></li>
+<li><p><a class="reference external" href="/docs/classcepgen_1_1Event.html#a687c60734da6bd0e7339de09cf1a98a8">cepgen::Event::missingMomentum()</a> allows to compute the missing momentum from a “standard” detector’s perspective (the sum of all invisible particles, such as neutrinos/neutralinos/…)</p></li>
+</ul>
+<p>The detailed description of the object’s methods and attributes can be found in <a class="reference external" href="/docs/classcepgen_1_1Event.html">cepgen::Event</a>.</p>
+</section>
+</section>
+<section id="event-accessors">
+<h2>Event accessors<a class="headerlink" href="#event-accessors" title="Link to this heading">#</a></h2>
+<p>The interaction with event content was simplified from CepGen version <code class="docutils literal notranslate"><span class="pre">1.1.0</span></code> to introduce a base placeholder object with the full knowledge of the <a class="reference external" href="/docs/classcepgen_1_1Event.html">cepgen::Event</a> object.
+This intermediate object, the <a class="reference external" href="/docs/classcepgen_1_1EventHandler.html">cepgen::EventHandler</a> provides a few base utilities, such as:</p>
+<ul class="simple">
+<li><p>an <a class="reference external" href="/docs/classcepgen_1_1EventHandler.html#a9401a6b0c5d6527ed8763be68cee6843">cepgen::EventHandler::initialise()</a> initialisation procedure to prepare the external algorithm ;</p></li>
+<li><p>an optional <a class="reference external" href="/docs/classcepgen_1_1EventHandler.html#a1925c18b1f276018b7d7c0cd07768a38">cepgen::EventHandler::engine()</a> algorithm engine retrieval method (if exists), to allow a more specific steering for complex cases.</p></li>
+</ul>
+<div class="toggle docutils container">
+<dl class="cpp class">
+<dt class="sig sig-object cpp" id="_CPPv4N6cepgen12EventHandlerE">
+<span id="_CPPv3N6cepgen12EventHandlerE"></span><span id="_CPPv2N6cepgen12EventHandlerE"></span><span id="cepgen::EventHandler"></span><span class="target" id="classcepgen_1_1EventHandler"></span><span class="k"><span class="pre">class</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">EventHandler</span></span></span><span class="w"> </span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="k"><span class="pre">public</span></span><span class="w"> </span><span class="n"><span class="pre">NamedModule</span></span><span class="p"><span class="pre">&lt;</span></span><a class="reference internal" href="#_CPPv4N6cepgen12EventHandlerE" title="cepgen::EventHandler"><span class="n"><span class="pre">EventHandler</span></span></a><span class="p"><span class="pre">&gt;</span></span><a class="headerlink" href="#_CPPv4N6cepgen12EventHandlerE" title="Link to this definition">#</a><br /></dt>
+<dd><p>Class template for modules interacting with events. </p>
+<p><dl class="simple">
+<dt><strong>Author</strong></dt><dd><p>Laurent Forthomme <a class="reference external" href="mailto:laurent&#46;forthomme&#37;&#52;&#48;cern&#46;ch">laurent<span>&#46;</span>forthomme<span>&#64;</span>cern<span>&#46;</span>ch</a></p>
+</dd>
+<dt><strong>Date</strong></dt><dd><p>Jan 2023 </p>
+</dd>
+</dl>
+</p>
+<p>Subclassed by <a class="reference internal" href="output-formats.html#classcepgen_1_1EventExporter"><span class="std std-ref">EventExporter</span></a>, <a class="reference internal" href="#classcepgen_1_1EventImporter"><span class="std std-ref">EventImporter</span></a>, <a class="reference internal" href="event-modifiers.html#classcepgen_1_1EventModifier"><span class="std std-ref">EventModifier</span></a></p>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-functions">Public Functions</p>
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N6cepgen12EventHandler10initialiseERK13RunParameters">
+<span id="_CPPv3N6cepgen12EventHandler10initialiseERK13RunParameters"></span><span id="_CPPv2N6cepgen12EventHandler10initialiseERK13RunParameters"></span><span id="cepgen::EventHandler::initialise__RunParametersCR"></span><span class="target" id="classcepgen_1_1EventHandler_1a9401a6b0c5d6527ed8763be68cee6843"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">initialise</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">RunParameters</span></span><span class="p"><span class="pre">&amp;</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N6cepgen12EventHandler10initialiseERK13RunParameters" title="Link to this definition">#</a><br /></dt>
+<dd><p>Initialise the handler and its inner parameterisation. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4NK6cepgen12EventHandler13runParametersEv">
+<span id="_CPPv3NK6cepgen12EventHandler13runParametersEv"></span><span id="_CPPv2NK6cepgen12EventHandler13runParametersEv"></span><span id="cepgen::EventHandler::runParametersC"></span><span class="target" id="classcepgen_1_1EventHandler_1af37060a17668740274f9fd7379755f5a"></span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">RunParameters</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="sig-name descname"><span class="n"><span class="pre">runParameters</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><a class="headerlink" href="#_CPPv4NK6cepgen12EventHandler13runParametersEv" title="Link to this definition">#</a><br /></dt>
+<dd><p>List of run parameters. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4I0EN6cepgen12EventHandler6engineEP1Tv">
+<span id="_CPPv3I0EN6cepgen12EventHandler6engineEv"></span><span id="_CPPv2I0EN6cepgen12EventHandler6engineEv"></span><span class="k"><span class="pre">template</span></span><span class="p"><span class="pre">&lt;</span></span><span class="k"><span class="pre">typename</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">T</span></span></span><span class="p"><span class="pre">&gt;</span></span><br /><span class="target" id="classcepgen_1_1EventHandler_1a1925c18b1f276018b7d7c0cd07768a38"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv4I0EN6cepgen12EventHandler6engineEP1Tv" title="cepgen::EventHandler::engine::T"><span class="n"><span class="pre">T</span></span></a><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="sig-name descname"><span class="n"><span class="pre">engine</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4I0EN6cepgen12EventHandler6engineEP1Tv" title="Link to this definition">#</a><br /></dt>
+<dd><p>Retrieve the engine object. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4NK6cepgen12EventHandler4nameEv">
+<span id="_CPPv3NK6cepgen12EventHandler4nameEv"></span><span id="_CPPv2NK6cepgen12EventHandler4nameEv"></span><span id="cepgen::EventHandler::nameC"></span><span class="target" id="classcepgen_1_1NamedModule_1a24dcbf29c0d6cd766009a182a6484e3b"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="sig-name descname"><span class="n"><span class="pre">name</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><a class="headerlink" href="#_CPPv4NK6cepgen12EventHandler4nameEv" title="Link to this definition">#</a><br /></dt>
+<dd><p>Module unique indexing name. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4NK6cepgen12EventHandlereqERK13SteeredObject">
+<span id="_CPPv3NK6cepgen12EventHandlereqERK13SteeredObject"></span><span id="_CPPv2NK6cepgen12EventHandlereqERK13SteeredObject"></span><span id="cepgen::EventHandler::eq-operator__SteeredObjectCRC"></span><span class="target" id="classcepgen_1_1SteeredObject_1a9e630321bf9085c9c70b0699dffb827b"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="k"><span class="pre">operator</span></span><span class="o"><span class="pre">==</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">SteeredObject</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">oth</span></span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><a class="headerlink" href="#_CPPv4NK6cepgen12EventHandlereqERK13SteeredObject" title="Link to this definition">#</a><br /></dt>
+<dd><p>Equality operator. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4NK6cepgen12EventHandlerneERK13SteeredObject">
+<span id="_CPPv3NK6cepgen12EventHandlerneERK13SteeredObject"></span><span id="_CPPv2NK6cepgen12EventHandlerneERK13SteeredObject"></span><span id="cepgen::EventHandler::neq-operator__SteeredObjectCRC"></span><span class="target" id="classcepgen_1_1SteeredObject_1ae578581d9ff89db5bb489dcd13998fee"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="k"><span class="pre">operator</span></span><span class="o"><span class="pre">!=</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">SteeredObject</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">oth</span></span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><a class="headerlink" href="#_CPPv4NK6cepgen12EventHandlerneERK13SteeredObject" title="Link to this definition">#</a><br /></dt>
+<dd><p>Inequality operator. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4NK6cepgen12EventHandler10parametersEv">
+<span id="_CPPv3NK6cepgen12EventHandler10parametersEv"></span><span id="_CPPv2NK6cepgen12EventHandler10parametersEv"></span><span id="cepgen::EventHandler::parametersC"></span><span class="target" id="classcepgen_1_1SteeredObject_1ac69e49aa9b8baf9e2d293550c3b7617e"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="k"><span class="pre">virtual</span></span><span class="w"> </span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">ParametersList</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="sig-name descname"><span class="n"><span class="pre">parameters</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="k"><span class="pre">override</span></span><a class="headerlink" href="#_CPPv4NK6cepgen12EventHandler10parametersEv" title="Link to this definition">#</a><br /></dt>
+<dd><p>Module user-defined parameters. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N6cepgen12EventHandler13setParametersERK14ParametersList">
+<span id="_CPPv3N6cepgen12EventHandler13setParametersERK14ParametersList"></span><span id="_CPPv2N6cepgen12EventHandler13setParametersERK14ParametersList"></span><span id="cepgen::EventHandler::setParameters__ParametersListCR"></span><span class="target" id="classcepgen_1_1SteeredObject_1aaf564c310033a85ac48a26637411c3eb"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="k"><span class="pre">virtual</span></span><span class="w"> </span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">setParameters</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">ParametersList</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">params</span></span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">override</span></span><a class="headerlink" href="#_CPPv4N6cepgen12EventHandler13setParametersERK14ParametersList" title="Link to this definition">#</a><br /></dt>
+<dd><p>Set module parameters. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N6cepgen12EventHandler22setDescribedParametersERK14ParametersList">
+<span id="_CPPv3N6cepgen12EventHandler22setDescribedParametersERK14ParametersList"></span><span id="_CPPv2N6cepgen12EventHandler22setDescribedParametersERK14ParametersList"></span><span id="cepgen::EventHandler::setDescribedParameters__ParametersListCR"></span><span class="target" id="classcepgen_1_1SteeredObject_1a171f4e35731ba252f0b18f4374a9f05d"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">setDescribedParameters</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">ParametersList</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">params_orig</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N6cepgen12EventHandler22setDescribedParametersERK14ParametersList" title="Link to this definition">#</a><br /></dt>
+<dd><p>Set (documented) module parameters. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4NK6cepgen12EventHandler14singleThreadedEv">
+<span id="_CPPv3NK6cepgen12EventHandler14singleThreadedEv"></span><span id="_CPPv2NK6cepgen12EventHandler14singleThreadedEv"></span><span id="cepgen::EventHandler::singleThreadedC"></span><span class="target" id="classcepgen_1_1Steerable_1ada8cf874e838b0b07a6f0a00782c5707"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="k"><span class="pre">virtual</span></span><span class="w"> </span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">singleThreaded</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><a class="headerlink" href="#_CPPv4NK6cepgen12EventHandler14singleThreadedEv" title="Link to this definition">#</a><br /></dt>
+<dd><p>Is module intended for one single thread at a time? </p>
+</dd></dl>
+
+</div>
+</dd></dl>
+
+</div>
+<p>The implementations of event accessors can be classified into three categories: importers, modifiers, and exporters.</p>
+<section id="event-importer">
+<h3>Event importer<a class="headerlink" href="#event-importer" title="Link to this heading">#</a></h3>
+<p>This category was introduced in CepGen <a class="reference internal" href="changelog.html"><span class="std std-doc">version <code class="docutils literal notranslate"><span class="pre">1.2.0</span></code></span></a>, and allows to load <a class="reference external" href="/docs/classcepgen_1_1Event.html">cepgen::Event</a> objects from an external source.
+It can be useful when, for instance, CepGen is used as an interface to several modification algorithms (as described below), or to convert a dataset between two event formats (see e.g. the <code class="docutils literal notranslate"><span class="pre">cepgenEventConverter</span></code> <a class="reference internal" href="usage.html"><span class="std std-doc">utility</span></a>).
+A full list of the importers and their parameters can be found <a class="reference internal" href="raw-modules.html#evtimp"><span class="std std-ref">here</span></a>.</p>
+<div class="toggle docutils container">
+<dl class="cpp class">
+<dt class="sig sig-object cpp" id="_CPPv4N6cepgen13EventImporterE">
+<span id="_CPPv3N6cepgen13EventImporterE"></span><span id="_CPPv2N6cepgen13EventImporterE"></span><span id="cepgen::EventImporter"></span><span class="target" id="classcepgen_1_1EventImporter"></span><span class="k"><span class="pre">class</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">EventImporter</span></span></span><span class="w"> </span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="k"><span class="pre">public</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv4N6cepgen12EventHandlerE" title="cepgen::EventHandler"><span class="n"><span class="pre">EventHandler</span></span></a><a class="headerlink" href="#_CPPv4N6cepgen13EventImporterE" title="Link to this definition">#</a><br /></dt>
+<dd><p>Base event importer module. </p>
+<p><dl class="simple">
+<dt><strong>Author</strong></dt><dd><p>Laurent Forthomme <a class="reference external" href="mailto:laurent&#46;forthomme&#37;&#52;&#48;cern&#46;ch">laurent<span>&#46;</span>forthomme<span>&#64;</span>cern<span>&#46;</span>ch</a></p>
+</dd>
+<dt><strong>Date</strong></dt><dd><p>Dec 2022 </p>
+</dd>
+</dl>
+</p>
+<p>Subclassed by EventImporter, EventImporter&lt; T &gt;, EventImporter</p>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-functions">Public Functions</p>
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N6cepgen13EventImporterrsER5Event">
+<span id="_CPPv3N6cepgen13EventImporterrsER5Event"></span><span id="_CPPv2N6cepgen13EventImporterrsER5Event"></span><span id="cepgen::EventImporter::rshift-operator__EventR"></span><span class="target" id="classcepgen_1_1EventImporter_1af2032bf8444de2725204540fcb97a617"></span><span class="k"><span class="pre">virtual</span></span><span class="w"> </span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="k"><span class="pre">operator</span></span><span class="o"><span class="pre">&gt;&gt;</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">Event</span></span><span class="p"><span class="pre">&amp;</span></span><span class="sig-paren">)</span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">0</span></span><a class="headerlink" href="#_CPPv4N6cepgen13EventImporterrsER5Event" title="Link to this definition">#</a><br /></dt>
+<dd><p>Read the next event. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4NK6cepgen13EventImporter12crossSectionEv">
+<span id="_CPPv3NK6cepgen13EventImporter12crossSectionEv"></span><span id="_CPPv2NK6cepgen13EventImporter12crossSectionEv"></span><span id="cepgen::EventImporter::crossSectionC"></span><span class="target" id="classcepgen_1_1EventImporter_1a78cb004de59ba6e2bc8f8b6b2007a30e"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">Value</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="sig-name descname"><span class="n"><span class="pre">crossSection</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><a class="headerlink" href="#_CPPv4NK6cepgen13EventImporter12crossSectionEv" title="Link to this definition">#</a><br /></dt>
+<dd><p>Process cross-section and uncertainty, in pb. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N6cepgen13EventImporter10initialiseERK13RunParameters">
+<span id="_CPPv3N6cepgen13EventImporter10initialiseERK13RunParameters"></span><span id="_CPPv2N6cepgen13EventImporter10initialiseERK13RunParameters"></span><span id="cepgen::EventImporter::initialise__RunParametersCR"></span><span class="target" id="id0"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">initialise</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">RunParameters</span></span><span class="p"><span class="pre">&amp;</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N6cepgen13EventImporter10initialiseERK13RunParameters" title="Link to this definition">#</a><br /></dt>
+<dd><p>Initialise the handler and its inner parameterisation. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4NK6cepgen13EventImporter13runParametersEv">
+<span id="_CPPv3NK6cepgen13EventImporter13runParametersEv"></span><span id="_CPPv2NK6cepgen13EventImporter13runParametersEv"></span><span id="cepgen::EventImporter::runParametersC"></span><span class="target" id="id1"></span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">RunParameters</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="sig-name descname"><span class="n"><span class="pre">runParameters</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><a class="headerlink" href="#_CPPv4NK6cepgen13EventImporter13runParametersEv" title="Link to this definition">#</a><br /></dt>
+<dd><p>List of run parameters. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4I0EN6cepgen13EventImporter6engineEP1Tv">
+<span id="_CPPv3I0EN6cepgen13EventImporter6engineEv"></span><span id="_CPPv2I0EN6cepgen13EventImporter6engineEv"></span><span class="k"><span class="pre">template</span></span><span class="p"><span class="pre">&lt;</span></span><span class="k"><span class="pre">typename</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">T</span></span></span><span class="p"><span class="pre">&gt;</span></span><br /><span class="target" id="id2"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv4I0EN6cepgen13EventImporter6engineEP1Tv" title="cepgen::EventImporter::engine::T"><span class="n"><span class="pre">T</span></span></a><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="sig-name descname"><span class="n"><span class="pre">engine</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4I0EN6cepgen13EventImporter6engineEP1Tv" title="Link to this definition">#</a><br /></dt>
+<dd><p>Retrieve the engine object. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4NK6cepgen13EventImporter4nameEv">
+<span id="_CPPv3NK6cepgen13EventImporter4nameEv"></span><span id="_CPPv2NK6cepgen13EventImporter4nameEv"></span><span id="cepgen::EventImporter::nameC"></span><span class="target" id="id3"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="sig-name descname"><span class="n"><span class="pre">name</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><a class="headerlink" href="#_CPPv4NK6cepgen13EventImporter4nameEv" title="Link to this definition">#</a><br /></dt>
+<dd><p>Module unique indexing name. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4NK6cepgen13EventImportereqERK13SteeredObject">
+<span id="_CPPv3NK6cepgen13EventImportereqERK13SteeredObject"></span><span id="_CPPv2NK6cepgen13EventImportereqERK13SteeredObject"></span><span id="cepgen::EventImporter::eq-operator__SteeredObjectCRC"></span><span class="target" id="id4"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="k"><span class="pre">operator</span></span><span class="o"><span class="pre">==</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">SteeredObject</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">oth</span></span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><a class="headerlink" href="#_CPPv4NK6cepgen13EventImportereqERK13SteeredObject" title="Link to this definition">#</a><br /></dt>
+<dd><p>Equality operator. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4NK6cepgen13EventImporterneERK13SteeredObject">
+<span id="_CPPv3NK6cepgen13EventImporterneERK13SteeredObject"></span><span id="_CPPv2NK6cepgen13EventImporterneERK13SteeredObject"></span><span id="cepgen::EventImporter::neq-operator__SteeredObjectCRC"></span><span class="target" id="id5"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="k"><span class="pre">operator</span></span><span class="o"><span class="pre">!=</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">SteeredObject</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">oth</span></span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><a class="headerlink" href="#_CPPv4NK6cepgen13EventImporterneERK13SteeredObject" title="Link to this definition">#</a><br /></dt>
+<dd><p>Inequality operator. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4NK6cepgen13EventImporter10parametersEv">
+<span id="_CPPv3NK6cepgen13EventImporter10parametersEv"></span><span id="_CPPv2NK6cepgen13EventImporter10parametersEv"></span><span id="cepgen::EventImporter::parametersC"></span><span class="target" id="id6"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="k"><span class="pre">virtual</span></span><span class="w"> </span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">ParametersList</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="sig-name descname"><span class="n"><span class="pre">parameters</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="k"><span class="pre">override</span></span><a class="headerlink" href="#_CPPv4NK6cepgen13EventImporter10parametersEv" title="Link to this definition">#</a><br /></dt>
+<dd><p>Module user-defined parameters. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N6cepgen13EventImporter13setParametersERK14ParametersList">
+<span id="_CPPv3N6cepgen13EventImporter13setParametersERK14ParametersList"></span><span id="_CPPv2N6cepgen13EventImporter13setParametersERK14ParametersList"></span><span id="cepgen::EventImporter::setParameters__ParametersListCR"></span><span class="target" id="id7"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="k"><span class="pre">virtual</span></span><span class="w"> </span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">setParameters</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">ParametersList</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">params</span></span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">override</span></span><a class="headerlink" href="#_CPPv4N6cepgen13EventImporter13setParametersERK14ParametersList" title="Link to this definition">#</a><br /></dt>
+<dd><p>Set module parameters. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N6cepgen13EventImporter22setDescribedParametersERK14ParametersList">
+<span id="_CPPv3N6cepgen13EventImporter22setDescribedParametersERK14ParametersList"></span><span id="_CPPv2N6cepgen13EventImporter22setDescribedParametersERK14ParametersList"></span><span id="cepgen::EventImporter::setDescribedParameters__ParametersListCR"></span><span class="target" id="id8"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">setDescribedParameters</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">ParametersList</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">params_orig</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N6cepgen13EventImporter22setDescribedParametersERK14ParametersList" title="Link to this definition">#</a><br /></dt>
+<dd><p>Set (documented) module parameters. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4NK6cepgen13EventImporter14singleThreadedEv">
+<span id="_CPPv3NK6cepgen13EventImporter14singleThreadedEv"></span><span id="_CPPv2NK6cepgen13EventImporter14singleThreadedEv"></span><span id="cepgen::EventImporter::singleThreadedC"></span><span class="target" id="id9"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="k"><span class="pre">virtual</span></span><span class="w"> </span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">singleThreaded</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><a class="headerlink" href="#_CPPv4NK6cepgen13EventImporter14singleThreadedEv" title="Link to this definition">#</a><br /></dt>
+<dd><p>Is module intended for one single thread at a time? </p>
+</dd></dl>
+
+</div>
+</dd></dl>
+
+</div>
+</section>
+<section id="event-modifier">
+<h3>Event modifier<a class="headerlink" href="#event-modifier" title="Link to this heading">#</a></h3>
+<p>Event modifiers are basic building blocks for e.g. hadronisation algorithms interfaces, or treatment algorithms to match one event content definition to another.
+They are fully described in the <a class="reference internal" href="event-modifiers.html"><span class="std std-doc">Event modification algorithms</span></a> section of this documentation.</p>
+</section>
+<section id="event-exporter">
+<h3>Event exporter<a class="headerlink" href="#event-exporter" title="Link to this heading">#</a></h3>
+<p>Event exporters, or output modules are providing an interface to major output formats definitions and writers.
+Again, a full documentation of this sub-class can be found in the <a class="reference internal" href="output-formats.html"><span class="std std-doc">Output formats</span></a> section.</p>
+</section>
+<section id="event-browser">
+<span id="string-based-event-accessors"></span><h3>String-based event accessors<a class="headerlink" href="#event-browser" title="Link to this heading">#</a></h3>
+<div class="versionadded">
+<p><span class="versionmodified added">Added in version 0.9.7.</span></p>
+</div>
+<p>The <a class="reference external" href="/docs/classcepgen_1_1utils_1_1EventBrowser.html">cepgen::utils::EventBrowser</a> object was introduced to allow an easier interaction to all its attributes, either at the event level, or for each of its individual particles (single, or combined) and momenta.</p>
+<p>It can be used the following way:</p>
+<div class="highlight-cpp notranslate"><div class="highlight"><pre><span></span><span class="cp">#include</span><span class="w"> </span><span class="cpf">&lt;CepGen/EventFilter/EventBrowser.h&gt;</span>
+
+<span class="kt">int</span><span class="w"> </span><span class="nf">main</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="k">auto</span><span class="w"> </span><span class="n">evt</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">cepgen</span><span class="o">::</span><span class="n">Event</span><span class="p">();</span>
+<span class="w">    </span><span class="c1">//... define event attributes</span>
+
+<span class="w">    </span><span class="k">auto</span><span class="w"> </span><span class="n">browser</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">cepgen</span><span class="o">::</span><span class="n">utils</span><span class="o">::</span><span class="n">EventBrowser</span><span class="p">();</span>
+<span class="w">    </span><span class="k">const</span><span class="w"> </span><span class="kt">double</span><span class="w"> </span><span class="n">variable_value</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">browser</span><span class="p">.</span><span class="n">get</span><span class="p">(</span><span class="n">evt</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;variable&quot;</span><span class="p">);</span>
+
+<span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="p">}</span>
+</pre></div>
+</div>
+<p>where the <code class="docutils literal notranslate"><span class="pre">variable</span></code> string can follow one of the three following conventions:</p>
+<ul>
+<li><p><code class="docutils literal notranslate"><span class="pre">var</span></code> for event-level information (e.g. diffractive outgoing proton state multiplicity)</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">var(role)</span></code> for the retrieval of a single particle with a given role.</p>
+<p>These particle roles may be one of the followings:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">ib1</span></code> and <code class="docutils literal notranslate"><span class="pre">ib2</span></code> (resp. <code class="docutils literal notranslate"><span class="pre">ob1</span></code> and <code class="docutils literal notranslate"><span class="pre">ob2</span></code>) for the incoming (resp. outgoing) beam kinematics,</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">pa1</span></code> and <code class="docutils literal notranslate"><span class="pre">pa2</span></code> for the parton/initiator particle emitted from the first/second incoming beam particle respectively,</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">cs</span></code> for the two-parton/initators system, and</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">int</span></code> for any intermediate <span class="math notranslate nohighlight">\(s\)</span>-channel particle exchange (depending on the process),</p></li>
+</ul>
+<p>as documented in</p>
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N6cepgen5utils12EventBrowser9role_str_E">
+<span id="_CPPv3N6cepgen5utils12EventBrowser9role_str_E"></span><span id="_CPPv2N6cepgen5utils12EventBrowser9role_str_E"></span><span id="cepgen::utils::EventBrowser::role_str___std::unordered_map:ss.Particle::Role:C"></span><span class="target" id="classcepgen_1_1utils_1_1EventBrowser_1a3f9166dc3adf0681c9da28aedd74b016"></span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">unordered_map</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv4N6cepgen8ParticleE" title="cepgen::Particle"><span class="n"><span class="pre">Particle</span></span></a><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">Role</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="sig-prename descclassname"><span class="n"><span class="pre">cepgen</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">utils</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">EventBrowser</span></span><span class="p"><span class="pre">::</span></span></span><span class="sig-name descname"><span class="n"><span class="pre">role_str_</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="p"><span class="pre">{</span></span><span class="s"><span class="pre">&quot;ib1&quot;</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv4N6cepgen8ParticleE" title="cepgen::Particle"><span class="n"><span class="pre">Particle</span></span></a><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">Role</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">IncomingBeam1</span></span><span class="p"><span class="pre">}</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="s"><span class="pre">&quot;ib2&quot;</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv4N6cepgen8ParticleE" title="cepgen::Particle"><span class="n"><span class="pre">Particle</span></span></a><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">Role</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">IncomingBeam2</span></span><span class="p"><span class="pre">}</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="s"><span class="pre">&quot;ob1&quot;</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv4N6cepgen8ParticleE" title="cepgen::Particle"><span class="n"><span class="pre">Particle</span></span></a><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">Role</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">OutgoingBeam1</span></span><span class="p"><span class="pre">}</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="s"><span class="pre">&quot;ob2&quot;</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv4N6cepgen8ParticleE" title="cepgen::Particle"><span class="n"><span class="pre">Particle</span></span></a><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">Role</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">OutgoingBeam2</span></span><span class="p"><span class="pre">}</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="s"><span class="pre">&quot;pa1&quot;</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv4N6cepgen8ParticleE" title="cepgen::Particle"><span class="n"><span class="pre">Particle</span></span></a><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">Role</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">Parton1</span></span><span class="p"><span class="pre">}</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="s"><span class="pre">&quot;pa2&quot;</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv4N6cepgen8ParticleE" title="cepgen::Particle"><span class="n"><span class="pre">Particle</span></span></a><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">Role</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">Parton2</span></span><span class="p"><span class="pre">}</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="s"><span class="pre">&quot;cs&quot;</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv4N6cepgen8ParticleE" title="cepgen::Particle"><span class="n"><span class="pre">Particle</span></span></a><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">Role</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">CentralSystem</span></span><span class="p"><span class="pre">}</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="s"><span class="pre">&quot;int&quot;</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv4N6cepgen8ParticleE" title="cepgen::Particle"><span class="n"><span class="pre">Particle</span></span></a><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">Role</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">Intermediate</span></span><span class="p"><span class="pre">}</span></span><span class="p"><span class="pre">}</span></span><a class="headerlink" href="#_CPPv4N6cepgen5utils12EventBrowser9role_str_E" title="Link to this definition">#</a><br /></dt>
+<dd></dd></dl>
+
+</li>
+<li><p><code class="docutils literal notranslate"><span class="pre">var(id)</span></code> for the retrieval of a single particle with a given integer identifier</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">var(role1,role2)</span></code> or <code class="docutils literal notranslate"><span class="pre">var(id1,id2)</span></code> for the multi-particles kinematics correlation.</p></li>
+</ul>
+<p>The following momentum-based variables <code class="docutils literal notranslate"><span class="pre">var</span></code> are currently handled, either for single particle or combined multi-particles systems:</p>
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N6cepgen5utils12EventBrowser10m_mom_str_E">
+<span id="_CPPv3N6cepgen5utils12EventBrowser10m_mom_str_E"></span><span id="_CPPv2N6cepgen5utils12EventBrowser10m_mom_str_E"></span><span id="cepgen::utils::EventBrowser::m_mom_str___std::unordered_map:ss.pMethod:C"></span><span class="target" id="classcepgen_1_1utils_1_1EventBrowser_1ad73f03a8b70f2376c94fe8b5813c8649"></span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">unordered_map</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="n"><span class="pre">pMethod</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="sig-prename descclassname"><span class="n"><span class="pre">cepgen</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">utils</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">EventBrowser</span></span><span class="p"><span class="pre">::</span></span></span><span class="sig-name descname"><span class="n"><span class="pre">m_mom_str_</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="p"><span class="pre">{</span></span><span class="s"><span class="pre">&quot;px&quot;</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="o"><span class="pre">&amp;</span></span><span class="n"><span class="pre">Momentum</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">px</span></span><span class="p"><span class="pre">}</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="s"><span class="pre">&quot;py&quot;</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="o"><span class="pre">&amp;</span></span><span class="n"><span class="pre">Momentum</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">py</span></span><span class="p"><span class="pre">}</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="s"><span class="pre">&quot;pz&quot;</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="o"><span class="pre">&amp;</span></span><span class="n"><span class="pre">Momentum</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">pz</span></span><span class="p"><span class="pre">}</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="s"><span class="pre">&quot;pt&quot;</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="o"><span class="pre">&amp;</span></span><span class="n"><span class="pre">Momentum</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">pt</span></span><span class="p"><span class="pre">}</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="s"><span class="pre">&quot;pt2&quot;</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="o"><span class="pre">&amp;</span></span><span class="n"><span class="pre">Momentum</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">pt2</span></span><span class="p"><span class="pre">}</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="s"><span class="pre">&quot;eta&quot;</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="o"><span class="pre">&amp;</span></span><span class="n"><span class="pre">Momentum</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">eta</span></span><span class="p"><span class="pre">}</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="s"><span class="pre">&quot;phi&quot;</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="o"><span class="pre">&amp;</span></span><span class="n"><span class="pre">Momentum</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">phi</span></span><span class="p"><span class="pre">}</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="s"><span class="pre">&quot;m&quot;</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="o"><span class="pre">&amp;</span></span><span class="n"><span class="pre">Momentum</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">mass</span></span><span class="p"><span class="pre">}</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="s"><span class="pre">&quot;m2&quot;</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="o"><span class="pre">&amp;</span></span><span class="n"><span class="pre">Momentum</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">mass2</span></span><span class="p"><span class="pre">}</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="s"><span class="pre">&quot;mt&quot;</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="o"><span class="pre">&amp;</span></span><span class="n"><span class="pre">Momentum</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">massT</span></span><span class="p"><span class="pre">}</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="s"><span class="pre">&quot;mt2&quot;</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="o"><span class="pre">&amp;</span></span><span class="n"><span class="pre">Momentum</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">massT2</span></span><span class="p"><span class="pre">}</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="s"><span class="pre">&quot;e&quot;</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="o"><span class="pre">&amp;</span></span><span class="n"><span class="pre">Momentum</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">energy</span></span><span class="p"><span class="pre">}</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="s"><span class="pre">&quot;e2&quot;</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="o"><span class="pre">&amp;</span></span><span class="n"><span class="pre">Momentum</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">energy2</span></span><span class="p"><span class="pre">}</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="s"><span class="pre">&quot;et&quot;</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="o"><span class="pre">&amp;</span></span><span class="n"><span class="pre">Momentum</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">energyT</span></span><span class="p"><span class="pre">}</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="s"><span class="pre">&quot;et2&quot;</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="o"><span class="pre">&amp;</span></span><span class="n"><span class="pre">Momentum</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">energyT2</span></span><span class="p"><span class="pre">}</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="s"><span class="pre">&quot;p&quot;</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="o"><span class="pre">&amp;</span></span><span class="n"><span class="pre">Momentum</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">p</span></span><span class="p"><span class="pre">}</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="s"><span class="pre">&quot;p2&quot;</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="o"><span class="pre">&amp;</span></span><span class="n"><span class="pre">Momentum</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">p2</span></span><span class="p"><span class="pre">}</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="s"><span class="pre">&quot;th&quot;</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="o"><span class="pre">&amp;</span></span><span class="n"><span class="pre">Momentum</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">theta</span></span><span class="p"><span class="pre">}</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="s"><span class="pre">&quot;y&quot;</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="o"><span class="pre">&amp;</span></span><span class="n"><span class="pre">Momentum</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">rapidity</span></span><span class="p"><span class="pre">}</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="s"><span class="pre">&quot;beta&quot;</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="o"><span class="pre">&amp;</span></span><span class="n"><span class="pre">Momentum</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">beta</span></span><span class="p"><span class="pre">}</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="s"><span class="pre">&quot;gamma&quot;</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="o"><span class="pre">&amp;</span></span><span class="n"><span class="pre">Momentum</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">gamma</span></span><span class="p"><span class="pre">}</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="s"><span class="pre">&quot;gamma2&quot;</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="o"><span class="pre">&amp;</span></span><span class="n"><span class="pre">Momentum</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">gamma2</span></span><span class="p"><span class="pre">}</span></span><span class="p"><span class="pre">}</span></span><a class="headerlink" href="#_CPPv4N6cepgen5utils12EventBrowser10m_mom_str_E" title="Link to this definition">#</a><br /></dt>
+<dd><p>Mapping of string variables to momentum getter methods. </p>
+</dd></dl>
+
+<p>In addition, particles momenta’s correlations can be accessed through the following keywords:</p>
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N6cepgen5utils12EventBrowser14m_two_mom_str_E">
+<span id="_CPPv3N6cepgen5utils12EventBrowser14m_two_mom_str_E"></span><span id="_CPPv2N6cepgen5utils12EventBrowser14m_two_mom_str_E"></span><span id="cepgen::utils::EventBrowser::m_two_mom_str___std::unordered_map:ss.pMethodOth:C"></span><span class="target" id="classcepgen_1_1utils_1_1EventBrowser_1a3de8de3ce75778a052fa15408adcafbf"></span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">unordered_map</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="n"><span class="pre">pMethodOth</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="sig-prename descclassname"><span class="n"><span class="pre">cepgen</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">utils</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">EventBrowser</span></span><span class="p"><span class="pre">::</span></span></span><span class="sig-name descname"><span class="n"><span class="pre">m_two_mom_str_</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="p"><span class="pre">{</span></span><span class="s"><span class="pre">&quot;deta&quot;</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="o"><span class="pre">&amp;</span></span><span class="n"><span class="pre">Momentum</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">deltaEta</span></span><span class="p"><span class="pre">}</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="s"><span class="pre">&quot;dphi&quot;</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="o"><span class="pre">&amp;</span></span><span class="n"><span class="pre">Momentum</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">deltaPhi</span></span><span class="p"><span class="pre">}</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="s"><span class="pre">&quot;dpt&quot;</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="o"><span class="pre">&amp;</span></span><span class="n"><span class="pre">Momentum</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">deltaPt</span></span><span class="p"><span class="pre">}</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="s"><span class="pre">&quot;dr&quot;</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="o"><span class="pre">&amp;</span></span><span class="n"><span class="pre">Momentum</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">deltaR</span></span><span class="p"><span class="pre">}</span></span><span class="p"><span class="pre">}</span></span><a class="headerlink" href="#_CPPv4N6cepgen5utils12EventBrowser14m_two_mom_str_E" title="Link to this definition">#</a><br /></dt>
+<dd></dd></dl>
+
+</section>
+</section>
+</section>
+
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="cards-python.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Python configurations</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="event-modifiers.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Event modification algorithms</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#event-content-object">Event content object</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#particle-properties">Particle properties</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen8ParticleE"><code class="docutils literal notranslate"><span class="pre">cepgen::Particle</span></code></a><ul class="nav section-nav flex-column">
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen8Particle6StatusE"><code class="docutils literal notranslate"><span class="pre">Status</span></code></a><ul class="nav section-nav flex-column">
+<li class="toc-h6 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen8Particle6Status18PrimordialIncomingE"><code class="docutils literal notranslate"><span class="pre">PrimordialIncoming</span></code></a></li>
+<li class="toc-h6 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen8Particle6Status14DebugResonanceE"><code class="docutils literal notranslate"><span class="pre">DebugResonance</span></code></a></li>
+<li class="toc-h6 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen8Particle6Status9ResonanceE"><code class="docutils literal notranslate"><span class="pre">Resonance</span></code></a></li>
+<li class="toc-h6 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen8Particle6Status10FragmentedE"><code class="docutils literal notranslate"><span class="pre">Fragmented</span></code></a></li>
+<li class="toc-h6 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen8Particle6Status10PropagatorE"><code class="docutils literal notranslate"><span class="pre">Propagator</span></code></a></li>
+<li class="toc-h6 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen8Particle6Status8IncomingE"><code class="docutils literal notranslate"><span class="pre">Incoming</span></code></a></li>
+<li class="toc-h6 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen8Particle6Status9UndefinedE"><code class="docutils literal notranslate"><span class="pre">Undefined</span></code></a></li>
+<li class="toc-h6 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen8Particle6Status10FinalStateE"><code class="docutils literal notranslate"><span class="pre">FinalState</span></code></a></li>
+<li class="toc-h6 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen8Particle6Status9UndecayedE"><code class="docutils literal notranslate"><span class="pre">Undecayed</span></code></a></li>
+<li class="toc-h6 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen8Particle6Status12UnfragmentedE"><code class="docutils literal notranslate"><span class="pre">Unfragmented</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen8Particle8ParticleE4Role7pdgid_t6Status"><code class="docutils literal notranslate"><span class="pre">Particle()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK6cepgen8ParticleltERK8Particle"><code class="docutils literal notranslate"><span class="pre">operator&lt;()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK6cepgen8ParticleeqERK8Particle"><code class="docutils literal notranslate"><span class="pre">operator==()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK6cepgen8Particle2idEv"><code class="docutils literal notranslate"><span class="pre">id()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK6cepgen8Particle6chargeEv"><code class="docutils literal notranslate"><span class="pre">charge()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK6cepgen8Particle4roleEv"><code class="docutils literal notranslate"><span class="pre">role()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK6cepgen8Particle6statusEv"><code class="docutils literal notranslate"><span class="pre">status()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen8Particle9setStatusEi"><code class="docutils literal notranslate"><span class="pre">setStatus()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen8Particle8setPdgIdE7pdgid_ts"><code class="docutils literal notranslate"><span class="pre">setPdgId()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK6cepgen8Particle5pdgIdEv"><code class="docutils literal notranslate"><span class="pre">pdgId()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK6cepgen8Particle12integerPdgIdEv"><code class="docutils literal notranslate"><span class="pre">integerPdgId()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK6cepgen8Particle12polarisationEv"><code class="docutils literal notranslate"><span class="pre">polarisation()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen8Particle15setPolarisationEf"><code class="docutils literal notranslate"><span class="pre">setPolarisation()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen8Particle8momentumEv"><code class="docutils literal notranslate"><span class="pre">momentum()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen8Particle11setMomentumERK8Momentumb"><code class="docutils literal notranslate"><span class="pre">setMomentum()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen8Particle11setMomentumEdddd"><code class="docutils literal notranslate"><span class="pre">setMomentum()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen8Particle11setMomentumEAL4E_d"><code class="docutils literal notranslate"><span class="pre">setMomentum()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK6cepgen8Particle5validEv"><code class="docutils literal notranslate"><span class="pre">valid()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK6cepgen8Particle7primaryEv"><code class="docutils literal notranslate"><span class="pre">primary()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen8Particle9addMotherER8Particle"><code class="docutils literal notranslate"><span class="pre">addMother()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK6cepgen8Particle7mothersEv"><code class="docutils literal notranslate"><span class="pre">mothers()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen8Particle7mothersEv"><code class="docutils literal notranslate"><span class="pre">mothers()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen8Particle8addChildER8Particle"><code class="docutils literal notranslate"><span class="pre">addChild()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK6cepgen8Particle8childrenEv"><code class="docutils literal notranslate"><span class="pre">children()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen8Particle8childrenEv"><code class="docutils literal notranslate"><span class="pre">children()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen8ParticlelsERNSt7ostreamERK6Status"><code class="docutils literal notranslate"><span class="pre">operator&lt;&lt;</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen8ParticlelsERNSt7ostreamERK4Role"><code class="docutils literal notranslate"><span class="pre">operator&lt;&lt;</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen8ParticlelsERNSt7ostreamERK8Particle"><code class="docutils literal notranslate"><span class="pre">operator&lt;&lt;</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#event-properties">Event properties</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#event-accessors">Event accessors</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen12EventHandlerE"><code class="docutils literal notranslate"><span class="pre">cepgen::EventHandler</span></code></a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen12EventHandler10initialiseERK13RunParameters"><code class="docutils literal notranslate"><span class="pre">initialise()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK6cepgen12EventHandler13runParametersEv"><code class="docutils literal notranslate"><span class="pre">runParameters()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4I0EN6cepgen12EventHandler6engineEP1Tv"><code class="docutils literal notranslate"><span class="pre">engine()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK6cepgen12EventHandler4nameEv"><code class="docutils literal notranslate"><span class="pre">name()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK6cepgen12EventHandlereqERK13SteeredObject"><code class="docutils literal notranslate"><span class="pre">operator==()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK6cepgen12EventHandlerneERK13SteeredObject"><code class="docutils literal notranslate"><span class="pre">operator!=()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK6cepgen12EventHandler10parametersEv"><code class="docutils literal notranslate"><span class="pre">parameters()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen12EventHandler13setParametersERK14ParametersList"><code class="docutils literal notranslate"><span class="pre">setParameters()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen12EventHandler22setDescribedParametersERK14ParametersList"><code class="docutils literal notranslate"><span class="pre">setDescribedParameters()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK6cepgen12EventHandler14singleThreadedEv"><code class="docutils literal notranslate"><span class="pre">singleThreaded()</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#event-importer">Event importer</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen13EventImporterE"><code class="docutils literal notranslate"><span class="pre">cepgen::EventImporter</span></code></a><ul class="nav section-nav flex-column">
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen13EventImporterrsER5Event"><code class="docutils literal notranslate"><span class="pre">operator&gt;&gt;()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK6cepgen13EventImporter12crossSectionEv"><code class="docutils literal notranslate"><span class="pre">crossSection()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen13EventImporter10initialiseERK13RunParameters"><code class="docutils literal notranslate"><span class="pre">initialise()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK6cepgen13EventImporter13runParametersEv"><code class="docutils literal notranslate"><span class="pre">runParameters()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4I0EN6cepgen13EventImporter6engineEP1Tv"><code class="docutils literal notranslate"><span class="pre">engine()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK6cepgen13EventImporter4nameEv"><code class="docutils literal notranslate"><span class="pre">name()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK6cepgen13EventImportereqERK13SteeredObject"><code class="docutils literal notranslate"><span class="pre">operator==()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK6cepgen13EventImporterneERK13SteeredObject"><code class="docutils literal notranslate"><span class="pre">operator!=()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK6cepgen13EventImporter10parametersEv"><code class="docutils literal notranslate"><span class="pre">parameters()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen13EventImporter13setParametersERK14ParametersList"><code class="docutils literal notranslate"><span class="pre">setParameters()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen13EventImporter22setDescribedParametersERK14ParametersList"><code class="docutils literal notranslate"><span class="pre">setDescribedParameters()</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK6cepgen13EventImporter14singleThreadedEv"><code class="docutils literal notranslate"><span class="pre">singleThreaded()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#event-modifier">Event modifier</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#event-exporter">Event exporter</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#event-browser">String-based event accessors</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen5utils12EventBrowser9role_str_E"><code class="docutils literal notranslate"><span class="pre">role_str_</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen5utils12EventBrowser10m_mom_str_E"><code class="docutils literal notranslate"><span class="pre">m_mom_str_</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen5utils12EventBrowser14m_two_mom_str_E"><code class="docutils literal notranslate"><span class="pre">m_two_mom_str_</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By Laurent Forthomme
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2013-2026, the CepGen Collaboration.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="_static/scripts/bootstrap.js?digest=90905a2f556bf617f1a9"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=90905a2f556bf617f1a9"></script>
+
+<!-- Matomo -->
+<script>
+  var _paq = window._paq = window._paq || [];
+  /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+  _paq.push(['trackPageView']);
+  _paq.push(['enableLinkTracking']);
+  (function() {
+    var u="https://track.laufor.cloud/";
+    _paq.push(['setTrackerUrl', u+'matomo.php']);
+    _paq.push(['setSiteId', '1']);
+    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+    g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+  })();
+</script>
+<!-- End Matomo Code -->
+
+  </body>
+</html>

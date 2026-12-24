@@ -1,0 +1,499 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="./" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Validation &#8212; CepGen  documentation</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=90905a2f556bf617f1a9" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=90905a2f556bf617f1a9" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=a746c00c" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=4418a689" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="_static/hacks.css?v=171731b5" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="_static/scripts/fontawesome.js?digest=90905a2f556bf617f1a9"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=90905a2f556bf617f1a9" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=90905a2f556bf617f1a9" />
+
+    <script src="_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="_static/togglebutton.js?v=b8b12719"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>window.MathJax = {"tex": {"inlineMath": [["\\(", "\\)"]], "displayMath": [["\\[", "\\]"]], "processEscapes": true, "macros": {"Pom": "{\\rm I\\!P}", "Reg": "{\\rm I\\!R}", "gg": ["{\\gamma\\gamma\\rightarrow #1}", 1], "ggx": "{\\gg{X}}", "ggll": "{\\gg{\\ell^+\\ell^-}}", "ggff": "{\\gg{f\\bar f}}", "ggww": "{\\gg{W^+W^-}}", "kt": "{k_{\\rm T}}", "pt": "{p_{\\rm T}}", "tot": "{\\rm tot}", "vecqt": "{\\bf q_{\\rm T}}", "xbj": "{x_{\\rm Bj}}"}}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'processes-comparisons';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="Development of new processes" href="processes-devel.html" />
+    <link rel="prev" title="Factorised processes: catalogue" href="processes-central.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="_static/searchtools.js"></script>
+    <script src="_static/language_data.js"></script>
+    <script src="searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search..."
+         aria-label="Search..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+<header id="pst-header" class="bd-header d-none" aria-hidden="true"></header>
+
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="index.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="_static/small-cepgen-logo.png" class="logo__image only-light" alt="CepGen  documentation - Home"/>
+    <img src="_static/small-cepgen-logo-dark.png" class="logo__image only-dark pst-js-only" alt="CepGen  documentation - Home"/>
+  
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Basics:</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference external" href="https://github.com/cepgen/cepgen/releases">Downloads</a></li>
+<li class="toctree-l1"><a class="reference internal" href="changelog.html">Changelog</a></li>
+<li class="toctree-l1"><a class="reference internal" href="install.html">Installation procedure</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usage.html">General usage</a></li>
+<li class="toctree-l1"><a class="reference internal" href="raw-modules.html">Modules parameters</a></li>
+<li class="toctree-l1"><a class="reference internal" href="zz-bibliography.html">Bibliography</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://cepgen.hepforge.org/docs">Reference</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Configuration:</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="cards-python.html">Python configurations</a></li>
+<li class="toctree-l1"><a class="reference internal" href="event.html">Event content definition</a></li>
+<li class="toctree-l1"><a class="reference internal" href="event-modifiers.html">Event modification algorithms</a></li>
+<li class="toctree-l1"><a class="reference internal" href="output-formats.html">Output formats</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Processes:</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="processes.html">General concepts</a></li>
+<li class="toctree-l1"><a class="reference internal" href="processes-lpair.html">LPAIR</a></li>
+<li class="toctree-l1"><a class="reference internal" href="processes-factorised.html">Factorised processes: formalism</a></li>
+<li class="toctree-l1"><a class="reference internal" href="processes-central.html">Factorised processes: catalogue</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">Validation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="processes-devel.html">Development of new processes</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Advanced usage:</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="structure-functions.html">Structure functions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="survival-factors.html">Gap survival factors</a></li>
+<li class="toctree-l1"><a class="reference internal" href="helicity-amplitudes.html">Helicity amplitudes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="integrators.html">Monte Carlo numerical integrators</a></li>
+<li class="toctree-l1"><a class="reference internal" href="random-generators.html">Random number generators</a></li>
+<li class="toctree-l1"><a class="reference internal" href="processes-madgraph.html">MG5_aMC@NLO interface</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cards-lpair.html">LPAIR-like steering cards</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+<a href="https://github.com/cepgen/cepgen" target="_blank"
+   class="btn btn-sm btn-source-repository-button"
+   title="Source repository"
+   data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+
+</a>
+
+
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+  </ul>
+</div>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Validation</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ggll-production-in-pp-collisions"><span class="math notranslate nohighlight">\(\ggll\)</span> production in pp collisions</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#kt-factorised-matrix-elements-and-lpair"><span class="math notranslate nohighlight">\(\kt\)</span>-factorised matrix elements and LPAIR</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#collinear-factorisation">Collinear factorisation</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ggll-production-in-ep-collisions"><span class="math notranslate nohighlight">\(\ggll\)</span> production in ep collisions</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#elastic-gamma-gamma-productions-for-various-beams">Elastic <span class="math notranslate nohighlight">\(\gamma\gamma\)</span> productions for various beams</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pomeron-induced-quark-pairs">Pomeron-induced quark pairs</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#validation-scalar-pairs">Charged scalar pairs</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#tmdlib-photon-fluxes">TMDlib photon fluxes</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#validation-hadronisers">Remnants fragmentation</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#other-validations">Other validations</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section id="validation">
+<h1>Validation<a class="headerlink" href="#validation" title="Link to this heading">#</a></h1>
+<p>The plots below are produced by the validation tests of the CepGen continuous integration, run for every change of its main branch, and are refreshed with every rebuild of this website.
+Each of them compares the distributions of the central system obtained with several implementations of a same process, or with several modellings of its ingredients, one of them being taken as a reference.
+Whenever available, the cross sections computed for each sample, and the <span class="math notranslate nohighlight">\(\chi^2\)</span> tests of all distributions with respect to the reference sample, are also given.</p>
+<p>Click on any plot to retrieve it in PDF format.</p>
+<section id="ggll-production-in-pp-collisions">
+<h2><span class="math notranslate nohighlight">\(\ggll\)</span> production in pp collisions<a class="headerlink" href="#ggll-production-in-pp-collisions" title="Link to this heading">#</a></h2>
+<section id="kt-factorised-matrix-elements-and-lpair">
+<h3><span class="math notranslate nohighlight">\(\kt\)</span>-factorised matrix elements and LPAIR<a class="headerlink" href="#kt-factorised-matrix-elements-and-lpair" title="Link to this heading">#</a></h3>
+<p>The <a class="reference internal" href="processes-lpair.html"><span class="std std-doc">LPAIR</span></a> full matrix element is compared with the three <a class="reference internal" href="processes-central.html#ggff-process"><span class="std std-ref">matrix element computation methods</span></a> of the <span class="math notranslate nohighlight">\(\kt\)</span>-factorised <code class="docutils literal notranslate"><span class="pre">pptoff</span></code> process, and with the on-shell matrix element <a class="reference internal" href="processes-devel.html#python-interface"><span class="std std-ref">written in Python</span></a> (<code class="docutils literal notranslate"><span class="pre">python</span></code> sample), at <span class="math notranslate nohighlight">\(\sqrt s\)</span> = 14 TeV.</p>
+<div class="cg-validation"><p class="cg-validation-provenance">Produced by CepGen <a href="https://github.com/cepgen/cepgen/commit/fd9f32cadb8fd69776f96826df41743d99cfb4d2"><code>fd9f32ca</code></a>, <a href="https://github.com/cepgen/cepgen/actions/runs/51390705487">CI run</a>, 2026-12-23 17:31 UTC.</p><div class="cg-validation-set mathjax_process"><p class="cg-validation-title">\(\mathrm{SD}^{+}\) \(\gamma\gamma \rightarrow l^{+}l^{-}\) (14 TeV), \(p_{T}^{l} &gt;\) 10 GeV, \(k_{T}\)</p><table class="cg-validation-samples"><thead><tr><th>Sample</th><th>Cross section (pb)</th></tr></thead><tbody><tr><td>lpair (reference)</td><td>2.2695 ± 0.011</td></tr><tr><td>pptoff&lt;method:0</td><td>2.5618 ± 0.022</td></tr><tr><td>pptoff&lt;method:1</td><td>2.5144 ± 0.028</td></tr><tr><td>pptoff&lt;method:2</td><td>2.4724 ± 0.035</td></tr><tr><td>python</td><td>2.5978 ± 0.026</td></tr></tbody></table><div class="cg-validation-grid"><figure class="cg-validation-plot"><a href="_static/validation/comparison_dilepton_kt_acop.pdf"><img src="_static/validation/comparison_dilepton_kt_acop.png" loading="lazy" alt="\(1-|\Delta\phi(l^{+}l^{-})/\pi|\)"></a><figcaption>\(1-|\Delta\phi(l^{+}l^{-})/\pi|\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_dilepton_kt_etalead.pdf"><img src="_static/validation/comparison_dilepton_kt_etalead.png" loading="lazy" alt="\(\eta^{lead}\)"></a><figcaption>\(\eta^{lead}\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_dilepton_kt_etasublead.pdf"><img src="_static/validation/comparison_dilepton_kt_etasublead.png" loading="lazy" alt="\(\eta^{sublead}\)"></a><figcaption>\(\eta^{sublead}\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_dilepton_kt_invmass.pdf"><img src="_static/validation/comparison_dilepton_kt_invmass.png" loading="lazy" alt="\(m(l^{+}l^{-})\) (GeV)"></a><figcaption>\(m(l^{+}l^{-})\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_dilepton_kt_mx.pdf"><img src="_static/validation/comparison_dilepton_kt_mx.png" loading="lazy" alt="\(M_{X}\) (GeV)"></a><figcaption>\(M_{X}\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_dilepton_kt_ptlead.pdf"><img src="_static/validation/comparison_dilepton_kt_ptlead.png" loading="lazy" alt="\(p_{T}^{lead}\) (GeV)"></a><figcaption>\(p_{T}^{lead}\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_dilepton_kt_ptpair.pdf"><img src="_static/validation/comparison_dilepton_kt_ptpair.png" loading="lazy" alt="\(p_{T}(l^{+}l^{-})\) (GeV)"></a><figcaption>\(p_{T}(l^{+}l^{-})\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_dilepton_kt_ptsublead.pdf"><img src="_static/validation/comparison_dilepton_kt_ptsublead.png" loading="lazy" alt="\(p_{T}^{sublead}\) (GeV)"></a><figcaption>\(p_{T}^{sublead}\) (GeV)</figcaption></figure></div><details class="cg-validation-chi2"><summary>\(\chi^2\) tests with respect to <em>lpair</em> (values above 3 per degree of freedom highlighted)</summary><table><thead><tr><th>Distribution</th><th>Sample</th><th>\(\chi^2\)/ndf</th></tr></thead><tbody><tr><td>\(1-|\Delta\phi(l^{+}l^{-})/\pi|\)</td><td>pptoff&lt;method:0</td><td>64.1/50 = 1.28</td></tr><tr><td>\(1-|\Delta\phi(l^{+}l^{-})/\pi|\)</td><td>pptoff&lt;method:1</td><td>103/50 = 2.07</td></tr><tr class="cg-validation-warning"><td>\(1-|\Delta\phi(l^{+}l^{-})/\pi|\)</td><td>pptoff&lt;method:2</td><td>275/50 = 5.49</td></tr><tr><td>\(1-|\Delta\phi(l^{+}l^{-})/\pi|\)</td><td>python</td><td>75.9/50 = 1.52</td></tr><tr><td>\(\eta^{lead}\)</td><td>pptoff&lt;method:0</td><td>46.3/50 = 0.93</td></tr><tr><td>\(\eta^{lead}\)</td><td>pptoff&lt;method:1</td><td>54.3/50 = 1.09</td></tr><tr><td>\(\eta^{lead}\)</td><td>pptoff&lt;method:2</td><td>91.4/50 = 1.83</td></tr><tr><td>\(\eta^{lead}\)</td><td>python</td><td>60.1/50 = 1.20</td></tr><tr><td>\(\eta^{sublead}\)</td><td>pptoff&lt;method:0</td><td>32.5/50 = 0.65</td></tr><tr><td>\(\eta^{sublead}\)</td><td>pptoff&lt;method:1</td><td>50.6/50 = 1.01</td></tr><tr><td>\(\eta^{sublead}\)</td><td>pptoff&lt;method:2</td><td>105/50 = 2.10</td></tr><tr><td>\(\eta^{sublead}\)</td><td>python</td><td>57/50 = 1.14</td></tr><tr><td>\(m(l^{+}l^{-})\) (GeV)</td><td>pptoff&lt;method:0</td><td>65/50 = 1.30</td></tr><tr><td>\(m(l^{+}l^{-})\) (GeV)</td><td>pptoff&lt;method:1</td><td>88.8/50 = 1.78</td></tr><tr><td>\(m(l^{+}l^{-})\) (GeV)</td><td>pptoff&lt;method:2</td><td>108/50 = 2.15</td></tr><tr><td>\(m(l^{+}l^{-})\) (GeV)</td><td>python</td><td>82.6/50 = 1.65</td></tr><tr class="cg-validation-warning"><td>\(M_{X}\) (GeV)</td><td>pptoff&lt;method:0</td><td>157/50 = 3.15</td></tr><tr><td>\(M_{X}\) (GeV)</td><td>pptoff&lt;method:1</td><td>51.4/50 = 1.03</td></tr><tr><td>\(M_{X}\) (GeV)</td><td>pptoff&lt;method:2</td><td>57.7/50 = 1.15</td></tr><tr class="cg-validation-warning"><td>\(M_{X}\) (GeV)</td><td>python</td><td>182/50 = 3.64</td></tr><tr><td>\(p_{T}^{lead}\) (GeV)</td><td>pptoff&lt;method:0</td><td>127/45 = 2.83</td></tr><tr><td>\(p_{T}^{lead}\) (GeV)</td><td>pptoff&lt;method:1</td><td>96.8/45 = 2.15</td></tr><tr class="cg-validation-warning"><td>\(p_{T}^{lead}\) (GeV)</td><td>pptoff&lt;method:2</td><td>216/45 = 4.79</td></tr><tr><td>\(p_{T}^{lead}\) (GeV)</td><td>python</td><td>43.4/45 = 0.97</td></tr><tr><td>\(p_{T}(l^{+}l^{-})\) (GeV)</td><td>pptoff&lt;method:0</td><td>127/50 = 2.53</td></tr><tr><td>\(p_{T}(l^{+}l^{-})\) (GeV)</td><td>pptoff&lt;method:1</td><td>76.2/50 = 1.52</td></tr><tr class="cg-validation-warning"><td>\(p_{T}(l^{+}l^{-})\) (GeV)</td><td>pptoff&lt;method:2</td><td>404/50 = 8.08</td></tr><tr><td>\(p_{T}(l^{+}l^{-})\) (GeV)</td><td>python</td><td>84/50 = 1.68</td></tr><tr><td>\(p_{T}^{sublead}\) (GeV)</td><td>pptoff&lt;method:0</td><td>70.5/45 = 1.57</td></tr><tr><td>\(p_{T}^{sublead}\) (GeV)</td><td>pptoff&lt;method:1</td><td>54.7/45 = 1.22</td></tr><tr><td>\(p_{T}^{sublead}\) (GeV)</td><td>pptoff&lt;method:2</td><td>65.1/45 = 1.45</td></tr><tr><td>\(p_{T}^{sublead}\) (GeV)</td><td>python</td><td>55.5/45 = 1.23</td></tr></tbody></table></details></div></div></section>
+<section id="collinear-factorisation">
+<h3>Collinear factorisation<a class="headerlink" href="#collinear-factorisation" title="Link to this heading">#</a></h3>
+<p>The <a class="reference internal" href="processes-lpair.html"><span class="std std-doc">LPAIR</span></a> full matrix element is compared with the collinear on-shell <code class="docutils literal notranslate"><span class="pre">pptoff</span></code> process, with the same process generated through the <a class="reference internal" href="processes-madgraph.html"><span class="std std-doc">MadGraph5_aMC&#64;NLO interface</span></a>, and with its on-shell matrix element <a class="reference internal" href="processes-devel.html#python-interface"><span class="std std-ref">written in Python</span></a> (<code class="docutils literal notranslate"><span class="pre">python</span></code> sample), at <span class="math notranslate nohighlight">\(\sqrt s\)</span> = 14 TeV.</p>
+<div class="cg-validation"><p class="cg-validation-provenance">Produced by CepGen <a href="https://github.com/cepgen/cepgen/commit/fd9f32cadb8fd69776f96826df41743d99cfb4d2"><code>fd9f32ca</code></a>, <a href="https://github.com/cepgen/cepgen/actions/runs/51390705487">CI run</a>, 2026-12-23 17:31 UTC.</p><div class="cg-validation-set mathjax_process"><p class="cg-validation-title">\(\mathrm{SD}^{+}\) \(\gamma\gamma \rightarrow l^{+}l^{-}\) (14 TeV), \(p_{T}^{l} &gt;\) 10 GeV, coll.</p><table class="cg-validation-samples"><thead><tr><th>Sample</th><th>Cross section (pb)</th></tr></thead><tbody><tr><td>lpair (reference)</td><td>2.2695 ± 0.011</td></tr><tr><td>pptoff&lt;method:0</td><td>2.2088 ± 0.015</td></tr><tr><td>mg5_aMC</td><td>2.3696 ± 0.016</td></tr><tr><td>python</td><td>2.2082 ± 0.016</td></tr></tbody></table><div class="cg-validation-grid"><figure class="cg-validation-plot"><a href="_static/validation/comparison_dilepton_coll_acop.pdf"><img src="_static/validation/comparison_dilepton_coll_acop.png" loading="lazy" alt="\(1-|\Delta\phi(l^{+}l^{-})/\pi|\)"></a><figcaption>\(1-|\Delta\phi(l^{+}l^{-})/\pi|\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_dilepton_coll_etalead.pdf"><img src="_static/validation/comparison_dilepton_coll_etalead.png" loading="lazy" alt="\(\eta^{lead}\)"></a><figcaption>\(\eta^{lead}\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_dilepton_coll_etasublead.pdf"><img src="_static/validation/comparison_dilepton_coll_etasublead.png" loading="lazy" alt="\(\eta^{sublead}\)"></a><figcaption>\(\eta^{sublead}\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_dilepton_coll_invmass.pdf"><img src="_static/validation/comparison_dilepton_coll_invmass.png" loading="lazy" alt="\(m(l^{+}l^{-})\) (GeV)"></a><figcaption>\(m(l^{+}l^{-})\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_dilepton_coll_mx.pdf"><img src="_static/validation/comparison_dilepton_coll_mx.png" loading="lazy" alt="\(M_{X}\) (GeV)"></a><figcaption>\(M_{X}\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_dilepton_coll_ptlead.pdf"><img src="_static/validation/comparison_dilepton_coll_ptlead.png" loading="lazy" alt="\(p_{T}^{lead}\) (GeV)"></a><figcaption>\(p_{T}^{lead}\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_dilepton_coll_ptpair.pdf"><img src="_static/validation/comparison_dilepton_coll_ptpair.png" loading="lazy" alt="\(p_{T}(l^{+}l^{-})\) (GeV)"></a><figcaption>\(p_{T}(l^{+}l^{-})\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_dilepton_coll_ptsublead.pdf"><img src="_static/validation/comparison_dilepton_coll_ptsublead.png" loading="lazy" alt="\(p_{T}^{sublead}\) (GeV)"></a><figcaption>\(p_{T}^{sublead}\) (GeV)</figcaption></figure></div><details class="cg-validation-chi2"><summary>\(\chi^2\) tests with respect to <em>lpair</em> (values above 3 per degree of freedom highlighted)</summary><table><thead><tr><th>Distribution</th><th>Sample</th><th>\(\chi^2\)/ndf</th></tr></thead><tbody><tr class="cg-validation-warning"><td>\(1-|\Delta\phi(l^{+}l^{-})/\pi|\)</td><td>mg5_aMC</td><td>3.86e+04/50 = 772.19</td></tr><tr class="cg-validation-warning"><td>\(1-|\Delta\phi(l^{+}l^{-})/\pi|\)</td><td>pptoff&lt;method:0</td><td>3.86e+04/50 = 772.19</td></tr><tr class="cg-validation-warning"><td>\(1-|\Delta\phi(l^{+}l^{-})/\pi|\)</td><td>python</td><td>3.86e+04/50 = 772.19</td></tr><tr><td>\(\eta^{lead}\)</td><td>mg5_aMC</td><td>69.2/50 = 1.38</td></tr><tr><td>\(\eta^{lead}\)</td><td>pptoff&lt;method:0</td><td>93.9/50 = 1.88</td></tr><tr><td>\(\eta^{lead}\)</td><td>python</td><td>74.6/50 = 1.49</td></tr><tr><td>\(\eta^{sublead}\)</td><td>mg5_aMC</td><td>62.9/50 = 1.26</td></tr><tr><td>\(\eta^{sublead}\)</td><td>pptoff&lt;method:0</td><td>45.3/50 = 0.91</td></tr><tr><td>\(\eta^{sublead}\)</td><td>python</td><td>49.1/50 = 0.98</td></tr><tr class="cg-validation-warning"><td>\(m(l^{+}l^{-})\) (GeV)</td><td>mg5_aMC</td><td>1.69e+03/50 = 33.89</td></tr><tr class="cg-validation-warning"><td>\(m(l^{+}l^{-})\) (GeV)</td><td>pptoff&lt;method:0</td><td>1.68e+03/50 = 33.58</td></tr><tr class="cg-validation-warning"><td>\(m(l^{+}l^{-})\) (GeV)</td><td>python</td><td>1.59e+03/50 = 31.80</td></tr><tr class="cg-validation-warning"><td>\(M_{X}\) (GeV)</td><td>mg5_aMC</td><td>2.02e+04/50 = 404.31</td></tr><tr class="cg-validation-warning"><td>\(M_{X}\) (GeV)</td><td>pptoff&lt;method:0</td><td>2.02e+04/50 = 404.31</td></tr><tr class="cg-validation-warning"><td>\(M_{X}\) (GeV)</td><td>python</td><td>2.02e+04/50 = 404.31</td></tr><tr class="cg-validation-warning"><td>\(p_{T}^{lead}\) (GeV)</td><td>mg5_aMC</td><td>7.4e+03/45 = 164.34</td></tr><tr class="cg-validation-warning"><td>\(p_{T}^{lead}\) (GeV)</td><td>pptoff&lt;method:0</td><td>7.52e+03/45 = 167.21</td></tr><tr class="cg-validation-warning"><td>\(p_{T}^{lead}\) (GeV)</td><td>python</td><td>7.4e+03/45 = 164.54</td></tr><tr class="cg-validation-warning"><td>\(p_{T}(l^{+}l^{-})\) (GeV)</td><td>mg5_aMC</td><td>8.34e+04/50 = 1668.41</td></tr><tr class="cg-validation-warning"><td>\(p_{T}(l^{+}l^{-})\) (GeV)</td><td>pptoff&lt;method:0</td><td>8.34e+04/50 = 1668.41</td></tr><tr class="cg-validation-warning"><td>\(p_{T}(l^{+}l^{-})\) (GeV)</td><td>python</td><td>8.34e+04/50 = 1668.41</td></tr><tr class="cg-validation-warning"><td>\(p_{T}^{sublead}\) (GeV)</td><td>mg5_aMC</td><td>360/45 = 8.00</td></tr><tr class="cg-validation-warning"><td>\(p_{T}^{sublead}\) (GeV)</td><td>pptoff&lt;method:0</td><td>442/45 = 9.83</td></tr><tr class="cg-validation-warning"><td>\(p_{T}^{sublead}\) (GeV)</td><td>python</td><td>359/45 = 7.98</td></tr></tbody></table></details></div></div></section>
+</section>
+<section id="ggll-production-in-ep-collisions">
+<h2><span class="math notranslate nohighlight">\(\ggll\)</span> production in ep collisions<a class="headerlink" href="#ggll-production-in-ep-collisions" title="Link to this heading">#</a></h2>
+<p>Assuming a “LHeC-like” kinematics: <span class="math notranslate nohighlight">\(E_p\)</span> = 7 TeV, <span class="math notranslate nohighlight">\(E_e\)</span> = 50 GeV, minimum <span class="math notranslate nohighlight">\(p_{\rm T}\)</span> of leptons at 2.5 GeV.</p>
+<div class="cg-validation"><p class="cg-validation-provenance">Produced by CepGen <a href="https://github.com/cepgen/cepgen/commit/fd9f32cadb8fd69776f96826df41743d99cfb4d2"><code>fd9f32ca</code></a>, <a href="https://github.com/cepgen/cepgen/actions/runs/51390705487">CI run</a>, 2026-12-23 17:31 UTC.</p><div class="cg-validation-set mathjax_process"><p class="cg-validation-title">Elastic \(\gamma\gamma \rightarrow l^{+}l^{-}\) (13.6 TeV), \(p_{T}^{l} &gt; 2.5\) GeV, \(k_{T}\)</p><table class="cg-validation-samples"><thead><tr><th>Sample</th><th>Cross section (pb)</th></tr></thead><tbody><tr><td>lpair (reference)</td><td>86.695 ± 0.28</td></tr><tr><td>pptoff</td><td>87.597 ± 0.45</td></tr><tr><td>mg5_aMC</td><td>92.414 ± 0.4</td></tr></tbody></table><div class="cg-validation-grid"><figure class="cg-validation-plot"><a href="_static/validation/comparison_dilepton_ep_kt_acop.pdf"><img src="_static/validation/comparison_dilepton_ep_kt_acop.png" loading="lazy" alt="\(1-|\Delta\phi(l^{+}l^{-})/\pi|\)"></a><figcaption>\(1-|\Delta\phi(l^{+}l^{-})/\pi|\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_dilepton_ep_kt_etalead.pdf"><img src="_static/validation/comparison_dilepton_ep_kt_etalead.png" loading="lazy" alt="\(\eta^{lead}\)"></a><figcaption>\(\eta^{lead}\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_dilepton_ep_kt_etasublead.pdf"><img src="_static/validation/comparison_dilepton_ep_kt_etasublead.png" loading="lazy" alt="\(\eta^{sublead}\)"></a><figcaption>\(\eta^{sublead}\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_dilepton_ep_kt_invmass.pdf"><img src="_static/validation/comparison_dilepton_ep_kt_invmass.png" loading="lazy" alt="\(m(l^{+}l^{-})\) (GeV)"></a><figcaption>\(m(l^{+}l^{-})\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_dilepton_ep_kt_mx.pdf"><img src="_static/validation/comparison_dilepton_ep_kt_mx.png" loading="lazy" alt="\(M_{X}\) (GeV)"></a><figcaption>\(M_{X}\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_dilepton_ep_kt_ptlead.pdf"><img src="_static/validation/comparison_dilepton_ep_kt_ptlead.png" loading="lazy" alt="\(p_{T}^{lead}\) (GeV)"></a><figcaption>\(p_{T}^{lead}\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_dilepton_ep_kt_ptpair.pdf"><img src="_static/validation/comparison_dilepton_ep_kt_ptpair.png" loading="lazy" alt="\(p_{T}(l^{+}l^{-})\) (GeV)"></a><figcaption>\(p_{T}(l^{+}l^{-})\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_dilepton_ep_kt_ptsublead.pdf"><img src="_static/validation/comparison_dilepton_ep_kt_ptsublead.png" loading="lazy" alt="\(p_{T}^{sublead}\) (GeV)"></a><figcaption>\(p_{T}^{sublead}\) (GeV)</figcaption></figure></div><details class="cg-validation-chi2"><summary>\(\chi^2\) tests with respect to <em>lpair</em> (values above 3 per degree of freedom highlighted)</summary><table><thead><tr><th>Distribution</th><th>Sample</th><th>\(\chi^2\)/ndf</th></tr></thead><tbody><tr><td>\(1-|\Delta\phi(l^{+}l^{-})/\pi|\)</td><td>mg5_aMC</td><td>71.5/50 = 1.43</td></tr><tr><td>\(1-|\Delta\phi(l^{+}l^{-})/\pi|\)</td><td>pptoff</td><td>41.7/50 = 0.83</td></tr><tr><td>\(\eta^{lead}\)</td><td>mg5_aMC</td><td>50/50 = 1.00</td></tr><tr><td>\(\eta^{lead}\)</td><td>pptoff</td><td>44.7/50 = 0.89</td></tr><tr><td>\(\eta^{sublead}\)</td><td>mg5_aMC</td><td>57.9/50 = 1.16</td></tr><tr><td>\(\eta^{sublead}\)</td><td>pptoff</td><td>49.8/50 = 1.00</td></tr><tr><td>\(m(l^{+}l^{-})\) (GeV)</td><td>mg5_aMC</td><td>39.9/43 = 0.93</td></tr><tr><td>\(m(l^{+}l^{-})\) (GeV)</td><td>pptoff</td><td>52.3/42 = 1.24</td></tr><tr><td>\(M_{X}\) (GeV)</td><td>mg5_aMC</td><td>0/1 = 0.00</td></tr><tr><td>\(M_{X}\) (GeV)</td><td>pptoff</td><td>0/1 = 0.00</td></tr><tr><td>\(p_{T}^{lead}\) (GeV)</td><td>mg5_aMC</td><td>45.5/43 = 1.06</td></tr><tr><td>\(p_{T}^{lead}\) (GeV)</td><td>pptoff</td><td>38.7/42 = 0.92</td></tr><tr><td>\(p_{T}(l^{+}l^{-})\) (GeV)</td><td>mg5_aMC</td><td>50.9/50 = 1.02</td></tr><tr><td>\(p_{T}(l^{+}l^{-})\) (GeV)</td><td>pptoff</td><td>43.3/50 = 0.87</td></tr><tr><td>\(p_{T}^{sublead}\) (GeV)</td><td>mg5_aMC</td><td>40.9/39 = 1.05</td></tr><tr><td>\(p_{T}^{sublead}\) (GeV)</td><td>pptoff</td><td>49/40 = 1.23</td></tr></tbody></table></details></div></div></section>
+<section id="elastic-gamma-gamma-productions-for-various-beams">
+<h2>Elastic <span class="math notranslate nohighlight">\(\gamma\gamma\)</span> productions for various beams<a class="headerlink" href="#elastic-gamma-gamma-productions-for-various-beams" title="Link to this heading">#</a></h2>
+<p>For each beams configuration (pp, pPb, PbPb, ep), and for lepton or <span class="math notranslate nohighlight">\(W\)</span> boson pairs, the central system distributions are compared between <a class="reference internal" href="processes-lpair.html"><span class="std std-doc">LPAIR</span></a> (for lepton pairs only), and the <span class="math notranslate nohighlight">\(\kt\)</span>-factorised processes run with several <a class="reference internal" href="processes-factorised.html#parton-fluxes"><span class="std std-ref">unintegrated photon fluxes</span></a>.</p>
+<div class="cg-validation"><p class="cg-validation-provenance">Produced by CepGen <a href="https://github.com/cepgen/cepgen/commit/fd9f32cadb8fd69776f96826df41743d99cfb4d2"><code>fd9f32ca</code></a>, <a href="https://github.com/cepgen/cepgen/actions/runs/51390705487">CI run</a>, 2026-12-23 17:31 UTC.</p><div class="cg-validation-set mathjax_process"><p class="cg-validation-title">PbPb, 5.36 TeV, elastic-elastic \(\gamma\gamma \rightarrow l^{+}l^{-}\)</p><table class="cg-validation-samples"><thead><tr><th>Sample</th><th>Cross section (pb)</th></tr></thead><tbody><tr><td>lpair (reference)</td><td>3.9496e+07 ± 2.2e+05</td></tr><tr><td>pptoff</td><td>2.9414e+07 ± 2.6e+05</td></tr></tbody></table><div class="cg-validation-grid"><figure class="cg-validation-plot"><a href="_static/validation/comparison_pair_initial_states_ll_PbPb_acop.pdf"><img src="_static/validation/comparison_pair_initial_states_ll_PbPb_acop.png" loading="lazy" alt="\(1-|\Delta\phi/\pi|\)"></a><figcaption>\(1-|\Delta\phi/\pi|\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_pair_initial_states_ll_PbPb_etalead.pdf"><img src="_static/validation/comparison_pair_initial_states_ll_PbPb_etalead.png" loading="lazy" alt="\(\eta^{lead}\)"></a><figcaption>\(\eta^{lead}\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_pair_initial_states_ll_PbPb_etasublead.pdf"><img src="_static/validation/comparison_pair_initial_states_ll_PbPb_etasublead.png" loading="lazy" alt="\(\eta^{sublead}\)"></a><figcaption>\(\eta^{sublead}\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_pair_initial_states_ll_PbPb_invmass.pdf"><img src="_static/validation/comparison_pair_initial_states_ll_PbPb_invmass.png" loading="lazy" alt="\(m(l^{+}l^{-})\) (GeV)"></a><figcaption>\(m(l^{+}l^{-})\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_pair_initial_states_ll_PbPb_ptlead.pdf"><img src="_static/validation/comparison_pair_initial_states_ll_PbPb_ptlead.png" loading="lazy" alt="\(p_{T}^{lead}\) (GeV)"></a><figcaption>\(p_{T}^{lead}\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_pair_initial_states_ll_PbPb_ptpair.pdf"><img src="_static/validation/comparison_pair_initial_states_ll_PbPb_ptpair.png" loading="lazy" alt="\(p_{T}(l^{+}l^{-})\) (GeV)"></a><figcaption>\(p_{T}(l^{+}l^{-})\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_pair_initial_states_ll_PbPb_ypair.pdf"><img src="_static/validation/comparison_pair_initial_states_ll_PbPb_ypair.png" loading="lazy" alt="\(y(l^{+}l^{-})\)"></a><figcaption>\(y(l^{+}l^{-})\)</figcaption></figure></div><details class="cg-validation-chi2"><summary>\(\chi^2\) tests with respect to <em>lpair</em> (values above 3 per degree of freedom highlighted)</summary><table><thead><tr><th>Distribution</th><th>Sample</th><th>\(\chi^2\)/ndf</th></tr></thead><tbody><tr><td>\(1-|\Delta\phi/\pi|\)</td><td>pptoff</td><td>3/2 = 1.50</td></tr><tr><td>\(\eta^{lead}\)</td><td>pptoff</td><td>49.3/22 = 2.24</td></tr><tr><td>\(\eta^{sublead}\)</td><td>pptoff</td><td>37.3/22 = 1.70</td></tr><tr><td>\(m(l^{+}l^{-})\) (GeV)</td><td>pptoff</td><td>53.3/40 = 1.33</td></tr><tr><td>\(p_{T}^{lead}\) (GeV)</td><td>pptoff</td><td>38.6/38 = 1.01</td></tr><tr class="cg-validation-warning"><td>\(p_{T}(l^{+}l^{-})\) (GeV)</td><td>pptoff</td><td>34.5/7 = 4.93</td></tr><tr><td>\(y(l^{+}l^{-})\)</td><td>pptoff</td><td>48.9/22 = 2.22</td></tr></tbody></table></details></div><div class="cg-validation-set mathjax_process"><p class="cg-validation-title">ep, 50 GeV \(\times\) 7 TeV, elastic-elastic \(\gamma\gamma \rightarrow l^{+}l^{-}\)</p><table class="cg-validation-samples"><thead><tr><th>Sample</th><th>Cross section (pb)</th></tr></thead><tbody><tr><td>lpair (reference)</td><td>50.267 ± 0.16</td></tr><tr><td>pptoff</td><td>50.33 ± 0.22</td></tr></tbody></table><div class="cg-validation-grid"><figure class="cg-validation-plot"><a href="_static/validation/comparison_pair_initial_states_ll_ep_acop.pdf"><img src="_static/validation/comparison_pair_initial_states_ll_ep_acop.png" loading="lazy" alt="\(1-|\Delta\phi/\pi|\)"></a><figcaption>\(1-|\Delta\phi/\pi|\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_pair_initial_states_ll_ep_etalead.pdf"><img src="_static/validation/comparison_pair_initial_states_ll_ep_etalead.png" loading="lazy" alt="\(\eta^{lead}\)"></a><figcaption>\(\eta^{lead}\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_pair_initial_states_ll_ep_etasublead.pdf"><img src="_static/validation/comparison_pair_initial_states_ll_ep_etasublead.png" loading="lazy" alt="\(\eta^{sublead}\)"></a><figcaption>\(\eta^{sublead}\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_pair_initial_states_ll_ep_invmass.pdf"><img src="_static/validation/comparison_pair_initial_states_ll_ep_invmass.png" loading="lazy" alt="\(m(l^{+}l^{-})\) (GeV)"></a><figcaption>\(m(l^{+}l^{-})\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_pair_initial_states_ll_ep_ptlead.pdf"><img src="_static/validation/comparison_pair_initial_states_ll_ep_ptlead.png" loading="lazy" alt="\(p_{T}^{lead}\) (GeV)"></a><figcaption>\(p_{T}^{lead}\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_pair_initial_states_ll_ep_ptpair.pdf"><img src="_static/validation/comparison_pair_initial_states_ll_ep_ptpair.png" loading="lazy" alt="\(p_{T}(l^{+}l^{-})\) (GeV)"></a><figcaption>\(p_{T}(l^{+}l^{-})\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_pair_initial_states_ll_ep_ypair.pdf"><img src="_static/validation/comparison_pair_initial_states_ll_ep_ypair.png" loading="lazy" alt="\(y(l^{+}l^{-})\)"></a><figcaption>\(y(l^{+}l^{-})\)</figcaption></figure></div><details class="cg-validation-chi2"><summary>\(\chi^2\) tests with respect to <em>lpair</em> (values above 3 per degree of freedom highlighted)</summary><table><thead><tr><th>Distribution</th><th>Sample</th><th>\(\chi^2\)/ndf</th></tr></thead><tbody><tr><td>\(1-|\Delta\phi/\pi|\)</td><td>pptoff</td><td>52.5/50 = 1.05</td></tr><tr><td>\(\eta^{lead}\)</td><td>pptoff</td><td>32.4/22 = 1.47</td></tr><tr><td>\(\eta^{sublead}\)</td><td>pptoff</td><td>36.1/22 = 1.64</td></tr><tr><td>\(m(l^{+}l^{-})\) (GeV)</td><td>pptoff</td><td>43.2/49 = 0.88</td></tr><tr><td>\(p_{T}^{lead}\) (GeV)</td><td>pptoff</td><td>42.7/38 = 1.12</td></tr><tr><td>\(p_{T}(l^{+}l^{-})\) (GeV)</td><td>pptoff</td><td>41.6/50 = 0.83</td></tr><tr><td>\(y(l^{+}l^{-})\)</td><td>pptoff</td><td>27.1/22 = 1.23</td></tr></tbody></table></details></div><div class="cg-validation-set mathjax_process"><p class="cg-validation-title">pPb, 8.16 TeV, elastic-elastic \(\gamma\gamma \rightarrow l^{+}l^{-}\)</p><table class="cg-validation-samples"><thead><tr><th>Sample</th><th>Cross section (pb)</th></tr></thead><tbody><tr><td>lpair (reference)</td><td>14886 ± 71</td></tr><tr><td>pptoff</td><td>13983 ± 77</td></tr></tbody></table><div class="cg-validation-grid"><figure class="cg-validation-plot"><a href="_static/validation/comparison_pair_initial_states_ll_pPb_acop.pdf"><img src="_static/validation/comparison_pair_initial_states_ll_pPb_acop.png" loading="lazy" alt="\(1-|\Delta\phi/\pi|\)"></a><figcaption>\(1-|\Delta\phi/\pi|\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_pair_initial_states_ll_pPb_etalead.pdf"><img src="_static/validation/comparison_pair_initial_states_ll_pPb_etalead.png" loading="lazy" alt="\(\eta^{lead}\)"></a><figcaption>\(\eta^{lead}\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_pair_initial_states_ll_pPb_etasublead.pdf"><img src="_static/validation/comparison_pair_initial_states_ll_pPb_etasublead.png" loading="lazy" alt="\(\eta^{sublead}\)"></a><figcaption>\(\eta^{sublead}\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_pair_initial_states_ll_pPb_invmass.pdf"><img src="_static/validation/comparison_pair_initial_states_ll_pPb_invmass.png" loading="lazy" alt="\(m(l^{+}l^{-})\) (GeV)"></a><figcaption>\(m(l^{+}l^{-})\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_pair_initial_states_ll_pPb_ptlead.pdf"><img src="_static/validation/comparison_pair_initial_states_ll_pPb_ptlead.png" loading="lazy" alt="\(p_{T}^{lead}\) (GeV)"></a><figcaption>\(p_{T}^{lead}\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_pair_initial_states_ll_pPb_ptpair.pdf"><img src="_static/validation/comparison_pair_initial_states_ll_pPb_ptpair.png" loading="lazy" alt="\(p_{T}(l^{+}l^{-})\) (GeV)"></a><figcaption>\(p_{T}(l^{+}l^{-})\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_pair_initial_states_ll_pPb_ypair.pdf"><img src="_static/validation/comparison_pair_initial_states_ll_pPb_ypair.png" loading="lazy" alt="\(y(l^{+}l^{-})\)"></a><figcaption>\(y(l^{+}l^{-})\)</figcaption></figure></div><details class="cg-validation-chi2"><summary>\(\chi^2\) tests with respect to <em>lpair</em> (values above 3 per degree of freedom highlighted)</summary><table><thead><tr><th>Distribution</th><th>Sample</th><th>\(\chi^2\)/ndf</th></tr></thead><tbody><tr><td>\(1-|\Delta\phi/\pi|\)</td><td>pptoff</td><td>14.7/8 = 1.84</td></tr><tr><td>\(\eta^{lead}\)</td><td>pptoff</td><td>61.5/22 = 2.80</td></tr><tr><td>\(\eta^{sublead}\)</td><td>pptoff</td><td>54.6/22 = 2.48</td></tr><tr><td>\(m(l^{+}l^{-})\) (GeV)</td><td>pptoff</td><td>42.9/40 = 1.07</td></tr><tr><td>\(p_{T}^{lead}\) (GeV)</td><td>pptoff</td><td>37.5/38 = 0.99</td></tr><tr><td>\(p_{T}(l^{+}l^{-})\) (GeV)</td><td>pptoff</td><td>17.1/19 = 0.90</td></tr><tr class="cg-validation-warning"><td>\(y(l^{+}l^{-})\)</td><td>pptoff</td><td>71.1/22 = 3.23</td></tr></tbody></table></details></div><div class="cg-validation-set mathjax_process"><p class="cg-validation-title">pp, 13.6 TeV, elastic-elastic \(\gamma\gamma \rightarrow l^{+}l^{-}\)</p><table class="cg-validation-samples"><thead><tr><th>Sample</th><th>Cross section (pb)</th></tr></thead><tbody><tr><td>lpair (reference)</td><td>1.1823 ± 0.0047</td></tr><tr><td>pptoff</td><td>1.1656 ± 0.0055</td></tr></tbody></table><div class="cg-validation-grid"><figure class="cg-validation-plot"><a href="_static/validation/comparison_pair_initial_states_ll_pp_acop.pdf"><img src="_static/validation/comparison_pair_initial_states_ll_pp_acop.png" loading="lazy" alt="\(1-|\Delta\phi/\pi|\)"></a><figcaption>\(1-|\Delta\phi/\pi|\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_pair_initial_states_ll_pp_etalead.pdf"><img src="_static/validation/comparison_pair_initial_states_ll_pp_etalead.png" loading="lazy" alt="\(\eta^{lead}\)"></a><figcaption>\(\eta^{lead}\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_pair_initial_states_ll_pp_etasublead.pdf"><img src="_static/validation/comparison_pair_initial_states_ll_pp_etasublead.png" loading="lazy" alt="\(\eta^{sublead}\)"></a><figcaption>\(\eta^{sublead}\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_pair_initial_states_ll_pp_invmass.pdf"><img src="_static/validation/comparison_pair_initial_states_ll_pp_invmass.png" loading="lazy" alt="\(m(l^{+}l^{-})\) (GeV)"></a><figcaption>\(m(l^{+}l^{-})\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_pair_initial_states_ll_pp_ptlead.pdf"><img src="_static/validation/comparison_pair_initial_states_ll_pp_ptlead.png" loading="lazy" alt="\(p_{T}^{lead}\) (GeV)"></a><figcaption>\(p_{T}^{lead}\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_pair_initial_states_ll_pp_ptpair.pdf"><img src="_static/validation/comparison_pair_initial_states_ll_pp_ptpair.png" loading="lazy" alt="\(p_{T}(l^{+}l^{-})\) (GeV)"></a><figcaption>\(p_{T}(l^{+}l^{-})\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_pair_initial_states_ll_pp_ypair.pdf"><img src="_static/validation/comparison_pair_initial_states_ll_pp_ypair.png" loading="lazy" alt="\(y(l^{+}l^{-})\)"></a><figcaption>\(y(l^{+}l^{-})\)</figcaption></figure></div><details class="cg-validation-chi2"><summary>\(\chi^2\) tests with respect to <em>lpair</em> (values above 3 per degree of freedom highlighted)</summary><table><thead><tr><th>Distribution</th><th>Sample</th><th>\(\chi^2\)/ndf</th></tr></thead><tbody><tr><td>\(1-|\Delta\phi/\pi|\)</td><td>pptoff</td><td>3.43/7 = 0.49</td></tr><tr><td>\(\eta^{lead}\)</td><td>pptoff</td><td>27.3/22 = 1.24</td></tr><tr><td>\(\eta^{sublead}\)</td><td>pptoff</td><td>48.5/22 = 2.21</td></tr><tr><td>\(m(l^{+}l^{-})\) (GeV)</td><td>pptoff</td><td>25/40 = 0.62</td></tr><tr><td>\(p_{T}^{lead}\) (GeV)</td><td>pptoff</td><td>86.9/38 = 2.29</td></tr><tr><td>\(p_{T}(l^{+}l^{-})\) (GeV)</td><td>pptoff</td><td>0.256/3 = 0.09</td></tr><tr><td>\(y(l^{+}l^{-})\)</td><td>pptoff</td><td>17/22 = 0.77</td></tr></tbody></table></details></div></div></section>
+<section id="pomeron-induced-quark-pairs">
+<h2>Pomeron-induced quark pairs<a class="headerlink" href="#pomeron-induced-quark-pairs" title="Link to this heading">#</a></h2>
+<p>The <span class="math notranslate nohighlight">\(\gamma\gamma\)</span>, <span class="math notranslate nohighlight">\(\gamma\Pom\)</span>, and <span class="math notranslate nohighlight">\(\Pom\Pom\)</span> <a class="reference internal" href="processes-central.html#pomeron-induced-ff"><span class="std std-ref">productions of a quark pair</span></a> are compared over the same phase space.
+As these are different processes, only the shapes of their distributions and their cross sections are compared, without any <span class="math notranslate nohighlight">\(\chi^2\)</span> test.</p>
+<div class="cg-validation"><p class="cg-validation-provenance">Produced by CepGen <a href="https://github.com/cepgen/cepgen/commit/fd9f32cadb8fd69776f96826df41743d99cfb4d2"><code>fd9f32ca</code></a>, <a href="https://github.com/cepgen/cepgen/actions/runs/51390705487">CI run</a>, 2026-12-23 17:31 UTC.</p><div class="cg-validation-set mathjax_process"><p class="cg-validation-title">El. \(c\bar{c}\) prod. (13.6 TeV), \(p_{T}^{q} &gt; 3\) GeV, \(k_{T}\)</p><table class="cg-validation-samples"><thead><tr><th>Sample</th><th>Cross section (pb)</th></tr></thead><tbody><tr><td>\(\gamma\gamma\) (reference)</td><td>24.378 ± 0.15</td></tr><tr><td>\(\gamma IP\)</td><td>6935.6 ± 37</td></tr><tr><td>\(IPIP\)</td><td>16.456 ± 0.14</td></tr></tbody></table><div class="cg-validation-grid"><figure class="cg-validation-plot"><a href="_static/validation/comparison_qq_pomeron_kt_acop.pdf"><img src="_static/validation/comparison_qq_pomeron_kt_acop.png" loading="lazy" alt="\(1-|\Delta\phi(q\bar{q})/\pi|\)"></a><figcaption>\(1-|\Delta\phi(q\bar{q})/\pi|\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_qq_pomeron_kt_etalead.pdf"><img src="_static/validation/comparison_qq_pomeron_kt_etalead.png" loading="lazy" alt="\(\eta^{lead}\)"></a><figcaption>\(\eta^{lead}\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_qq_pomeron_kt_etasublead.pdf"><img src="_static/validation/comparison_qq_pomeron_kt_etasublead.png" loading="lazy" alt="\(\eta^{sublead}\)"></a><figcaption>\(\eta^{sublead}\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_qq_pomeron_kt_invmass.pdf"><img src="_static/validation/comparison_qq_pomeron_kt_invmass.png" loading="lazy" alt="\(m(q\bar{q})\) (GeV)"></a><figcaption>\(m(q\bar{q})\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_qq_pomeron_kt_ptlead.pdf"><img src="_static/validation/comparison_qq_pomeron_kt_ptlead.png" loading="lazy" alt="\(p_{T}^{lead}\) (GeV)"></a><figcaption>\(p_{T}^{lead}\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_qq_pomeron_kt_ptpair.pdf"><img src="_static/validation/comparison_qq_pomeron_kt_ptpair.png" loading="lazy" alt="\(p_{T}(q\bar{q})\) (GeV)"></a><figcaption>\(p_{T}(q\bar{q})\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_qq_pomeron_kt_ptsublead.pdf"><img src="_static/validation/comparison_qq_pomeron_kt_ptsublead.png" loading="lazy" alt="\(p_{T}^{sublead}\) (GeV)"></a><figcaption>\(p_{T}^{sublead}\) (GeV)</figcaption></figure></div></div></div></section>
+<section id="validation-scalar-pairs">
+<span id="charged-scalar-pairs"></span><h2>Charged scalar pairs<a class="headerlink" href="#validation-scalar-pairs" title="Link to this heading">#</a></h2>
+<p>The <span class="math notranslate nohighlight">\(\kt\)</span>-factorised <a class="reference internal" href="processes-central.html#ggss-process"><span class="std std-ref"><span class="math notranslate nohighlight">\(\gg{S^+S^-}\)</span> process</span></a> is compared with the same process generated through the <a class="reference internal" href="processes-madgraph.html"><span class="std std-doc">MadGraph5_aMC&#64;NLO interface</span></a>, with its <code class="docutils literal notranslate"><span class="pre">MSSM_SLHA2</span></code> model.</p>
+<div class="cg-validation"><p class="cg-validation-provenance">Produced by CepGen <a href="https://github.com/cepgen/cepgen/commit/fd9f32cadb8fd69776f96826df41743d99cfb4d2"><code>fd9f32ca</code></a>, <a href="https://github.com/cepgen/cepgen/actions/runs/51390705487">CI run</a>, 2026-12-23 17:31 UTC.</p><div class="cg-validation-set mathjax_process"><p class="cg-validation-title">\(\mathrm{SD}^{+}\) \(\gamma\gamma \rightarrow \tilde{l}^{+}\tilde{l}^{-}\) (13.6 TeV), \(p_{T}^{\tilde{l}} &gt;\) 10 GeV, \(k_{T}\)</p><table class="cg-validation-samples"><thead><tr><th>Sample</th><th>Cross section (pb)</th></tr></thead><tbody><tr><td>pptoss (reference)</td><td>0.00098025 ± 1e-05</td></tr><tr><td>mg5_aMC</td><td>0.0012582 ± 7.9e-06</td></tr></tbody></table><div class="cg-validation-grid"><figure class="cg-validation-plot"><a href="_static/validation/comparison_slepton_kt_acop.pdf"><img src="_static/validation/comparison_slepton_kt_acop.png" loading="lazy" alt="\(1-|\Delta\phi(\tilde{l}^{+}\tilde{l}^{-})/\pi|\)"></a><figcaption>\(1-|\Delta\phi(\tilde{l}^{+}\tilde{l}^{-})/\pi|\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_slepton_kt_etalead.pdf"><img src="_static/validation/comparison_slepton_kt_etalead.png" loading="lazy" alt="\(\eta^{lead}\)"></a><figcaption>\(\eta^{lead}\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_slepton_kt_etasublead.pdf"><img src="_static/validation/comparison_slepton_kt_etasublead.png" loading="lazy" alt="\(\eta^{sublead}\)"></a><figcaption>\(\eta^{sublead}\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_slepton_kt_invmass.pdf"><img src="_static/validation/comparison_slepton_kt_invmass.png" loading="lazy" alt="\(m(\tilde{l}^{+}\tilde{l}^{-})\) (GeV)"></a><figcaption>\(m(\tilde{l}^{+}\tilde{l}^{-})\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_slepton_kt_mx.pdf"><img src="_static/validation/comparison_slepton_kt_mx.png" loading="lazy" alt="\(M_{X}\) (GeV)"></a><figcaption>\(M_{X}\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_slepton_kt_ptlead.pdf"><img src="_static/validation/comparison_slepton_kt_ptlead.png" loading="lazy" alt="\(p_{T}^{lead}\) (GeV)"></a><figcaption>\(p_{T}^{lead}\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_slepton_kt_ptpair.pdf"><img src="_static/validation/comparison_slepton_kt_ptpair.png" loading="lazy" alt="\(p_{T}(\tilde{l}^{+}\tilde{l}^{-})\) (GeV)"></a><figcaption>\(p_{T}(\tilde{l}^{+}\tilde{l}^{-})\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_slepton_kt_ptsublead.pdf"><img src="_static/validation/comparison_slepton_kt_ptsublead.png" loading="lazy" alt="\(p_{T}^{sublead}\) (GeV)"></a><figcaption>\(p_{T}^{sublead}\) (GeV)</figcaption></figure></div><details class="cg-validation-chi2"><summary>\(\chi^2\) tests with respect to <em>pptoss</em> (values above 3 per degree of freedom highlighted)</summary><table><thead><tr><th>Distribution</th><th>Sample</th><th>\(\chi^2\)/ndf</th></tr></thead><tbody><tr><td>\(1-|\Delta\phi(\tilde{l}^{+}\tilde{l}^{-})/\pi|\)</td><td>mg5_aMC</td><td>71.1/48 = 1.48</td></tr><tr><td>\(\eta^{lead}\)</td><td>mg5_aMC</td><td>45.2/50 = 0.90</td></tr><tr><td>\(\eta^{sublead}\)</td><td>mg5_aMC</td><td>43.8/50 = 0.88</td></tr><tr><td>\(m(\tilde{l}^{+}\tilde{l}^{-})\) (GeV)</td><td>mg5_aMC</td><td>169/65 = 2.59</td></tr><tr><td>\(M_{X}\) (GeV)</td><td>mg5_aMC</td><td>58.2/50 = 1.16</td></tr><tr class="cg-validation-warning"><td>\(p_{T}^{lead}\) (GeV)</td><td>mg5_aMC</td><td>155/48 = 3.23</td></tr><tr><td>\(p_{T}(\tilde{l}^{+}\tilde{l}^{-})\) (GeV)</td><td>mg5_aMC</td><td>34.9/50 = 0.70</td></tr><tr class="cg-validation-warning"><td>\(p_{T}^{sublead}\) (GeV)</td><td>mg5_aMC</td><td>169/48 = 3.52</td></tr></tbody></table></details></div></div></section>
+<section id="tmdlib-photon-fluxes">
+<h2>TMDlib photon fluxes<a class="headerlink" href="#tmdlib-photon-fluxes" title="Link to this heading">#</a></h2>
+<p>The <span class="math notranslate nohighlight">\(\kt\)</span>-dependent photon densities provided through <a class="reference external" href="https://tmdlib.hepforge.org/">TMDlib</a> are compared with the Budnev elastic and inelastic fluxes, and, in the collinear limit, with a collinear photon PDF.</p>
+<div class="admonition warning"><p class="admonition-title">Not available</p><p>The <code>tmd_vs_budnev_</code> validation plots are not part of this build.</p></div></section>
+<section id="validation-hadronisers">
+<span id="remnants-fragmentation"></span><h2>Remnants fragmentation<a class="headerlink" href="#validation-hadronisers" title="Link to this heading">#</a></h2>
+<p>The stable products of the dissociated proton are compared between all <a class="reference internal" href="event-modifiers.html#hadronisers"><span class="std std-ref">hadronisers</span></a> interfaced to CepGen, for single-dissociative <span class="math notranslate nohighlight">\(\ggll\)</span> events generated with <a class="reference internal" href="processes-lpair.html"><span class="std std-doc">LPAIR</span></a> at <span class="math notranslate nohighlight">\(\sqrt s\)</span> = 14 TeV (minimum muon <span class="math notranslate nohighlight">\(p_{\rm T}\)</span> of 25 GeV, <span class="math notranslate nohighlight">\(|\eta|\)</span> &lt; 2.5).
+All algorithms are run with their default parameters, except for the maximal lifetime of the hadrons decayed by <code class="docutils literal notranslate"><span class="pre">sherpa</span></code>, extended for <span class="math notranslate nohighlight">\(K^0_S\)</span> and hyperons to be decayed by all of them.</p>
+<p>As these fragmentation models are expected to differ, no <span class="math notranslate nohighlight">\(\chi^2\)</span> test is performed.</p>
+<div class="cg-validation"><p class="cg-validation-provenance">Produced by CepGen <a href="https://github.com/cepgen/cepgen/commit/fd9f32cadb8fd69776f96826df41743d99cfb4d2"><code>fd9f32ca</code></a>, <a href="https://github.com/cepgen/cepgen/actions/runs/51390705487">CI run</a>, 2026-12-23 17:31 UTC.</p><div class="cg-validation-set mathjax_process"><p class="cg-validation-title">SD \(\gamma\gamma \rightarrow \mu^{+}\mu^{-}\) (14 TeV), \(p_{T}^{\mu} &gt;\) 25 GeV</p><table class="cg-validation-samples"><thead><tr><th>Sample</th><th>Cross section (pb)</th></tr></thead><tbody><tr><td>pythia8 (reference)</td><td>0.15454 ± 0.00088</td></tr><tr><td>pythia6</td><td>0.15454 ± 0.00088</td></tr><tr><td>herwig6</td><td>0.15454 ± 0.00088</td></tr><tr><td>sherpa</td><td>0.15454 ± 0.00088</td></tr></tbody></table><div class="cg-validation-grid"><figure class="cg-validation-plot"><a href="_static/validation/comparison_hadronisers_eta.pdf"><img src="_static/validation/comparison_hadronisers_eta.png" loading="lazy" alt="\(\eta^{fragment}\)"></a><figcaption>\(\eta^{fragment}\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_hadronisers_mult.pdf"><img src="_static/validation/comparison_hadronisers_mult.png" loading="lazy" alt="\(N_{fragments}\)"></a><figcaption>\(N_{fragments}\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_hadronisers_phi.pdf"><img src="_static/validation/comparison_hadronisers_phi.png" loading="lazy" alt="\(\phi^{fragment}/\pi\)"></a><figcaption>\(\phi^{fragment}/\pi\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_hadronisers_pt.pdf"><img src="_static/validation/comparison_hadronisers_pt.png" loading="lazy" alt="\(p_{T}^{fragment}\) (GeV)"></a><figcaption>\(p_{T}^{fragment}\) (GeV)</figcaption></figure></div></div></div></section>
+<section id="other-validations">
+<h2>Other validations<a class="headerlink" href="#other-validations" title="Link to this heading">#</a></h2>
+<p>All validation plots are shown in the sections above.</p>
+</section>
+</section>
+
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="processes-central.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Factorised processes: catalogue</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="processes-devel.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Development of new processes</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ggll-production-in-pp-collisions"><span class="math notranslate nohighlight">\(\ggll\)</span> production in pp collisions</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#kt-factorised-matrix-elements-and-lpair"><span class="math notranslate nohighlight">\(\kt\)</span>-factorised matrix elements and LPAIR</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#collinear-factorisation">Collinear factorisation</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ggll-production-in-ep-collisions"><span class="math notranslate nohighlight">\(\ggll\)</span> production in ep collisions</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#elastic-gamma-gamma-productions-for-various-beams">Elastic <span class="math notranslate nohighlight">\(\gamma\gamma\)</span> productions for various beams</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pomeron-induced-quark-pairs">Pomeron-induced quark pairs</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#validation-scalar-pairs">Charged scalar pairs</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#tmdlib-photon-fluxes">TMDlib photon fluxes</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#validation-hadronisers">Remnants fragmentation</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#other-validations">Other validations</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By Laurent Forthomme
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2013-2026, the CepGen Collaboration.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="_static/scripts/bootstrap.js?digest=90905a2f556bf617f1a9"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=90905a2f556bf617f1a9"></script>
+
+<!-- Matomo -->
+<script>
+  var _paq = window._paq = window._paq || [];
+  /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+  _paq.push(['trackPageView']);
+  _paq.push(['enableLinkTracking']);
+  (function() {
+    var u="https://track.laufor.cloud/";
+    _paq.push(['setTrackerUrl', u+'matomo.php']);
+    _paq.push(['setSiteId', '1']);
+    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+    g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+  })();
+</script>
+<!-- End Matomo Code -->
+
+  </body>
+</html>

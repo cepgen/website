@@ -1,0 +1,7 @@
+<map id="LoggedMessage" name="LoggedMessage">
+<area shape="rect" id="Node000001" title="A simple exception handler." alt="" coords="27,121,151,151"/>
+<area shape="rect" id="Node000002" href="$structcepgen_1_1Message.html" title="A generic message type." alt="" coords="5,5,82,35"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="57,48,86,120,81,122,52,50"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="106,5,163,35"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="125,50,97,122,92,120,120,48"/>
+</map>

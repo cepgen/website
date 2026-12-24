@@ -1,0 +1,18 @@
+<map id="RandomGenerator" name="RandomGenerator">
+<area shape="rect" id="Node000001" title=" " alt="" coords="62,543,200,573"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1utils_1_1RandomGenerator.html" title="A random number generator." alt="" coords="62,464,200,494"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="134,509,134,543,128,543,128,509"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="5,385,257,415"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="134,430,134,464,128,464,128,430"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="40,235,179,264"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="117,280,132,384,126,385,111,280"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="86,102,166,132"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="125,147,114,235,109,234,119,147"/>
+<area shape="rect" id="Node000008" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="147,181,286,211"/>
+<area shape="poly" id="edge8_Node000008_Node000005" title=" " alt="" coords="155,140,202,179,198,183,152,144"/>
+<area shape="rect" id="Node000006" href="$classcepgen_1_1ParametersList.html" title=" " alt="" coords="69,5,183,35"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="128,51,128,102,123,102,123,51"/>
+<area shape="rect" id="Node000007" href="$classcepgen_1_1NamedModule.html" title="Base runtime module object." alt="" coords="147,288,289,318"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="197,331,146,386,142,383,193,328"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="219,226,220,288,215,288,214,227"/>
+</map>

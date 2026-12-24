@@ -1,0 +1,13 @@
+<map id="/Package/addons/SherpaWrapper/CepGenSherpa/DiffractiveState.h" name="/Package/addons/SherpaWrapper/CepGenSherpa/DiffractiveState.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,238,54"/>
+<area shape="rect" id="Node000002" href="$install_2include_2CepGen_2Physics_2DiffractiveState_8h.html" title=" " alt="" coords="27,102,216,151"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="124,54,124,86,119,86,119,54"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="11,199,72,228"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="101,153,67,189,63,185,97,149"/>
+<area shape="rect" id="Node000004" href="$Momentum_8h.html" title=" " alt="" coords="96,199,307,228"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="146,149,180,185,176,189,142,153"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="134,276,187,306"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="196,230,178,264,173,261,191,228"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="211,276,272,306"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="211,228,229,261,225,264,207,230"/>
+</map>

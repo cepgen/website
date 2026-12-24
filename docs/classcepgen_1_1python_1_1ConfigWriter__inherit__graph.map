@@ -1,0 +1,11 @@
+<map id="ConfigWriter" name="ConfigWriter">
+<area shape="rect" id="Node000001" title="Toolbox to dump user&#45;steered configuration into Python scripts." alt="" coords="61,260,162,290"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1SteeredObject.html" title=" " alt="" coords="5,181,218,211"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="105,226,107,259,102,260,100,226"/>
+<area shape="poly" id="edge5_Node000001_Node000002" title=" " alt="" coords="123,226,121,260,116,259,118,226"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="66,5,146,35"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="110,51,114,181,108,181,104,51"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="127,84,267,114"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="136,43,182,82,179,86,132,47"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="176,127,126,182,122,179,172,124"/>
+</map>

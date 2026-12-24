@@ -1,0 +1,19 @@
+<map id="FactorisedProcess" name="FactorisedProcess">
+<area shape="rect" id="Node000001" title="C++ proxy for a factorised process with Python matrix element." alt="" coords="30,525,163,555"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1proc_1_1FactorisedProcess.html" title="Generic parton emission&#45;factorised process." alt="" coords="30,446,163,476"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="90,491,92,525,87,525,85,492"/>
+<area shape="poly" id="edge9_Node000001_Node000002" title=" " alt="" coords="108,492,106,525,101,525,103,491"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1proc_1_1Process.html" title="Class template to define any process to compute using this MC integrator/events generator." alt="" coords="62,367,131,397"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="99,412,99,446,94,446,94,412"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="5,288,188,318"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="99,333,99,367,94,367,94,333"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="6,138,145,168"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="82,183,97,288,92,288,77,184"/>
+<area shape="rect" id="Node000006" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="51,5,131,35"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="90,51,80,138,74,137,85,50"/>
+<area shape="rect" id="Node000008" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="112,84,252,114"/>
+<area shape="poly" id="edge8_Node000008_Node000006" title=" " alt="" coords="121,43,167,82,164,86,117,47"/>
+<area shape="rect" id="Node000007" href="$classcepgen_1_1NamedModule.html" title="Base runtime module object." alt="" coords="112,192,254,221"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="162,235,111,290,107,286,158,231"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="185,130,186,191,180,191,180,130"/>
+</map>

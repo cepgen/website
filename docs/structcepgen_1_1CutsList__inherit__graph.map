@@ -1,0 +1,10 @@
+<map id="CutsList" name="CutsList">
+<area shape="rect" id="Node000001" title="A collection of cuts to apply on the physical phase space." alt="" coords="61,260,130,290"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1SteeredObject.html" title=" " alt="" coords="5,181,186,211"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="98,226,98,260,93,260,93,226"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="50,5,130,35"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="94,51,98,181,92,181,88,51"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="111,84,251,114"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="120,43,166,82,163,86,116,47"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="160,127,110,182,106,179,156,124"/>
+</map>

@@ -1,0 +1,24 @@
+<map id="Integrator" name="Integrator">
+<area shape="rect" id="Node000001" title="Cuba integration algorithm." alt="" coords="256,446,342,476"/>
+<area shape="rect" id="Node000008" href="$classcepgen_1_1cuba_1_1CuhreIntegrator.html" title="Cuba implementation of the VEGAS integration algorithm." alt="" coords="5,525,129,555"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="243,484,111,527,109,522,241,479"/>
+<area shape="rect" id="Node000009" href="$classcepgen_1_1cuba_1_1DivonneIntegrator.html" title="Cuba implementation of the Divonne integration algorithm." alt="" coords="153,525,291,555"/>
+<area shape="poly" id="edge9_Node000001_Node000009" title=" " alt="" coords="276,489,238,527,234,523,272,485"/>
+<area shape="rect" id="Node000010" href="$classcepgen_1_1cuba_1_1SuaveIntegrator.html" title="Cuba implementation of the Suave integration algorithm." alt="" coords="315,525,438,555"/>
+<area shape="poly" id="edge10_Node000001_Node000010" title=" " alt="" coords="326,485,364,523,360,527,322,489"/>
+<area shape="rect" id="Node000011" href="$classcepgen_1_1cuba_1_1VegasIntegrator.html" title="Cuba implementation of the VEGAS integration algorithm." alt="" coords="463,525,586,555"/>
+<area shape="poly" id="edge11_Node000001_Node000011" title=" " alt="" coords="356,479,484,522,482,527,354,484"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1Integrator.html" title="Integration algorithm." alt="" coords="256,367,342,397"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="302,412,302,446,296,446,296,412"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="199,288,399,318"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="302,333,302,367,296,367,296,333"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="208,138,347,168"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="285,183,300,288,294,288,279,184"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="254,5,334,35"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="293,51,282,138,277,137,287,50"/>
+<area shape="rect" id="Node000007" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="315,84,454,114"/>
+<area shape="poly" id="edge7_Node000007_Node000005" title=" " alt="" coords="323,43,370,82,366,86,320,47"/>
+<area shape="rect" id="Node000006" href="$classcepgen_1_1NamedModule.html" title="Base runtime module object." alt="" coords="315,192,457,221"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="365,235,314,290,310,286,361,231"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="387,130,388,191,383,191,382,130"/>
+</map>

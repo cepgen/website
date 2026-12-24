@@ -1,0 +1,47 @@
+<map id="include/CepGen/Physics/Utils.h" name="include/CepGen/Physics/Utils.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="2253,5,2423,54"/>
+<area shape="rect" id="Node000002" href="$InelasticNucleon_8cpp.html" title=" " alt="" coords="5,102,188,151"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="2238,35,1821,40,1232,52,636,73,387,87,199,105,189,106,188,101,199,99,387,82,635,67,1231,46,1821,34,2238,29"/>
+<area shape="rect" id="Node000003" href="$src_2PartonFluxes_2CollinearFlux_8cpp.html" title=" " alt="" coords="212,102,397,151"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="2237,35,1857,42,1329,55,799,75,577,89,410,105,398,106,397,101,410,99,577,84,798,70,1329,49,1857,36,2237,30"/>
+<area shape="rect" id="Node000004" href="$DreesZeppenfeldCollinearFlux_8cpp.html" title=" " alt="" coords="422,102,662,151"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="2237,33,1967,36,1580,45,1131,67,900,83,674,105,663,106,662,101,674,99,900,78,1130,61,1580,40,1967,30,2237,28"/>
+<area shape="rect" id="Node000005" href="$EPACollinearFlux_8cpp.html" title=" " alt="" coords="687,102,872,151"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="2237,33,1997,34,1661,43,1275,65,1077,82,884,105,872,106,872,101,883,99,1076,77,1275,59,1661,38,1997,29,2237,27"/>
+<area shape="rect" id="Node000006" href="$ElasticKTFluxes_8cpp.html" title=" " alt="" coords="896,102,1081,151"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="2238,34,2029,37,1745,48,1420,69,1255,85,1093,105,1082,106,1081,101,1092,99,1254,80,1420,64,1744,43,2029,32,2238,29"/>
+<area shape="rect" id="Node000007" href="$InelasticKTFluxes_8cpp.html" title=" " alt="" coords="1105,102,1291,151"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="2238,36,2061,41,1828,53,1566,74,1302,105,1291,106,1290,101,1301,99,1566,68,1828,48,2061,36,2238,30"/>
+<area shape="rect" id="Node000008" href="$KTFlux_8cpp.html" title=" " alt="" coords="1315,102,1500,151"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="2238,38,1915,60,1714,79,1513,105,1501,107,1500,101,1512,99,1713,73,1914,54,2238,33"/>
+<area shape="rect" id="Node000009" href="$KleinElasticHeavyIonKTFlux_8cpp.html" title=" " alt="" coords="1524,102,1744,151"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="2238,44,2016,69,1756,105,1744,106,1743,101,1755,99,2016,64,2237,39"/>
+<area shape="rect" id="Node000010" href="$PomeronKTFlux_8cpp.html" title=" " alt="" coords="1768,102,1953,151"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="2239,52,1965,105,1954,107,1953,102,1964,99,2238,47"/>
+<area shape="rect" id="Node000011" href="$ResonanceObject_8cpp.html" title=" " alt="" coords="1977,102,2136,151"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="2254,62,2128,104,2126,99,2252,57"/>
+<area shape="rect" id="Node000012" href="$src_2Physics_2Utils_8cpp.html" title=" " alt="" coords="2160,102,2308,151"/>
+<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="2303,66,2262,103,2258,99,2299,63"/>
+<area shape="rect" id="Node000013" href="$ALLM_8cpp.html" title=" " alt="" coords="2333,102,2554,151"/>
+<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="2377,62,2418,99,2415,103,2373,66"/>
+<area shape="rect" id="Node000014" href="$BodekKangXu_8cpp.html" title=" " alt="" coords="2578,102,2799,151"/>
+<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="2438,55,2601,99,2600,104,2436,60"/>
+<area shape="rect" id="Node000015" href="$CLAS_8cpp.html" title=" " alt="" coords="2823,102,3045,151"/>
+<area shape="poly" id="edge14_Node000001_Node000015" title=" " alt="" coords="2438,42,2812,99,2823,101,2822,107,2811,105,2438,48"/>
+<area shape="rect" id="Node000016" href="$ChristyBosted_8cpp.html" title=" " alt="" coords="3069,102,3290,151"/>
+<area shape="poly" id="edge15_Node000001_Node000016" title=" " alt="" coords="2438,35,2717,60,2887,78,3057,99,3069,101,3068,106,3056,105,2886,83,2717,65,2438,41"/>
+<area shape="rect" id="Node000017" href="$FioreBrasse_8cpp.html" title=" " alt="" coords="3314,102,3535,151"/>
+<area shape="poly" id="edge16_Node000001_Node000017" title=" " alt="" coords="2438,32,2818,53,3059,73,3302,99,3314,101,3313,106,3302,105,3059,78,2817,58,2437,37"/>
+<area shape="rect" id="Node000018" href="$KulaginBarinov_8cpp.html" title=" " alt="" coords="3559,102,3781,151"/>
+<area shape="poly" id="edge17_Node000001_Node000018" title=" " alt="" coords="2438,30,2641,35,2917,47,3230,68,3547,99,3559,101,3559,106,3547,105,3230,73,2917,53,2641,41,2438,35"/>
+<area shape="rect" id="Node000019" href="$StructureFunctions_2Parameterisation_8cpp.html" title=" " alt="" coords="3805,102,4026,151"/>
+<area shape="poly" id="edge18_Node000001_Node000019" title=" " alt="" coords="2438,29,2678,32,3014,42,3401,63,3599,79,3793,99,3805,101,3804,106,3792,105,3598,85,3400,69,3014,47,2678,37,2438,34"/>
+<area shape="rect" id="Node000020" href="$Schaefer_8cpp.html" title=" " alt="" coords="4050,102,4271,151"/>
+<area shape="poly" id="edge19_Node000001_Node000020" title=" " alt="" coords="2438,28,2714,29,3110,37,3570,59,3807,76,4038,99,4050,101,4049,106,4038,105,3806,82,3570,64,3110,43,2714,34,2438,33"/>
+<area shape="rect" id="Node000021" href="$Shamov_8cpp.html" title=" " alt="" coords="4295,102,4517,151"/>
+<area shape="poly" id="edge20_Node000001_Node000021" title=" " alt="" coords="2438,30,3354,52,3890,72,4114,85,4283,99,4295,101,4295,106,4283,105,4114,90,3890,78,3354,57,2438,35"/>
+<area shape="rect" id="Node000022" href="$SigmaRatio_8cpp.html" title=" " alt="" coords="4541,102,4762,151"/>
+<area shape="poly" id="edge21_Node000001_Node000022" title=" " alt="" coords="2438,30,2864,36,3468,49,4080,70,4335,84,4529,99,4541,101,4540,106,4528,105,4335,89,4080,75,3468,55,2864,41,2438,35"/>
+<area shape="rect" id="Node000023" href="$SuriYennie_8cpp.html" title=" " alt="" coords="4786,102,5007,151"/>
+<area shape="poly" id="edge22_Node000001_Node000023" title=" " alt="" coords="2438,29,2905,35,3581,47,4269,68,4557,82,4774,99,4786,101,4785,106,4774,105,4556,87,4269,73,3581,52,2905,40,2438,34"/>
+</map>

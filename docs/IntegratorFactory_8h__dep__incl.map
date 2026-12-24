@@ -1,0 +1,43 @@
+<map id="include/CepGen/Modules/IntegratorFactory.h" name="include/CepGen/Modules/IntegratorFactory.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="2365,5,2543,54"/>
+<area shape="rect" id="Node000002" href="$BasesIntegrator_8cpp.html" title=" " alt="" coords="5,102,228,151"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="2349,35,1917,41,1307,55,691,75,434,89,239,105,228,106,228,101,239,99,434,83,691,70,1307,49,1917,36,2349,30"/>
+<area shape="rect" id="Node000003" href="$GaussKronrodIntegrator_8cpp.html" title=" " alt="" coords="252,102,475,151"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="2349,35,1961,43,1423,57,882,78,657,90,486,105,476,106,475,101,486,99,656,85,882,72,1423,52,1961,38,2349,30"/>
+<area shape="rect" id="Node000004" href="$GaussLegendreIntegrator_8cpp.html" title=" " alt="" coords="499,102,732,151"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="2349,33,2070,35,1673,44,1213,66,976,83,745,105,733,106,732,101,744,99,976,77,1213,60,1673,39,2070,30,2349,28"/>
+<area shape="rect" id="Node000005" href="$NaiveIntegrator_8cpp.html" title=" " alt="" coords="756,102,978,151"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="2349,34,2106,37,1770,48,1383,69,1185,85,991,105,979,106,979,101,991,99,1185,79,1383,64,1769,42,2106,32,2349,29"/>
+<area shape="rect" id="Node000006" href="$TrapIntegrator_8cpp.html" title=" " alt="" coords="1003,102,1225,151"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="2349,35,2144,41,1867,53,1554,73,1237,105,1226,106,1225,101,1236,99,1553,68,1867,47,2143,36,2349,30"/>
+<area shape="rect" id="Node000007" href="$CuhreIntegrator_8cpp.html" title=" " alt="" coords="1249,102,1467,151"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="2349,37,1965,58,1722,78,1478,105,1467,106,1467,101,1478,99,1722,72,1965,53,2349,32"/>
+<area shape="rect" id="Node000008" href="$DivonneIntegrator_8cpp.html" title=" " alt="" coords="1491,102,1708,151"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="2349,41,2065,64,1892,83,1720,105,1709,106,1708,101,1719,99,1891,77,2064,59,2349,35"/>
+<area shape="rect" id="Node000009" href="$SuaveIntegrator_8cpp.html" title=" " alt="" coords="1732,102,1949,151"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="2349,47,1961,105,1950,106,1949,101,1960,99,2349,42"/>
+<area shape="rect" id="Node000010" href="$addons_2CubaWrapper_2src_2VegasIntegrator_8cpp.html" title=" " alt="" coords="1973,102,2191,151"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="2350,60,2176,104,2175,99,2349,55"/>
+<area shape="rect" id="Node000011" href="$addons_2PythonWrapper_2src_2Integrator_8cpp.html" title=" " alt="" coords="2215,102,2445,151"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="2413,66,2363,104,2359,99,2409,61"/>
+<area shape="rect" id="Node000012" href="$FoamIntegrator_8cpp.html" title=" " alt="" coords="2469,102,2690,151"/>
+<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="2499,61,2549,99,2546,104,2495,66"/>
+<area shape="rect" id="Node000013" href="$addons_2ROOTWrapper_2src_2Integrator_8cpp.html" title=" " alt="" coords="2714,102,2935,151"/>
+<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="2559,55,2732,99,2731,104,2558,60"/>
+<area shape="rect" id="Node000014" href="$Generator_8cpp.html" title=" " alt="" coords="2959,112,3186,141"/>
+<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="2559,42,2948,99,2999,108,2998,114,2947,105,2558,48"/>
+<area shape="rect" id="Node000015" href="$RunParameters_8cpp.html" title=" " alt="" coords="3210,112,3471,141"/>
+<area shape="poly" id="edge14_Node000001_Node000015" title=" " alt="" coords="2559,36,2847,61,3198,99,3259,108,3258,114,3197,105,2847,66,2558,42"/>
+<area shape="rect" id="Node000016" href="$InelasticNucleon_8cpp.html" title=" " alt="" coords="3495,102,3677,151"/>
+<area shape="poly" id="edge15_Node000001_Node000016" title=" " alt="" coords="2559,30,2735,36,2965,48,3224,69,3484,99,3495,101,3494,106,3483,105,3223,74,2965,54,2735,42,2559,36"/>
+<area shape="rect" id="Node000017" href="$MISERIntegrator_8cpp.html" title=" " alt="" coords="3701,102,3876,151"/>
+<area shape="poly" id="edge16_Node000001_Node000017" title=" " alt="" coords="2558,28,2767,32,3048,42,3367,63,3530,79,3689,99,3701,101,3700,107,3688,105,3529,85,3366,69,3047,48,2766,37,2558,34"/>
+<area shape="rect" id="Node000018" href="$PlainIntegrator_8cpp.html" title=" " alt="" coords="3900,102,4074,151"/>
+<area shape="poly" id="edge17_Node000001_Node000018" title=" " alt="" coords="2559,27,2797,28,3127,37,3505,59,3698,77,3888,99,3900,101,3899,107,3887,105,3698,82,3505,64,3127,43,2797,34,2559,33"/>
+<area shape="rect" id="Node000019" href="$src_2Integration_2VegasIntegrator_8cpp.html" title=" " alt="" coords="4099,102,4273,151"/>
+<area shape="poly" id="edge18_Node000001_Node000019" title=" " alt="" coords="2559,30,2887,38,3328,52,3766,72,3948,85,4086,99,4099,101,4098,107,4085,105,3948,90,3766,78,3328,58,2887,44,2558,36"/>
+<area shape="rect" id="Node000020" href="$KTIntegratedFlux_8cpp.html" title=" " alt="" coords="4297,102,4483,151"/>
+<area shape="poly" id="edge19_Node000001_Node000020" title=" " alt="" coords="2558,30,2923,37,3421,51,3920,71,4127,84,4285,99,4297,101,4297,106,4284,105,4127,90,3920,76,3421,56,2923,42,2558,35"/>
+<area shape="rect" id="Node000021" href="$src_2Utils_2DocumentationGenerator_8cpp.html" title=" " alt="" coords="4506,102,4716,151"/>
+<area shape="poly" id="edge20_Node000001_Node000021" title=" " alt="" coords="2559,30,2960,37,3520,50,4083,71,4318,84,4495,99,4506,101,4505,106,4495,105,4317,89,4083,76,3520,55,2960,42,2559,35"/>
+</map>

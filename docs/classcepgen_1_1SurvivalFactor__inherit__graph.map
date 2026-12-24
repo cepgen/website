@@ -1,0 +1,22 @@
+<map id="SurvivalFactor" name="SurvivalFactor">
+<area shape="rect" id="Node000001" title="A generic (soft) gap survival factor &#160;modelling." alt="" coords="147,367,255,397"/>
+<area shape="rect" id="Node000007" href="$classcepgen_1_1survival_1_1Constant.html" title="Constant survival factor, independent of kinematics." alt="" coords="5,446,82,476"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="160,406,73,448,71,444,157,402"/>
+<area shape="rect" id="Node000008" href="$classcepgen_1_1survival_1_1Functional.html" title="Survival factor parameterised as a mathematical expression of event&#45;level quantities." alt="" coords="105,446,190,476"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="185,411,159,447,155,444,180,408"/>
+<area shape="rect" id="Node000009" href="$classcepgen_1_1survival_1_1Grid.html" title="Survival factor interpolated from a D&#45;dimensional grid of values, as a function of D event&#45;level vari..." alt="" coords="214,446,294,476"/>
+<area shape="poly" id="edge9_Node000001_Node000009" title=" " alt="" coords="221,408,247,444,242,447,217,411"/>
+<area shape="rect" id="Node000010" href="$classgammaUPC_1_1SurvivalFactor.html" title="Beam&#45;beam non&#45;overlap correction from the gammaUPC two&#45;photon fluxes." alt="" coords="319,446,427,476"/>
+<area shape="poly" id="edge10_Node000001_Node000010" title=" " alt="" coords="247,401,343,443,340,448,245,406"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="90,288,312,318"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="204,333,204,367,198,367,198,333"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="110,138,249,168"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="186,183,201,288,196,288,181,184"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="155,5,236,35"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="195,51,184,138,179,137,189,50"/>
+<area shape="rect" id="Node000006" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="217,84,356,114"/>
+<area shape="poly" id="edge6_Node000006_Node000004" title=" " alt="" coords="225,43,271,82,268,86,222,47"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1NamedModule.html" title="Base runtime module object." alt="" coords="216,192,359,221"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="266,235,216,290,212,286,262,231"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="289,130,290,191,285,191,284,130"/>
+</map>

@@ -1,0 +1,115 @@
+p {
+  margin-bottom: 0;
+}
+li {
+  padding: 0;
+}
+h1, h2, h3, h4, h5, h6 {
+  margin: 1.5rem 0 1rem;
+}
+.note, .note::before {
+  content: "";
+  background: none;
+}
+.important, .important::before {
+  content: "";
+  background: none;
+}
+.warning, .warning::before {
+  content: "";
+  background: none;
+}
+div.highlight {
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+:target {
+  background-color: #f9ea9a;
+}
+
+/* HepForge injects its own banner and stylesheet into every page, which
+   repaints the body in white; set the theme background explicitly so that
+   the dark mode remains readable */
+html, html body {
+  background-color: var(--pst-color-background) !important;
+}
+.bd-container, .bd-main, .bd-article-container {
+  background-color: var(--pst-color-background);
+}
+html[data-theme="dark"] :target {
+  background-color: #5c4d0a;
+}
+
+/* HepForge wraps every page (header.hepforge, #hepforge-content-nosidebar >
+   #hepforge-content, footer.hepfooter) and loads its own hepforge-common.css
+   after this file; restore the theme look inside this wrapper */
+body.full-height, body > .row, #hepforge-content-nosidebar, #hepforge-content {
+  background-color: var(--pst-color-background) !important;
+  border: none !important;
+  box-shadow: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+#hepforge-content {
+  color: var(--pst-color-text-base) !important;
+  font-family: var(--pst-font-family-base) !important;
+  font-size: var(--pst-font-size-base) !important;
+  line-height: 1.65 !important;
+}
+#hepforge-content .bd-article :is(h1, h2, h3, h4, h5, h6) {
+  color: var(--pst-color-text-base) !important;
+  font-family: var(--pst-font-family-heading) !important;
+  font-weight: var(--pst-font-weight-heading) !important;
+  background: none !important;
+  border: none !important;
+  line-height: 1.25 !important;
+  margin: 1.5rem 0 1rem !important;
+}
+#hepforge-content .bd-article h1 { font-size: var(--pst-font-size-h1) !important; }
+#hepforge-content .bd-article h2 { font-size: var(--pst-font-size-h2) !important; }
+#hepforge-content .bd-article h3 { font-size: var(--pst-font-size-h3) !important; }
+#hepforge-content .bd-article h4 { font-size: var(--pst-font-size-h4) !important; }
+#hepforge-content .bd-article h5 { font-size: var(--pst-font-size-h5) !important; }
+#hepforge-content .bd-article h6 { font-size: var(--pst-font-size-h6) !important; }
+
+/* validation plots, as rendered by the cepgen_validation extension */
+.cg-validation-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
+  gap: 1rem;
+  margin: 0.5rem 0 1rem;
+}
+.cg-validation-plot {
+  margin: 0;
+  text-align: center;
+}
+.cg-validation-plot img {
+  display: block;
+  margin: 0;
+  width: 100%;
+  background-color: #fff;  /* plots are drawn on a transparent/white canvas */
+  border-radius: 0.25rem;
+}
+.cg-validation-plot figcaption {
+  font-size: 0.85em;
+  margin-top: 0.25rem;
+}
+.cg-validation-title, .cg-validation-provenance {
+  font-style: italic;
+  margin: 0.75rem 0 0.25rem;
+}
+.cg-validation-provenance {
+  font-size: 0.85em;
+}
+details.cg-validation > summary, details.cg-validation-chi2 > summary, details.cg-validation-summary > summary {
+  cursor: pointer;
+  font-weight: 600;
+  margin: 0.5rem 0;
+}
+.cg-validation-warning {
+  background-color: rgba(var(--pst-color-warning-rgb, 238, 144, 64), 0.25);
+}
+.cg-validation-set table td, .cg-validation-set table th {
+  padding: 0.15rem 0.75rem;
+}

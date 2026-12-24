@@ -1,0 +1,27 @@
+<map id="include/CepGen/Core/Exception.h" name="include/CepGen/Core/Exception.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="120,5,274,54"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,102,80,132"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="155,57,83,97,80,92,153,52"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="103,102,185,132"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="185,56,163,90,159,87,180,53"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="209,102,295,132"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="215,53,237,87,232,90,210,56"/>
+<area shape="rect" id="Node000005" href="$Message_8h.html" title=" " alt="" coords="319,102,494,132"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="256,52,358,93,356,98,254,57"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="246,180,287,209"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="381,135,302,177,299,173,379,130"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="311,180,382,209"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="397,134,369,169,365,166,393,131"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="406,180,527,209"/>
+<area shape="poly" id="edge7_Node000005_Node000008" title=" " alt="" coords="420,131,448,166,444,169,416,134"/>
+<area shape="rect" id="Node000009" href="$Logger_8h.html" title=" " alt="" coords="551,180,713,209"/>
+<area shape="poly" id="edge8_Node000005_Node000009" title=" " alt="" coords="450,130,576,172,574,177,448,135"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="467,257,530,287"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="608,212,538,252,535,247,605,208"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="554,257,611,287"/>
+<area shape="poly" id="edge10_Node000009_Node000011" title=" " alt="" coords="625,211,602,246,598,243,620,208"/>
+<area shape="rect" id="Node000012" title=" " alt="" coords="635,257,725,287"/>
+<area shape="poly" id="edge11_Node000009_Node000012" title=" " alt="" coords="643,209,665,243,661,246,639,211"/>
+<area shape="rect" id="Node000013" title=" " alt="" coords="749,257,811,287"/>
+<area shape="poly" id="edge12_Node000009_Node000013" title=" " alt="" coords="661,208,740,248,737,252,658,212"/>
+</map>

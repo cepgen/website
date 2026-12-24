@@ -1,0 +1,31 @@
+<map id="include/CepGen/PartonFluxes/KTFlux.h" name="include/CepGen/PartonFluxes/KTFlux.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="1317,5,1524,54"/>
+<area shape="rect" id="Node000002" href="$PythonWrapper_8cpp.html" title=" " alt="" coords="5,102,236,151"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1302,36,1102,43,839,55,544,75,247,105,236,106,236,101,247,99,544,70,839,50,1102,37,1302,31"/>
+<area shape="rect" id="Node000003" href="$TMDFlux_8cpp.html" title=" " alt="" coords="259,102,489,151"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="1302,39,943,61,722,80,501,105,489,106,489,101,500,99,722,75,943,56,1302,34"/>
+<area shape="rect" id="Node000004" href="$FortranInterface_8cpp.html" title=" " alt="" coords="512,102,697,151"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="1302,41,1030,64,869,82,709,105,697,107,696,101,708,99,868,77,1029,59,1302,36"/>
+<area shape="rect" id="Node000005" href="$PartonFluxFactory_8cpp.html" title=" " alt="" coords="721,102,885,151"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="1303,46,1112,70,898,105,886,107,885,102,897,99,1112,65,1302,41"/>
+<area shape="rect" id="Node000006" href="$ElasticKTFluxes_8cpp.html" title=" " alt="" coords="909,102,1095,151"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="1303,60,1095,107,1094,102,1302,55"/>
+<area shape="rect" id="Node000007" href="$InelasticKTFluxes_8cpp.html" title=" " alt="" coords="1119,102,1304,151"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="1355,63,1265,104,1262,99,1353,58"/>
+<area shape="rect" id="Node000008" href="$KMRGluonKTFlux_8cpp.html" title=" " alt="" coords="1328,102,1513,151"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="1423,69,1423,101,1418,101,1418,69"/>
+<area shape="rect" id="Node000009" href="$KTFlux_8cpp.html" title=" " alt="" coords="1537,102,1723,151"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="1488,58,1579,99,1576,104,1486,63"/>
+<area shape="rect" id="Node000010" href="$KTIntegratedFlux_8cpp.html" title=" " alt="" coords="1747,102,1932,151"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="1539,55,1747,102,1746,107,1538,60"/>
+<area shape="rect" id="Node000011" href="$KleinElasticHeavyIonKTFlux_8cpp.html" title=" " alt="" coords="1956,102,2176,151"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="1539,43,1730,67,1945,99,1957,101,1956,107,1944,105,1729,73,1538,48"/>
+<area shape="rect" id="Node000012" href="$PomeronKTFlux_8cpp.html" title=" " alt="" coords="2200,102,2385,151"/>
+<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="1539,35,1835,57,2011,76,2188,99,2200,101,2199,107,2187,105,2011,81,1834,63,1539,40"/>
+<area shape="rect" id="Node000013" href="$PartonSampler_8cpp.html" title=" " alt="" coords="2409,102,2560,151"/>
+<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="1540,30,1709,35,1923,47,2161,67,2398,99,2409,101,2408,107,2397,105,2160,73,1923,52,1708,40,1539,35"/>
+<area shape="rect" id="Node000014" href="$ModuleFactoryImpl_8h.html" title=" " alt="" coords="2585,102,2763,151"/>
+<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="1539,29,1737,34,1994,45,2283,66,2429,81,2573,99,2585,101,2584,107,2572,105,2429,86,2282,72,1994,51,1736,39,1539,35"/>
+<area shape="rect" id="Node000015" href="$ModuleFactory_8cpp.html" title=" " alt="" coords="2595,199,2753,247"/>
+<area shape="poly" id="edge14_Node000014_Node000015" title=" " alt="" coords="2677,166,2677,198,2671,198,2671,166"/>
+</map>

@@ -1,0 +1,7 @@
+<map id="SteeredObject&lt; T &gt;" name="SteeredObject&lt; T &gt;">
+<area shape="rect" id="Node000001" title="Base user&#45;steerable object." alt="" coords="5,181,145,211"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="35,102,115,132"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="78,147,78,181,72,181,72,147"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1ParametersList.html" title=" " alt="" coords="18,5,132,35"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="78,51,78,102,72,102,72,51"/>
+</map>

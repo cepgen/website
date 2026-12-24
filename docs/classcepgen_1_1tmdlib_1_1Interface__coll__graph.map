@@ -1,0 +1,12 @@
+<map id="Interface" name="Interface">
+<area shape="rect" id="Node000001" title="Common handler for a TMDlib evaluator, steered by the parameters described in description()" alt="" coords="61,357,140,386"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1SteeredObject.html" title=" " alt="" coords="5,278,196,307"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="103,323,103,356,98,356,98,323"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="55,102,135,132"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="99,148,103,277,97,277,93,148"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="116,181,256,211"/>
+<area shape="poly" id="edge5_Node000005_Node000003" title=" " alt="" coords="125,140,171,179,168,183,121,144"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1ParametersList.html" title=" " alt="" coords="38,5,152,35"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="98,51,98,102,93,102,93,51"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="165,224,115,279,111,275,161,220"/>
+</map>

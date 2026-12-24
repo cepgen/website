@@ -1,0 +1,18 @@
+<map id="CentralPhaseSpace2to1" name="CentralPhaseSpace2to1">
+<area shape="rect" id="Node000001" title="2&#45;to&#45;1 central system phase space mapper" alt="" coords="24,562,192,592"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1CentralPhaseSpace.html" title="Central system phase space mapper: builds the momenta of the N central particles produced in the two&#45;..." alt="" coords="39,483,177,513"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="111,528,111,562,105,562,105,528"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="5,385,211,434"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="111,449,111,482,105,482,105,449"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="17,235,156,264"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="93,279,107,384,102,385,88,280"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="63,102,143,132"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="102,147,91,235,86,234,96,147"/>
+<area shape="rect" id="Node000008" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="124,181,263,211"/>
+<area shape="poly" id="edge8_Node000008_Node000005" title=" " alt="" coords="132,140,179,179,175,183,129,144"/>
+<area shape="rect" id="Node000006" href="$classcepgen_1_1ParametersList.html" title=" " alt="" coords="46,5,160,35"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="105,51,105,102,100,102,100,51"/>
+<area shape="rect" id="Node000007" href="$classcepgen_1_1NamedModule.html" title="Base runtime module object." alt="" coords="124,288,266,318"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="175,332,130,386,126,383,171,328"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="196,226,197,288,192,288,191,227"/>
+</map>

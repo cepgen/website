@@ -1,0 +1,17 @@
+<map id="/Package/src/HelicityAmplitudes/Kinematics.cpp" name="/Package/src/HelicityAmplitudes/Kinematics.cpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="123,5,342,54"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,112,87,141"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="187,57,89,106,86,102,185,52"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="111,112,170,141"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="212,56,167,102,163,98,208,52"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="195,112,270,141"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="235,54,235,96,230,96,230,54"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="295,112,352,141"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="257,52,301,98,297,102,253,56"/>
+<area shape="rect" id="Node000006" href="$HelicityAmplitudes_2Kinematics_8h.html" title=" " alt="" coords="376,102,567,151"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="293,52,399,93,397,98,291,57"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="403,199,457,228"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="462,152,446,186,441,183,457,150"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="481,199,542,228"/>
+<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="485,150,500,183,496,185,480,152"/>
+</map>

@@ -1,0 +1,18 @@
+<map id="PomeronKTFlux" name="PomeronKTFlux">
+<area shape="rect" id="Node000001" title="Elastic, kT&#45;dependent pomeron emission from a proton (Donnachie&#45;Landshoff modelling)" alt="" coords="47,525,166,555"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1KTFlux.html" title=" " alt="" coords="76,446,137,476"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="109,491,109,525,104,525,104,491"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1PartonFlux.html" title="A general factorised parton flux modelling." alt="" coords="62,367,151,397"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="109,412,109,446,104,446,104,412"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="5,288,208,318"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="109,333,109,367,104,367,104,333"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="16,138,155,168"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="92,183,107,288,102,288,87,184"/>
+<area shape="rect" id="Node000006" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="61,5,141,35"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="100,51,90,138,84,137,95,50"/>
+<area shape="rect" id="Node000008" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="122,84,262,114"/>
+<area shape="poly" id="edge8_Node000008_Node000006" title=" " alt="" coords="131,43,177,82,174,86,127,47"/>
+<area shape="rect" id="Node000007" href="$classcepgen_1_1NamedModule.html" title="Base runtime module object." alt="" coords="122,192,264,221"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="172,235,121,290,117,286,168,231"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="195,130,196,191,190,191,190,130"/>
+</map>

@@ -1,0 +1,10 @@
+<map id="FioreBrasse::Resonance" name="FioreBrasse::Resonance">
+<area shape="rect" id="Node000001" title="Description of a single resonance in the modelling." alt="" coords="21,260,189,290"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1SteeredObject.html" title=" " alt="" coords="5,181,205,211"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="108,226,108,260,102,260,102,226"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="60,5,140,35"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="103,51,107,181,102,181,98,51"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="121,84,260,114"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="129,43,176,82,172,86,126,47"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="170,127,120,182,116,179,166,124"/>
+</map>

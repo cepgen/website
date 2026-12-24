@@ -1,0 +1,16 @@
+<map id="WBModel" name="WBModel">
+<area shape="rect" id="Node000001" title=" " alt="" coords="90,446,171,476"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1amplitudes_1_1HelicityAmplitudes.html" title="Amplitudes computational tool, as developed by Nachtmann et al. ." alt="" coords="62,367,199,397"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="133,412,133,446,128,446,128,412"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="5,288,256,318"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="133,333,133,367,128,367,128,333"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="40,138,179,168"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="116,183,131,288,126,288,111,184"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="85,5,165,35"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="124,51,114,138,108,137,119,50"/>
+<area shape="rect" id="Node000007" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="146,84,286,114"/>
+<area shape="poly" id="edge7_Node000007_Node000005" title=" " alt="" coords="155,43,201,82,198,86,151,47"/>
+<area shape="rect" id="Node000006" href="$classcepgen_1_1NamedModule.html" title="Base runtime module object." alt="" coords="146,192,288,221"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="196,235,145,290,141,286,192,231"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="219,130,220,191,214,191,214,130"/>
+</map>

@@ -1,0 +1,31 @@
+<map id="include/CepGen/PartonFluxes/CollinearFlux.h" name="include/CepGen/PartonFluxes/CollinearFlux.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="1574,5,1781,54"/>
+<area shape="rect" id="Node000002" href="$addons_2APFELWrapper_2src_2CollinearFlux_8cpp.html" title=" " alt="" coords="5,102,230,151"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1559,34,1318,38,990,49,618,70,428,85,242,105,231,106,230,101,241,99,427,80,618,65,990,44,1318,33,1559,29"/>
+<area shape="rect" id="Node000003" href="$addons_2GammaUPCWrapper_2src_2CollinearFlux_8cpp.html" title=" " alt="" coords="254,102,514,151"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="1559,37,1105,58,816,77,526,105,515,106,514,101,525,99,816,72,1104,52,1559,32"/>
+<area shape="rect" id="Node000004" href="$gammaupc__fluxes_8cc.html" title=" " alt="" coords="538,102,798,151"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="1559,40,1222,64,1017,82,811,105,799,106,798,101,811,99,1016,77,1222,59,1558,35"/>
+<area shape="rect" id="Node000005" href="$addons_2LHAPDFWrapper_2src_2CollinearFlux_8cpp.html" title=" " alt="" coords="823,102,1060,151"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="1559,46,1333,71,1073,105,1061,106,1060,101,1072,99,1333,65,1559,40"/>
+<area shape="rect" id="Node000006" href="$addons_2Pythia8Wrapper_2src_2CollinearFlux_8cpp.html" title=" " alt="" coords="1084,102,1316,151"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="1559,57,1317,105,1316,99,1558,52"/>
+<area shape="rect" id="Node000007" href="$PythonWrapper_8cpp.html" title=" " alt="" coords="1341,102,1571,151"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="1609,63,1513,104,1510,99,1607,58"/>
+<area shape="rect" id="Node000008" href="$PartonFluxFactory_8cpp.html" title=" " alt="" coords="1595,102,1760,151"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="1680,69,1680,101,1675,101,1675,69"/>
+<area shape="rect" id="Node000009" href="$src_2PartonFluxes_2CollinearFlux_8cpp.html" title=" " alt="" coords="1784,102,1969,151"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="1742,59,1828,99,1825,104,1740,63"/>
+<area shape="rect" id="Node000010" href="$DreesZeppenfeldCollinearFlux_8cpp.html" title=" " alt="" coords="1993,102,2234,151"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="1796,54,2005,99,2004,104,1795,59"/>
+<area shape="rect" id="Node000011" href="$EPACollinearFlux_8cpp.html" title=" " alt="" coords="2258,102,2444,151"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="1796,40,2006,64,2246,99,2258,102,2257,107,2245,105,2006,70,1796,45"/>
+<area shape="rect" id="Node000012" href="$KTIntegratedFlux_8cpp.html" title=" " alt="" coords="2468,102,2653,151"/>
+<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="1796,34,2097,57,2277,75,2457,99,2468,101,2467,106,2456,105,2276,81,2096,62,1796,40"/>
+<area shape="rect" id="Node000013" href="$PartonSampler_8cpp.html" title=" " alt="" coords="2677,102,2828,151"/>
+<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="1796,30,1967,35,2184,46,2425,67,2666,99,2677,101,2676,107,2665,105,2424,72,2184,52,1967,40,1796,35"/>
+<area shape="rect" id="Node000014" href="$ModuleFactoryImpl_8h.html" title=" " alt="" coords="2852,102,3031,151"/>
+<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="1796,29,1995,34,2255,45,2547,66,2695,81,2841,99,2853,101,2852,107,2840,105,2695,86,2547,71,2255,50,1995,39,1796,35"/>
+<area shape="rect" id="Node000015" href="$ModuleFactory_8cpp.html" title=" " alt="" coords="2863,199,3020,247"/>
+<area shape="poly" id="edge14_Node000014_Node000015" title=" " alt="" coords="2944,166,2944,198,2939,198,2939,166"/>
+</map>

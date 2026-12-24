@@ -1,0 +1,38 @@
+<map id="KTFlux" name="KTFlux">
+<area shape="rect" id="Node000001" title=" " alt="" coords="1133,219,1195,248"/>
+<area shape="rect" id="Node000008" href="$classElasticKTFlux.html" title="Base class for all coherent, elastic kt&#45;dependent photon emission from beam modellings." alt="" coords="1289,85,1387,115"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="1177,204,1204,163,1222,142,1243,125,1264,113,1288,105,1289,110,1266,118,1245,129,1226,146,1208,166,1182,206"/>
+<area shape="rect" id="Node000013" href="$classInelasticNucleonKTFlux.html" title=" " alt="" coords="1257,139,1420,168"/>
+<area shape="poly" id="edge13_Node000001_Node000013" title=" " alt="" coords="1195,207,1243,178,1272,166,1274,171,1245,183,1198,211"/>
+<area shape="rect" id="Node000015" href="$structKMRGluonKTFlux.html" title=" " alt="" coords="1275,192,1401,222"/>
+<area shape="poly" id="edge15_Node000001_Node000015" title=" " alt="" coords="1210,224,1274,214,1275,219,1210,229"/>
+<area shape="rect" id="Node000016" href="$classKleinElasticHeavyIonKTFlux.html" title="Realistic nuclear form&#45;factor as used in STARLIGHT See ." alt="" coords="1244,245,1432,275"/>
+<area shape="poly" id="edge16_Node000001_Node000016" title=" " alt="" coords="1210,238,1244,243,1243,248,1210,243"/>
+<area shape="rect" id="Node000017" href="$classPomeronKTFlux.html" title="Elastic, kT&#45;dependent pomeron emission from a proton (Donnachie&#45;Landshoff modelling)" alt="" coords="1279,299,1397,328"/>
+<area shape="poly" id="edge17_Node000001_Node000017" title=" " alt="" coords="1198,256,1245,284,1279,297,1277,302,1243,289,1195,260"/>
+<area shape="rect" id="Node000018" href="$classTMDFlux.html" title=" " alt="" coords="1301,352,1376,382"/>
+<area shape="poly" id="edge18_Node000001_Node000018" title=" " alt="" coords="1182,261,1208,301,1226,321,1245,338,1272,351,1301,359,1299,365,1270,356,1243,342,1222,325,1204,304,1177,263"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1PartonFlux.html" title="A general factorised parton flux modelling." alt="" coords="996,219,1084,248"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1099,231,1133,231,1133,236,1099,236"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="744,219,946,248"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="962,231,995,231,995,236,962,236"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="298,196,438,226"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="454,212,744,226,744,231,453,218"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="5,223,86,252"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="101,228,109,227,298,212,298,217,110,232,102,233"/>
+<area shape="rect" id="Node000007" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="135,248,274,278"/>
+<area shape="poly" id="edge7_Node000007_Node000005" title=" " alt="" coords="102,244,135,249,134,254,101,249"/>
+<area shape="rect" id="Node000006" href="$classcepgen_1_1NamedModule.html" title="Base runtime module object." alt="" coords="462,248,604,278"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="619,254,720,246,743,243,744,249,720,251,620,260"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="290,260,461,260,461,266,290,266"/>
+<area shape="rect" id="Node000009" href="$structBudnevElasticKTFlux.html" title="Budnev coherent photon emission from a beam particle." alt="" coords="1514,32,1660,62"/>
+<area shape="poly" id="edge9_Node000008_Node000009" title=" " alt="" coords="1402,84,1514,60,1515,65,1403,89"/>
+<area shape="rect" id="Node000012" href="$classElasticHeavyIonKTFlux.html" title="Photon emission from heavy ion." alt="" coords="1508,85,1666,115"/>
+<area shape="poly" id="edge12_Node000008_Node000012" title=" " alt="" coords="1403,98,1507,98,1507,103,1403,103"/>
+<area shape="rect" id="Node000010" href="$classBudnevElasticHeavyIonKTFlux.html" title="Budnev coherent photon emission from a heavy ion." alt="" coords="1741,5,1947,35"/>
+<area shape="poly" id="edge10_Node000009_Node000010" title=" " alt="" coords="1675,35,1741,28,1741,33,1675,40"/>
+<area shape="rect" id="Node000011" href="$classBudnevElasticLeptonKTFlux.html" title="Budnev coherent photon emission from a lepton beam." alt="" coords="1749,59,1939,88"/>
+<area shape="poly" id="edge11_Node000009_Node000011" title=" " alt="" coords="1675,53,1749,61,1749,66,1675,59"/>
+<area shape="rect" id="Node000014" href="$structBudnevInelasticNucleonKTFlux.html" title=" " alt="" coords="1482,139,1692,168"/>
+<area shape="poly" id="edge14_Node000013_Node000014" title=" " alt="" coords="1436,151,1481,151,1481,156,1436,156"/>
+</map>

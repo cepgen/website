@@ -1,0 +1,51 @@
+<map id="/Package/addons/BoostWrapper/src/NaiveIntegrator.cpp" name="/Package/addons/BoostWrapper/src/NaiveIntegrator.cpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="166,5,388,54"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,102,176,151"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="232,57,152,97,149,92,229,52"/>
+<area shape="rect" id="Node000003" href="$Integrand_8h.html" title=" " alt="" coords="80,432,226,480"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="266,55,234,124,221,168,216,212,216,293,212,327,203,361,177,420,173,417,198,360,207,326,211,292,211,212,216,166,229,122,261,53"/>
+<area shape="rect" id="Node000005" href="$install_2include_2CepGen_2Integration_2Integrator_8h.html" title=" " alt="" coords="269,102,416,151"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="296,53,320,87,315,90,291,56"/>
+<area shape="rect" id="Node000020" href="$IntegratorFactory_8h.html" title=" " alt="" coords="599,102,798,151"/>
+<area shape="poly" id="edge22_Node000001_Node000020" title=" " alt="" coords="384,52,584,97,583,102,382,57"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="164,684,225,713"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="160,480,192,668,187,669,155,481"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="301,199,384,228"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="345,151,345,183,340,183,340,151"/>
+<area shape="rect" id="Node000007" href="$NamedModule_8h.html" title=" " alt="" coords="458,199,696,228"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="409,149,525,190,523,195,407,154"/>
+<area shape="rect" id="Node000016" href="$Limits_8h.html" title=" " alt="" coords="340,606,497,636"/>
+<area shape="poly" id="edge19_Node000005_Node000016" title=" " alt="" coords="366,150,398,197,418,242,424,290,424,457,422,590,417,590,419,457,419,290,413,243,394,200,361,153"/>
+<area shape="rect" id="Node000019" href="$Value_8h.html" title=" " alt="" coords="219,528,373,558"/>
+<area shape="poly" id="edge20_Node000005_Node000019" title=" " alt="" coords="324,153,291,200,272,243,266,290,266,370,275,448,290,513,285,514,269,449,261,370,261,290,267,242,287,197,319,150"/>
+<area shape="rect" id="Node000008" href="$SteeredObject_8h.html" title=" " alt="" coords="472,276,683,306"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="580,229,580,261,575,261,575,229"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="459,354,541,384"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="564,309,527,345,523,341,561,305"/>
+<area shape="rect" id="Node000010" href="$Steerable_8h.html" title=" " alt="" coords="565,354,747,384"/>
+<area shape="poly" id="edge9_Node000008_Node000010" title=" " alt="" coords="594,305,632,341,628,345,590,309"/>
+<area shape="rect" id="Node000011" href="$ParametersDescription_8h.html" title=" " alt="" coords="523,441,789,471"/>
+<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="659,384,659,426,653,426,653,384"/>
+<area shape="rect" id="Node000012" href="$ParametersList_8h.html" title=" " alt="" coords="532,528,748,558"/>
+<area shape="poly" id="edge11_Node000011_Node000012" title=" " alt="" coords="656,472,648,514,643,513,651,471"/>
+<area shape="rect" id="Node000013" title=" " alt="" coords="538,606,587,636"/>
+<area shape="poly" id="edge12_Node000012_Node000013" title=" " alt="" coords="627,561,589,597,586,593,623,557"/>
+<area shape="rect" id="Node000014" title=" " alt="" coords="611,606,669,636"/>
+<area shape="poly" id="edge13_Node000012_Node000014" title=" " alt="" coords="643,559,643,590,637,590,637,559"/>
+<area shape="rect" id="Node000015" title=" " alt="" coords="693,606,813,636"/>
+<area shape="poly" id="edge14_Node000012_Node000015" title=" " alt="" coords="663,556,721,595,718,600,660,561"/>
+<area shape="poly" id="edge15_Node000012_Node000016" title=" " alt="" coords="599,561,475,603,473,598,597,556"/>
+<area shape="poly" id="edge18_Node000016_Node000004" title=" " alt="" coords="377,639,241,684,239,679,376,634"/>
+<area shape="rect" id="Node000017" title=" " alt="" coords="287,684,348,713"/>
+<area shape="poly" id="edge16_Node000016_Node000017" title=" " alt="" coords="401,638,350,676,347,672,398,634"/>
+<area shape="rect" id="Node000018" title=" " alt="" coords="391,684,446,713"/>
+<area shape="poly" id="edge17_Node000016_Node000018" title=" " alt="" coords="421,636,421,668,416,668,416,636"/>
+<area shape="poly" id="edge21_Node000019_Node000017" title=" " alt="" coords="300,558,316,668,310,668,295,559"/>
+<area shape="rect" id="Node000021" href="$ModuleFactory_8h.html" title=" " alt="" coords="730,199,968,228"/>
+<area shape="poly" id="edge23_Node000020_Node000021" title=" " alt="" coords="742,149,812,188,809,193,739,154"/>
+<area shape="poly" id="edge26_Node000021_Node000011" title=" " alt="" coords="842,230,812,278,798,308,789,333,780,358,761,385,731,414,698,436,695,431,727,409,756,382,775,355,784,331,793,306,807,275,837,227"/>
+<area shape="rect" id="Node000022" title=" " alt="" coords="821,276,896,306"/>
+<area shape="poly" id="edge24_Node000021_Node000022" title=" " alt="" coords="854,229,858,261,852,261,848,229"/>
+<area shape="rect" id="Node000023" title=" " alt="" coords="919,276,990,306"/>
+<area shape="poly" id="edge25_Node000021_Node000023" title=" " alt="" coords="871,227,924,265,921,269,867,231"/>
+</map>

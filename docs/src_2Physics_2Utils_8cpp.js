@@ -1,0 +1,11 @@
+var src_2Physics_2Utils_8cpp =
+[
+    [ "energyFromW", "src_2Physics_2Utils_8cpp.html#ad5131cb79dff2eb8185d34212009daff", null ],
+    [ "mX2", "src_2Physics_2Utils_8cpp.html#a0494d73a4bc005dd52cb03640a282b98", null ],
+    [ "mX2", "src_2Physics_2Utils_8cpp.html#ada3ddb78352edb6d9e7cdef030af0f76", null ],
+    [ "q2", "src_2Physics_2Utils_8cpp.html#ab721931ff89381997bf1e80ef9bb6797", null ],
+    [ "q2", "src_2Physics_2Utils_8cpp.html#a464820ace93f4988f522635facb8162e", null ],
+    [ "tau", "src_2Physics_2Utils_8cpp.html#a2fde50d42c76284990950eb3884b01cf", null ],
+    [ "xBj", "src_2Physics_2Utils_8cpp.html#a01b7ebe6025cc95c2441e2dcfce9e5d3", null ],
+    [ "x_limits", "src_2Physics_2Utils_8cpp.html#a501b49c47de0defe0de1ec7c3ce09d0f", null ]
+];

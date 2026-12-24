@@ -1,0 +1,16 @@
+<map id="GaussLegendreIntegrator&lt; N &gt;" name="GaussLegendreIntegrator&lt; N &gt;">
+<area shape="rect" id="Node000001" title="Gauss&#45;Legendre integration algorithm." alt="" coords="5,446,221,476"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1Integrator.html" title="Integration algorithm." alt="" coords="70,367,156,397"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="116,412,116,446,110,446,110,412"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="13,288,213,318"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="116,333,116,367,110,367,110,333"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="22,138,161,168"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="99,183,114,288,108,288,93,184"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="68,5,148,35"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="107,51,96,138,91,137,101,50"/>
+<area shape="rect" id="Node000007" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="129,84,268,114"/>
+<area shape="poly" id="edge7_Node000007_Node000005" title=" " alt="" coords="137,43,184,82,180,86,134,47"/>
+<area shape="rect" id="Node000006" href="$classcepgen_1_1NamedModule.html" title="Base runtime module object." alt="" coords="129,192,271,221"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="179,235,128,290,124,286,175,231"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="201,130,202,191,197,191,196,130"/>
+</map>

@@ -1,0 +1,13 @@
+<map id="include/CepGenPythia6/DiffractiveState.h" name="include/CepGenPythia6/DiffractiveState.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="33,5,199,54"/>
+<area shape="rect" id="Node000002" href="$install_2include_2CepGen_2Physics_2DiffractiveState_8h.html" title=" " alt="" coords="22,102,210,151"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="119,54,119,86,113,86,113,54"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,199,67,228"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="96,153,62,189,58,185,92,149"/>
+<area shape="rect" id="Node000004" href="$Momentum_8h.html" title=" " alt="" coords="91,199,301,228"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="140,149,174,185,170,189,136,153"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="128,276,181,306"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="191,230,172,264,167,261,186,228"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="205,276,267,306"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="206,228,224,261,219,264,201,230"/>
+</map>

@@ -1,0 +1,37 @@
+<map id="include/CepGen/Utils/ResonanceModel.h" name="include/CepGen/Utils/ResonanceModel.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="205,5,358,54"/>
+<area shape="rect" id="Node000002" href="$ModuleFactory_8h.html" title=" " alt="" coords="162,102,401,132"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="284,55,284,86,279,86,279,55"/>
+<area shape="rect" id="Node000010" href="$Limits_8h.html" title=" " alt="" coords="41,490,197,520"/>
+<area shape="poly" id="edge18_Node000001_Node000010" title=" " alt="" coords="218,57,183,77,153,104,136,125,127,145,122,166,121,193,121,351,121,475,116,475,116,351,116,193,117,165,122,143,132,123,149,100,180,73,215,52"/>
+<area shape="rect" id="Node000014" href="$NamedModule_8h.html" title=" " alt="" coords="425,102,663,132"/>
+<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="356,52,487,94,485,99,354,57"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="156,180,231,209"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="267,134,223,172,219,167,263,130"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="254,180,325,209"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="285,132,289,164,284,164,280,133"/>
+<area shape="rect" id="Node000005" href="$ParametersDescription_8h.html" title=" " alt="" coords="229,335,494,365"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="300,130,321,151,338,178,352,215,359,253,365,319,359,320,354,254,346,217,334,181,316,155,296,134"/>
+<area shape="rect" id="Node000006" href="$ParametersList_8h.html" title=" " alt="" coords="254,413,469,442"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="364,365,364,397,359,397,359,365"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="447,490,495,520"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="383,441,439,479,436,483,380,445"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="221,490,278,520"/>
+<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="342,445,284,483,282,479,339,441"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="303,490,423,520"/>
+<area shape="poly" id="edge8_Node000006_Node000009" title=" " alt="" coords="364,443,365,474,359,475,359,443"/>
+<area shape="poly" id="edge9_Node000006_Node000010" title=" " alt="" coords="316,445,179,488,178,483,315,440"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="5,568,67,598"/>
+<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="105,523,64,559,61,556,101,519"/>
+<area shape="rect" id="Node000012" title=" " alt="" coords="91,568,146,598"/>
+<area shape="poly" id="edge11_Node000010_Node000012" title=" " alt="" coords="121,521,121,552,116,552,116,521"/>
+<area shape="rect" id="Node000013" title=" " alt="" coords="171,568,232,598"/>
+<area shape="poly" id="edge12_Node000010_Node000013" title=" " alt="" coords="136,519,177,556,173,559,132,523"/>
+<area shape="rect" id="Node000015" href="$SteeredObject_8h.html" title=" " alt="" coords="438,180,650,209"/>
+<area shape="poly" id="edge14_Node000014_Node000015" title=" " alt="" coords="547,132,547,164,541,164,541,132"/>
+<area shape="rect" id="Node000016" title=" " alt="" coords="399,257,481,287"/>
+<area shape="poly" id="edge15_Node000015_Node000016" title=" " alt="" coords="526,212,473,250,470,246,523,208"/>
+<area shape="rect" id="Node000017" href="$Steerable_8h.html" title=" " alt="" coords="505,257,687,287"/>
+<area shape="poly" id="edge16_Node000015_Node000017" title=" " alt="" coords="556,208,580,243,575,246,552,211"/>
+<area shape="poly" id="edge17_Node000017_Node000005" title=" " alt="" coords="553,290,421,332,419,327,551,285"/>
+</map>

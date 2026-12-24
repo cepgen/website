@@ -1,0 +1,12 @@
+<map id="Kinematics" name="Kinematics">
+<area shape="rect" id="Node000001" title="List of kinematic constraints to apply on the process phase space." alt="" coords="61,357,148,386"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1SteeredObject.html" title=" " alt="" coords="5,278,204,307"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="107,323,107,356,102,356,102,323"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="59,102,139,132"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="103,148,107,277,101,277,97,148"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="120,181,260,211"/>
+<area shape="poly" id="edge5_Node000005_Node000003" title=" " alt="" coords="129,140,175,179,172,183,125,144"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1ParametersList.html" title=" " alt="" coords="42,5,156,35"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="102,51,102,102,97,102,97,51"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="169,224,119,279,115,275,165,220"/>
+</map>

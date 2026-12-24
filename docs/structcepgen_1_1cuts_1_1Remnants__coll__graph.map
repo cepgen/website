@@ -1,0 +1,16 @@
+<map id="Remnants" name="Remnants">
+<area shape="rect" id="Node000001" title="Outgoing beam remnant&#45;like particles phase space cuts." alt="" coords="185,412,268,442"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1SteeredObject.html" title=" " alt="" coords="56,278,250,307"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="171,320,221,411,216,413,166,323"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="22,102,103,132"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="63,147,65,178,74,210,86,229,102,247,134,275,131,279,98,251,82,233,69,212,60,179,58,147"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="84,181,223,211"/>
+<area shape="poly" id="edge5_Node000005_Node000003" title=" " alt="" coords="92,140,138,179,135,183,89,144"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1ParametersList.html" title=" " alt="" coords="5,5,120,35"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="65,51,65,102,60,102,60,51"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="156,226,156,277,151,277,151,226"/>
+<area shape="rect" id="Node000006" href="$classcepgen_1_1Limits.html" title="Validity interval for a variable." alt="" coords="286,278,343,307"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="299,322,238,413,234,410,294,319"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="246,181,407,211"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="325,226,319,278,314,277,320,226"/>
+</map>

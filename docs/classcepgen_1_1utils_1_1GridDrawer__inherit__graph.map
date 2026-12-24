@@ -1,0 +1,10 @@
+<map id="GridDrawer" name="GridDrawer">
+<area shape="rect" id="Node000001" title="Utility object to draw a grid values mapping." alt="" coords="61,260,155,290"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1SteeredObject.html" title=" " alt="" coords="5,181,211,211"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="111,226,111,260,105,260,105,226"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="63,5,143,35"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="106,51,110,181,105,181,101,51"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="124,84,263,114"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="132,43,179,82,175,86,129,47"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="173,127,123,182,119,179,169,124"/>
+</map>

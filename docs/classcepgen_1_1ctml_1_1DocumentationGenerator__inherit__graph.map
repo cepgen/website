@@ -1,0 +1,16 @@
+<map id="DocumentationGenerator" name="DocumentationGenerator">
+<area shape="rect" id="Node000001" title="CTML documentation generator object." alt="" coords="24,465,207,495"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1utils_1_1DocumentationGenerator.html" title="Documentation generator object." alt="" coords="24,386,207,416"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="118,431,118,465,113,465,113,431"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="5,288,226,337"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="118,352,118,386,113,386,113,352"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="25,138,164,168"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="101,183,115,288,110,288,95,183"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="70,5,150,35"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="109,51,99,138,93,137,104,50"/>
+<area shape="rect" id="Node000007" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="131,84,271,114"/>
+<area shape="poly" id="edge7_Node000007_Node000005" title=" " alt="" coords="140,43,186,82,183,86,136,47"/>
+<area shape="rect" id="Node000006" href="$classcepgen_1_1NamedModule.html" title="Base runtime module object." alt="" coords="131,192,273,221"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="183,235,137,289,133,286,179,232"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="204,130,205,191,199,191,199,130"/>
+</map>

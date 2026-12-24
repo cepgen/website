@@ -1,0 +1,643 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="./" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Factorised processes: formalism &#8212; CepGen  documentation</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=90905a2f556bf617f1a9" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=90905a2f556bf617f1a9" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=a746c00c" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=4418a689" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="_static/hacks.css?v=171731b5" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="_static/scripts/fontawesome.js?digest=90905a2f556bf617f1a9"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=90905a2f556bf617f1a9" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=90905a2f556bf617f1a9" />
+
+    <script src="_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="_static/togglebutton.js?v=b8b12719"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>window.MathJax = {"tex": {"inlineMath": [["\\(", "\\)"]], "displayMath": [["\\[", "\\]"]], "processEscapes": true, "macros": {"Pom": "{\\rm I\\!P}", "Reg": "{\\rm I\\!R}", "gg": ["{\\gamma\\gamma\\rightarrow #1}", 1], "ggx": "{\\gg{X}}", "ggll": "{\\gg{\\ell^+\\ell^-}}", "ggff": "{\\gg{f\\bar f}}", "ggww": "{\\gg{W^+W^-}}", "kt": "{k_{\\rm T}}", "pt": "{p_{\\rm T}}", "tot": "{\\rm tot}", "vecqt": "{\\bf q_{\\rm T}}", "xbj": "{x_{\\rm Bj}}"}}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'processes-factorised';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="Factorised processes: catalogue" href="processes-central.html" />
+    <link rel="prev" title="LPAIR’s \(\ggll\)" href="processes-lpair.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="_static/searchtools.js"></script>
+    <script src="_static/language_data.js"></script>
+    <script src="searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search..."
+         aria-label="Search..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+<header id="pst-header" class="bd-header d-none" aria-hidden="true"></header>
+
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="index.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="_static/small-cepgen-logo.png" class="logo__image only-light" alt="CepGen  documentation - Home"/>
+    <img src="_static/small-cepgen-logo-dark.png" class="logo__image only-dark pst-js-only" alt="CepGen  documentation - Home"/>
+  
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Basics:</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference external" href="https://github.com/cepgen/cepgen/releases">Downloads</a></li>
+<li class="toctree-l1"><a class="reference internal" href="changelog.html">Changelog</a></li>
+<li class="toctree-l1"><a class="reference internal" href="install.html">Installation procedure</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usage.html">General usage</a></li>
+<li class="toctree-l1"><a class="reference internal" href="raw-modules.html">Modules parameters</a></li>
+<li class="toctree-l1"><a class="reference internal" href="zz-bibliography.html">Bibliography</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://cepgen.hepforge.org/docs">Reference</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Configuration:</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="cards-python.html">Python configurations</a></li>
+<li class="toctree-l1"><a class="reference internal" href="event.html">Event content definition</a></li>
+<li class="toctree-l1"><a class="reference internal" href="event-modifiers.html">Event modification algorithms</a></li>
+<li class="toctree-l1"><a class="reference internal" href="output-formats.html">Output formats</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Processes:</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="processes.html">General concepts</a></li>
+<li class="toctree-l1"><a class="reference internal" href="processes-lpair.html">LPAIR</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">Factorised processes: formalism</a></li>
+<li class="toctree-l1"><a class="reference internal" href="processes-central.html">Factorised processes: catalogue</a></li>
+<li class="toctree-l1"><a class="reference internal" href="processes-comparisons.html">Validation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="processes-devel.html">Development of new processes</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Advanced usage:</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="structure-functions.html">Structure functions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="survival-factors.html">Gap survival factors</a></li>
+<li class="toctree-l1"><a class="reference internal" href="helicity-amplitudes.html">Helicity amplitudes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="integrators.html">Monte Carlo numerical integrators</a></li>
+<li class="toctree-l1"><a class="reference internal" href="random-generators.html">Random number generators</a></li>
+<li class="toctree-l1"><a class="reference internal" href="processes-madgraph.html">MG5_aMC@NLO interface</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cards-lpair.html">LPAIR-like steering cards</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+<a href="https://github.com/cepgen/cepgen" target="_blank"
+   class="btn btn-sm btn-source-repository-button"
+   title="Source repository"
+   data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+
+</a>
+
+
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+  </ul>
+</div>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Factorised processes: formalism</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#phase-space-construction">Phase space construction</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#collinear-parton-emission">Collinear parton emission</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#kt-factorised-processes"><span class="math notranslate nohighlight">\(\kt\)</span>-factorised processes</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#parton-fluxes">Parton fluxes</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#collinear-fluxes">Collinear fluxes</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#kt-dependent-fluxes"><span class="math notranslate nohighlight">\(\kt\)</span>-dependent fluxes</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pomeron-flux">Pomeron flux</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#common-options">Common options</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section id="factorised-processes">
+<span id="factorised-processes-formalism"></span><h1>Factorised processes: formalism<a class="headerlink" href="#factorised-processes" title="Link to this heading">#</a></h1>
+<p>This page describes the different techniques used to simplify the computation of a central exclusive process through the factorisation of its total matrix element into sub-blocks:</p>
+<ul class="simple">
+<li><p>a parton-from-beam particle flux, encompassing all kinematic features of a “physical” emission, possibly leaving the beam particle on-shell (i.e. surviving the emission), or in a diffractive state (possibly dissociating into a hadronic jet) ;</p></li>
+<li><p>a parton-parton matrix element, e.g. a <span class="math notranslate nohighlight">\(\gamma\gamma\to X\)</span> process, much easier to compute than the full beam-beam interaction <span class="math notranslate nohighlight">\(S\)</span>-matrix.</p></li>
+</ul>
+<p>CepGen gives the user a relative freedom in its implementation of factorised, two-parton level processes.
+Two main parton emission types (and central matrix element definitions) are indeed handled:</p>
+<ul class="simple">
+<li><p>a standard, collinear parton emission, with a <span class="math notranslate nohighlight">\(x\)</span> (inelasticity) and <span class="math notranslate nohighlight">\(Q^2\)</span> squared momentum transfer dependence, implying a full momentum transfer along the beam direction (conventionally, the <span class="math notranslate nohighlight">\(z\)</span>-axis) ; this technique is used in many other Monte Carlo generators for the simulation of CEPs ;</p></li>
+<li><p>a parton <span class="math notranslate nohighlight">\(\kt\)</span>-dependent emission, also involving a dependence in the transverse parton virtuality, <span class="math notranslate nohighlight">\(\kt\)</span>, involving a broader definition of the phase space (i.e. more time-consuming, but more precise).</p></li>
+</ul>
+<p>All the processes described in <a class="reference internal" href="processes-central.html"><span class="std std-doc">the factorised processes catalogue</span></a> are built on top of this machinery, and can be run in both factorisation schemes.
+To be considered as a valid factorised process implementation in CepGen, a user class is required to derivate from a <a class="reference external" href="/docs/classcepgen_1_1proc_1_1FactorisedProcess.html">cepgen::proc::FactorisedProcess</a> base class, with a few required user-overriden methods.
+See <a class="reference internal" href="processes-devel.html#c-interface"><span class="std std-ref">this page</span></a> for a detailed description of these methods.</p>
+<section id="phase-space-construction">
+<h2>Phase space construction<a class="headerlink" href="#phase-space-construction" title="Link to this heading">#</a></h2>
+<div class="versionchanged">
+<p><span class="versionmodified changed">Changed in version 1.4.0: </span>The phase space of factorised processes is built from interchangeable building blocks, replacing the former <code class="docutils literal notranslate"><span class="pre">PhaseSpaceGenerator</span></code> object.</p>
+</div>
+<p>The phase space of a factorised process is assembled from three independent blocks, each of them registering its own integration variables:</p>
+<ol class="arabic simple">
+<li><p>one <strong>parton sampler</strong> per incoming beam (<span>cepgen::proc::PartonSampler</span>), owning the parton flux of this beam, and generating the transverse kinematics of the emitted parton ;</p></li>
+<li><p>one <strong>central phase space mapper</strong> (<span>cepgen::proc::CentralPhaseSpace</span>), building the four-momenta of the central particles from the two-parton system transverse momentum ;</p></li>
+<li><p>for each dissociated beam whose flux is differential in the remnant mass, the <strong>squared remnant mass</strong> <span class="math notranslate nohighlight">\(M_X^2\)</span> (or <span class="math notranslate nohighlight">\(M_Y^2\)</span>), sampled within the <code class="docutils literal notranslate"><span class="pre">mx</span></code> cuts.</p></li>
+</ol>
+<p>The longitudinal momentum fractions carried by the two partons are not integrated over: they are deduced from the central system, once built, as</p>
+<div class="math notranslate nohighlight">
+\[x_{1,2} = \frac{1}{\sqrt s}\sum_{i\in\text{central}} m_{{\rm T},i}\,e^{\pm y_i},\]</div>
+<p>with <span class="math notranslate nohighlight">\(m_{{\rm T},i}\)</span> and <span class="math notranslate nohighlight">\(y_i\)</span> the transverse mass and rapidity (in the two-beam centre-of-mass frame) of each central particle.
+The two fluxes are then evaluated at these values, and the outgoing beam particles (or remnants) kinematics deduced by four-momentum conservation.
+Asymmetric beam configurations (e.g. ep, or pPb) are generated in the two-beam centre-of-mass frame, and boosted back to the laboratory frame at the event generation stage.</p>
+<p>The following central phase space mappers are currently provided, and automatically chosen from the central system multiplicity:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">2to2</span></code>, for the production of two central particles, described by their two rapidities <span class="math notranslate nohighlight">\(y_{1,2}\)</span>, and by the norm (sampled logarithmically) and azimuthal angle of the difference of their transverse momenta, <span class="math notranslate nohighlight">\(\mathbf p_{{\rm T},1}-\mathbf p_{{\rm T},2}\)</span> ;</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">2to1</span></code>, for the production of a single resonance, described by its rapidity and, for a non-zero width, its mass, sampled from the inverse cumulative distribution of a lineshape model (<code class="docutils literal notranslate"><span class="pre">resonanceModel</span></code> parameter).</p></li>
+</ul>
+<p>These can be further steered through the <code class="docutils literal notranslate"><span class="pre">centralPhaseSpace</span></code> parameters block of the process (see <a class="reference internal" href="raw-modules.html#centralps"><span class="std std-ref">the list of mappers</span></a>).</p>
+</section>
+<section id="collinear-parton-emission">
+<h2>Collinear parton emission<a class="headerlink" href="#collinear-parton-emission" title="Link to this heading">#</a></h2>
+<p>In this approximation, the incoming partons do not carry any primordial transverse momentum, and the beam-level cross section is obtained through the convolution of the on-shell <span class="math notranslate nohighlight">\(\gamma\gamma\to X\)</span> matrix element with two parton fluxes:</p>
+<div class="math notranslate nohighlight">
+\[\mathrm d\sigma = \int \mathrm dx_1~f_{\gamma/p}(x_1) \int \mathrm dx_2~f_{\gamma/p}(x_2) ~ \mathrm d\hat\sigma_{\gamma\gamma\to X}(x_1x_2s).\]</div>
+<p>For the fluxes still differential in the photon virtuality (e.g. the equivalent photon approximation for a given form factors modelling), the parton sampler integrates over each virtuality <span class="math notranslate nohighlight">\(Q^2_{1,2}\)</span>, logarithmically within the <code class="docutils literal notranslate"><span class="pre">q2</span></code> cuts of the incoming kinematics.</p>
+<p>It can be requested for any factorised process by setting its <code class="docutils literal notranslate"><span class="pre">partonsGenerator</span></code> parameter to <code class="docutils literal notranslate"><span class="pre">coll</span></code> (instead of <code class="docutils literal notranslate"><span class="pre">kt</span></code>, its default value), or its <code class="docutils literal notranslate"><span class="pre">ktFactorised</span></code> boolean to <code class="docutils literal notranslate"><span class="pre">False</span></code> in the Python steering cards.
+The easiest is however to clone the template process provided in the <code class="docutils literal notranslate"><span class="pre">Config.collinearProcess_cfi</span></code> fragment:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span> <span class="nn">Config.Core</span> <span class="k">as</span> <span class="nn">cepgen</span>
+<span class="kn">import</span> <span class="nn">Config.collinearProcess_cfi</span> <span class="k">as</span> <span class="nn">coll</span>
+<span class="kn">from</span> <span class="nn">Config.PDG_cfi</span> <span class="kn">import</span> <span class="n">PDG</span>
+
+<span class="n">process</span> <span class="o">=</span> <span class="n">coll</span><span class="o">.</span><span class="n">process</span><span class="o">.</span><span class="n">clone</span><span class="p">(</span><span class="s1">&#39;pptoff&#39;</span><span class="p">,</span>
+    <span class="n">processParameters</span> <span class="o">=</span> <span class="n">cepgen</span><span class="o">.</span><span class="n">Parameters</span><span class="p">(</span>
+        <span class="n">pair</span> <span class="o">=</span> <span class="n">PDG</span><span class="o">.</span><span class="n">muon</span><span class="p">,</span>
+        <span class="n">method</span> <span class="o">=</span> <span class="mi">0</span><span class="p">,</span>  <span class="c1"># on-shell matrix element</span>
+    <span class="p">),</span>
+    <span class="n">inKinematics</span> <span class="o">=</span> <span class="n">cepgen</span><span class="o">.</span><span class="n">Parameters</span><span class="p">(</span>
+        <span class="n">pdgIds</span> <span class="o">=</span> <span class="p">(</span><span class="n">PDG</span><span class="o">.</span><span class="n">proton</span><span class="p">,</span> <span class="n">PDG</span><span class="o">.</span><span class="n">proton</span><span class="p">),</span>
+        <span class="n">pz</span> <span class="o">=</span> <span class="p">(</span><span class="mf">6500.</span><span class="p">,</span> <span class="mf">6500.</span><span class="p">),</span>
+        <span class="n">partonFluxes</span> <span class="o">=</span> <span class="p">(</span><span class="n">coll</span><span class="o">.</span><span class="n">ProtonFlux</span><span class="o">.</span><span class="n">PhotonElastic</span><span class="p">,</span> <span class="n">coll</span><span class="o">.</span><span class="n">ProtonFlux</span><span class="o">.</span><span class="n">PhotonElastic</span><span class="p">),</span>
+    <span class="p">),</span>
+    <span class="n">outKinematics</span> <span class="o">=</span> <span class="n">coll</span><span class="o">.</span><span class="n">process</span><span class="o">.</span><span class="n">outKinematics</span><span class="o">.</span><span class="n">clone</span><span class="p">(</span>
+        <span class="n">pt</span> <span class="o">=</span> <span class="p">(</span><span class="mf">25.</span><span class="p">,),</span>
+        <span class="n">eta</span> <span class="o">=</span> <span class="p">(</span><span class="o">-</span><span class="mf">2.5</span><span class="p">,</span> <span class="mf">2.5</span><span class="p">),</span>
+    <span class="p">),</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+</section>
+<section id="kt-factorised-processes">
+<h2><span class="math notranslate nohighlight">\(\kt\)</span>-factorised processes<a class="headerlink" href="#kt-factorised-processes" title="Link to this heading">#</a></h2>
+<p>The <span class="math notranslate nohighlight">\(\kt\)</span> factorisation, described in detail in <span class="bibtex-citation" id="id1">[<a class="reference internal" href="zz-bibliography.html#id11" title="Gustavo Gil da Silveira, Laurent Forthomme, Krzysztof Piotrzkowski, Wolfgang Schäfer, and Antoni Szczurek. Central \(\mu ^+\mu ^-\) production via photon-photon fusion in proton-proton collisions with proton dissociation. JHEP, 1502:159, 2015. arXiv:1409.1541, doi:10.1007/JHEP02(2015)159.">GdSFP+15</a>]</span> through the <span class="math notranslate nohighlight">\(\ggff\)</span> process, allows to provide a “physical” modelling of this <span class="math notranslate nohighlight">\(\kt\)</span> dependence, commonly introduced as a simple gaussian smearing, e.g. in Pythia 8 (see the <a class="reference external" href="https://pythia.org/latest-manual/BeamRemnants.html"><code class="docutils literal notranslate"><span class="pre">BeamRemnants:primordialKT</span></code></a> flag).</p>
+<p>For instance, a <span class="math notranslate nohighlight">\(pp\to p^{(\ast)}(\ggx)p^{(\ast)}\)</span> matrix element can be factorised through the following formalism:</p>
+<div class="math notranslate nohighlight">
+\[\mathrm d\sigma = \int \frac{\mathrm d^2{\mathbf q_{\mathrm T}^2}_1}{\pi {\mathbf q_{\mathrm T}^2}_1}
+                    {\cal F}_{\gamma/p}^{\rm el/inel}(x_1,{\mathbf q_{\mathrm T}^2}_1)
+                    \int \frac{\mathrm d^2{\mathbf q_{\mathrm T}^2}_2}{\pi {\mathbf q_{\mathrm T}^2}_2}
+                    {\cal F}_{\gamma/p}^{\rm el/inel}(x_2,{\mathbf q_{\mathrm T}^2}_2) ~ \mathrm d\sigma^\ast,\]</div>
+<p>where <span class="math notranslate nohighlight">\(\mathcal F_{\gamma/p}^{\rm el/inel}(x_i,\vecqt_i)\)</span> are unintegrated parton densities, and <span class="math notranslate nohighlight">\(\mathrm d\sigma^\ast\)</span> the hard process factorised out of the total matrix element.</p>
+<p>For each beam, the parton sampler integrates over the norm of the parton transverse momentum <span class="math notranslate nohighlight">\(|\vecqt|\)</span> (logarithmically by default, within the <code class="docutils literal notranslate"><span class="pre">qt</span></code> cuts), and over its azimuthal angle.
+As the two-parton system then carries a non-zero transverse momentum, the central system is not produced back-to-back in the transverse plane, and the outgoing beam particles acquire the corresponding recoil.</p>
+<p>Elastic unintegrated photon densities are expressed as functions of the proton electric and magnetic form factors <span class="math notranslate nohighlight">\(G_E\)</span> and <span class="math notranslate nohighlight">\(G_M\)</span>:</p>
+<div class="math notranslate nohighlight">
+\[\mathcal F_{\gamma/p}^{\rm el}(\xi,\vecqt^2) = \frac{\alpha}{\pi}\left[(1-\xi)\left(\frac{\vecqt^2}{\vecqt^2+\xi^2 m_p^2}\right)^2 F_E(Q^2)+\frac{\xi^2}{4}\left(\frac{\vecqt^2}{\vecqt^2+\xi^2 m_p^2}\right) F_M(Q^2)\right].\]</div>
+<p>The inelastic contribution further requires both the diffractive state four-momentum norm <span class="math notranslate nohighlight">\(M_X\)</span> and a <a class="reference internal" href="structure-functions.html"><span class="std std-doc">proton structure functions parameterisation</span></a> as an input:</p>
+<div class="math notranslate nohighlight">
+\[\begin{split}\mathcal F_{\gamma/p}^{\rm inel}(\xi,\vecqt^2) = \frac{\alpha}{\pi}\Bigg[(1-\xi)\left(\frac{\vecqt^2}{\vecqt^2+\xi(M_X^2-m_p^2)+\xi^2 m_p^2}\right)^2\frac{F_2(\xbj,Q^2)}{Q^2+M_X^2-m_p^2}+{}\\
+  {}+\frac{\xi^2}{4}\frac{1}{\xbj^2} \left(\frac{\vecqt^2}{\vecqt^2+\xi(M_X^2-m_p^2)+\xi^2 m_p^2}\right) \frac{2\xbj F_1(\xbj,Q^2)}{Q^2+M_X^2-m_p^2}\Bigg],\end{split}\]</div>
+<p>with <span class="math notranslate nohighlight">\(\xbj = {Q^2}/({Q^2+M_X^2-m_p^2})\)</span> the Bjorken scaling variable.</p>
+<p>The template process provided in the <code class="docutils literal notranslate"><span class="pre">Config.ktProcess_cfi</span></code> fragment may be cloned in the same way as its collinear counterpart above.</p>
+</section>
+<section id="parton-fluxes">
+<span id="id2"></span><h2>Parton fluxes<a class="headerlink" href="#parton-fluxes" title="Link to this heading">#</a></h2>
+<p>The two fluxes are steered through the <code class="docutils literal notranslate"><span class="pre">partonFluxes</span></code> attribute of the incoming kinematics block, either as a pair of modules (for the positive- and negative-<span class="math notranslate nohighlight">\(z\)</span> beams respectively), or as a single one for both beams.
+Whenever unspecified, a default modelling is chosen according to the type of beam particle (point-like lepton, proton, or heavy ion), and to the kinematics regime requested:</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Beam and regime</p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(\kt\)</span>-factorised flux</p></th>
+<th class="head"><p>Collinear flux</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>lepton, elastic</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">BudnevElastic</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">EPAFlux</span></code> with point-like fermion form factors</p></td>
+</tr>
+<tr class="row-odd"><td><p>proton, elastic</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">BudnevElastic</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">EPAFlux</span></code> with the beam form factors</p></td>
+</tr>
+<tr class="row-even"><td><p>proton, dissociative</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">BudnevInelastic</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">EPAFlux</span></code> with inelastic nucleon form factors</p></td>
+</tr>
+<tr class="row-odd"><td><p>heavy ion, elastic</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">ElasticHeavyIon</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">EPAFlux</span></code> with heavy ion dipole form factors</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>A few shortcuts are also defined in the <code class="docutils literal notranslate"><span class="pre">ProtonFlux</span></code>, <code class="docutils literal notranslate"><span class="pre">HeavyIonFlux</span></code>, and <code class="docutils literal notranslate"><span class="pre">ElectronFlux</span></code> objects of the <code class="docutils literal notranslate"><span class="pre">Config.ktProcess_cfi</span></code> and <code class="docutils literal notranslate"><span class="pre">Config.collinearProcess_cfi</span></code> fragments (e.g. <code class="docutils literal notranslate"><span class="pre">ProtonFlux.PhotonElastic</span></code>, or <code class="docutils literal notranslate"><span class="pre">ProtonFlux.PhotonInelasticBudnev</span></code>).</p>
+<section id="collinear-fluxes">
+<span id="id3"></span><h3>Collinear fluxes<a class="headerlink" href="#collinear-fluxes" title="Link to this heading">#</a></h3>
+<p>Among <a class="reference internal" href="raw-modules.html#collflux"><span class="std std-ref">all collinear fluxes handled</span></a>, one may quote:</p>
+<ul>
+<li><p><code class="docutils literal notranslate"><span class="pre">EPAFlux</span></code>, the equivalent photon approximation, for any of the <a class="reference internal" href="raw-modules.html#formfac"><span class="std std-ref">form factors modellings</span></a> ;</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">DreesZeppenfeld</span></code>, for the elastic photon emission from a proton ;</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">KTIntegrated</span></code>, for the numerical integration over <span class="math notranslate nohighlight">\(\kt\)</span> of any of the unintegrated fluxes described below ;</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">lhapdf</span></code>, <code class="docutils literal notranslate"><span class="pre">apfel</span></code>, and <code class="docutils literal notranslate"><span class="pre">pythia8</span></code>, through their respective add-ons, e.g. for the photon content of the proton in the LUXqed approach ;</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">gammaUPC</span></code>, for an interface to the single-beam photon flux of <a class="reference external" href="https://www.lpthe.jussieu.fr/~hshao/gammaupc.html">gamma-UPC</a>.</p>
+<div class="versionadded">
+<p><span class="versionmodified added">Added in version 1.4.0.</span></p>
+</div>
+</li>
+</ul>
+<p>The fluxes already integrated over the remnants’ states (e.g. the PDF-based ones) do not require the remnant mass to be integrated by the process: the outgoing remnant then keeps the beam particle mass.</p>
+</section>
+<section id="kt-dependent-fluxes">
+<h3><span class="math notranslate nohighlight">\(\kt\)</span>-dependent fluxes<a class="headerlink" href="#kt-dependent-fluxes" title="Link to this heading">#</a></h3>
+<p><a class="reference internal" href="raw-modules.html#ktflux"><span class="std std-ref">All unintegrated fluxes</span></a> are steered through the same <code class="docutils literal notranslate"><span class="pre">partonFluxes</span></code> attribute as in the collinear case.
+Along with the elastic and inelastic photon emissions from protons described above (<code class="docutils literal notranslate"><span class="pre">Elastic</span></code>, <code class="docutils literal notranslate"><span class="pre">BudnevElastic</span></code>, <code class="docutils literal notranslate"><span class="pre">Inelastic</span></code>, <code class="docutils literal notranslate"><span class="pre">BudnevInelastic</span></code>), one may quote:</p>
+<ul>
+<li><p><code class="docutils literal notranslate"><span class="pre">BudnevElasticLepton</span></code>, for the elastic photon emission from a point-like lepton ;</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">ElasticHeavyIon</span></code>, <code class="docutils literal notranslate"><span class="pre">BudnevElasticHeavyIon</span></code>, and <code class="docutils literal notranslate"><span class="pre">KleinElasticHI</span></code>, for the coherent photon emission from a heavy ion ;</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">KMR</span></code>, for the unintegrated gluon density in the proton, used for the gluon-induced production of quark pairs ;</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">PomeronElastic</span></code>, for the <a class="reference internal" href="#pomeron-flux">elastic pomeron emission from a proton</a> ;</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">tmd</span></code>, through the <code class="docutils literal notranslate"><span class="pre">CepGenTMDlib</span></code> add-on, for all transverse momentum-dependent parton densities collected in <a class="reference external" href="https://tmdlib.hepforge.org/">TMDlib</a>.</p>
+<div class="versionadded">
+<p><span class="versionmodified added">Added in version 1.4.0.</span></p>
+</div>
+<p>As these are already integrated over the remnants’ states, the diffractive mass <span class="math notranslate nohighlight">\(M_X\)</span> is not part of the phase space integrated by the process in that case.</p>
+</li>
+</ul>
+<p>The distributions obtained with the various elastic photon fluxes, for pp, pPb, PbPb, and ep collisions, are also <a class="reference internal" href="processes-comparisons.html"><span class="std std-doc">continuously compared</span></a>.</p>
+</section>
+<section id="pomeron-flux">
+<span id="id4"></span><h3>Pomeron flux<a class="headerlink" href="#pomeron-flux" title="Link to this heading">#</a></h3>
+<div class="versionadded">
+<p><span class="versionmodified added">Added in version 1.4.0.</span></p>
+</div>
+<p>The <code class="docutils literal notranslate"><span class="pre">PomeronElastic</span></code> flux (<code class="docutils literal notranslate"><span class="pre">ProtonFlux.PomeronElastic</span></code> shortcut) describes the elastic emission of a pomeron from a proton, in the Donnachie-Landshoff approach <span class="bibtex-citation" id="id5">[<a class="reference internal" href="zz-bibliography.html#id45" title="A. Donnachie and P. V. Landshoff. Hard Diffraction: Production of High p(T) Jets, W or Z, and Drell-Yan Pairs. Nucl. Phys., B303:634-652, 1988. doi:10.1016/0550-3213(88)90423-3.">DL88</a>]</span>.
+For a pomeron carrying a fraction <span class="math notranslate nohighlight">\(x\)</span> of the proton momentum and a transverse momentum <span class="math notranslate nohighlight">\(\kt\)</span>, at a four-momentum transfer <span class="math notranslate nohighlight">\(t&lt;0\)</span>, it is implemented as</p>
+<div class="math notranslate nohighlight">
+\[\mathcal F_{\Pom/p}(x,\kt^2) = \frac{9\beta_{\Pom}^2}{4\pi^2}\,F_1^2(t)\,x^{2(1-\alpha_{\Pom}(t))}\,\kt^2,
+\quad\text{with}\quad
+\alpha_{\Pom}(t) = 1+\epsilon+\alpha' t,\]</div>
+<p>and <span class="math notranslate nohighlight">\(F_1(t)\)</span> the isoscalar Dirac form factor of the proton,</p>
+<div class="math notranslate nohighlight">
+\[F_1(t) = \frac{4m_p^2-2.8\,t}{4m_p^2-t}\left(1-\frac{t}{t_0}\right)^{-2}.\]</div>
+<p>Its parameters are:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">beta2</span></code>: squared pomeron-quark coupling <span class="math notranslate nohighlight">\(\beta_{\Pom}^2\)</span> (default: 3.5 GeV¯²) ;</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">epsilon</span></code>: intercept of the pomeron trajectory, <span class="math notranslate nohighlight">\(\alpha_{\Pom}(0)-1\)</span> (default: 0.0808 <span class="bibtex-citation" id="id6">[<a class="reference internal" href="zz-bibliography.html#id46" title="A. Donnachie and P. V. Landshoff. Total cross-sections. Phys. Lett., B296:227-232, 1992. doi:10.1016/0370-2693(92)90832-O.">DL92</a>]</span>) ;</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">alphaPrime</span></code>: slope of the pomeron trajectory <span class="math notranslate nohighlight">\(\alpha'\)</span> (default: 0.25 GeV¯²) ;</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">formFactorScale</span></code>: dipole scale <span class="math notranslate nohighlight">\(t_0\)</span> of the proton form factor (default: 0.71 GeV²) ;</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">mu0</span></code>: cut-off of the pomeron-quark vertex form factor (default: 1.2 GeV), a negative or null value leading to a point-like vertex ;</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">formFactorPower</span></code>: power of this vertex form factor in the squared coupling (default: 2, i.e. a monopole amplitude ; 1 for a softer suppression).</p></li>
+</ul>
+<p>The two latter are only used by the processes in which the pomeron couples to an off-shell quark, as for the <a class="reference internal" href="processes-central.html#pomeron-induced-ff"><span class="std std-ref">pomeron-induced production of quark pairs</span></a>.</p>
+</section>
+</section>
+<section id="common-options">
+<span id="id7"></span><h2>Common options<a class="headerlink" href="#common-options" title="Link to this heading">#</a></h2>
+<p>On top of the <a class="reference internal" href="processes.html"><span class="std std-doc">common process parameters</span></a>, all factorised processes can be steered through the following attributes:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">partonsGenerator</span></code> (string): factorisation scheme for the incoming partons, either <code class="docutils literal notranslate"><span class="pre">kt</span></code> (default) or <code class="docutils literal notranslate"><span class="pre">coll</span></code> ;</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">centralPhaseSpace</span></code> (<a class="reference external" href="/docs/classcepgen_1_1ParametersList.html">cepgen::ParametersList</a>): steering of the central phase space mapper (by default chosen from the central system multiplicity) ;</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">logPartonVirtuality</span></code> (bool): sample the parton virtualities (or transverse momenta) logarithmically instead of linearly (enabled by default) ;</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">symmetrise</span></code> (bool): in the single-dissociative regimes, or when the two incoming partons differ (e.g. for photon-gluon, or photon-pomeron collisions), symmetrise the outgoing system along the <span class="math notranslate nohighlight">\(z\)</span>-axis. Both orientations are then accounted for, doubling the generator-level cross section, and the event kinematics, along with the incoming partons identities, is randomly mirrored ;</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">randomiseCharge</span></code> (bool): randomise the charges of a particle-antiparticle central system (enabled by default) ;</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">storeAlphas</span></code> (bool): store the electromagnetic and strong couplings evaluated at the two-parton mass in the event metadata.</p></li>
+</ul>
+</section>
+</section>
+
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="processes-lpair.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">LPAIR’s <span class="math notranslate nohighlight">\(\ggll\)</span></p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="processes-central.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Factorised processes: catalogue</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#phase-space-construction">Phase space construction</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#collinear-parton-emission">Collinear parton emission</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#kt-factorised-processes"><span class="math notranslate nohighlight">\(\kt\)</span>-factorised processes</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#parton-fluxes">Parton fluxes</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#collinear-fluxes">Collinear fluxes</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#kt-dependent-fluxes"><span class="math notranslate nohighlight">\(\kt\)</span>-dependent fluxes</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pomeron-flux">Pomeron flux</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#common-options">Common options</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By Laurent Forthomme
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2013-2026, the CepGen Collaboration.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="_static/scripts/bootstrap.js?digest=90905a2f556bf617f1a9"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=90905a2f556bf617f1a9"></script>
+
+<!-- Matomo -->
+<script>
+  var _paq = window._paq = window._paq || [];
+  /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+  _paq.push(['trackPageView']);
+  _paq.push(['enableLinkTracking']);
+  (function() {
+    var u="https://track.laufor.cloud/";
+    _paq.push(['setTrackerUrl', u+'matomo.php']);
+    _paq.push(['setSiteId', '1']);
+    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+    g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+  })();
+</script>
+<!-- End Matomo Code -->
+
+  </body>
+</html>

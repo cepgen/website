@@ -1,0 +1,5 @@
+<map id="TestTypes" name="TestTypes">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,83,88,113"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="9,5,84,35"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="49,51,49,82,44,82,44,51"/>
+</map>

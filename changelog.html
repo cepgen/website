@@ -1,0 +1,1487 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="./" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Changelog &#8212; CepGen  documentation</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=90905a2f556bf617f1a9" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=90905a2f556bf617f1a9" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=a746c00c" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=4418a689" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="_static/hacks.css?v=171731b5" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="_static/scripts/fontawesome.js?digest=90905a2f556bf617f1a9"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=90905a2f556bf617f1a9" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=90905a2f556bf617f1a9" />
+
+    <script src="_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="_static/togglebutton.js?v=b8b12719"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>window.MathJax = {"tex": {"inlineMath": [["\\(", "\\)"]], "displayMath": [["\\[", "\\]"]], "processEscapes": true, "macros": {"Pom": "{\\rm I\\!P}", "Reg": "{\\rm I\\!R}", "gg": ["{\\gamma\\gamma\\rightarrow #1}", 1], "ggx": "{\\gg{X}}", "ggll": "{\\gg{\\ell^+\\ell^-}}", "ggff": "{\\gg{f\\bar f}}", "ggww": "{\\gg{W^+W^-}}", "kt": "{k_{\\rm T}}", "pt": "{p_{\\rm T}}", "tot": "{\\rm tot}", "vecqt": "{\\bf q_{\\rm T}}", "xbj": "{x_{\\rm Bj}}"}}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'changelog';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="Installation procedure" href="install.html" />
+    <link rel="prev" title="CepGen, a generic central exclusive processes events generator" href="index.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="_static/searchtools.js"></script>
+    <script src="_static/language_data.js"></script>
+    <script src="searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search..."
+         aria-label="Search..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+<header id="pst-header" class="bd-header d-none" aria-hidden="true"></header>
+
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="index.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="_static/small-cepgen-logo.png" class="logo__image only-light" alt="CepGen  documentation - Home"/>
+    <img src="_static/small-cepgen-logo-dark.png" class="logo__image only-dark pst-js-only" alt="CepGen  documentation - Home"/>
+  
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Basics:</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference external" href="https://github.com/cepgen/cepgen/releases">Downloads</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">Changelog</a></li>
+<li class="toctree-l1"><a class="reference internal" href="install.html">Installation procedure</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usage.html">General usage</a></li>
+<li class="toctree-l1"><a class="reference internal" href="raw-modules.html">Modules parameters</a></li>
+<li class="toctree-l1"><a class="reference internal" href="zz-bibliography.html">Bibliography</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://cepgen.hepforge.org/docs">Reference</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Configuration:</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="cards-python.html">Python configurations</a></li>
+<li class="toctree-l1"><a class="reference internal" href="event.html">Event content definition</a></li>
+<li class="toctree-l1"><a class="reference internal" href="event-modifiers.html">Event modification algorithms</a></li>
+<li class="toctree-l1"><a class="reference internal" href="output-formats.html">Output formats</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Processes:</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="processes.html">General concepts</a></li>
+<li class="toctree-l1"><a class="reference internal" href="processes-lpair.html">LPAIR</a></li>
+<li class="toctree-l1"><a class="reference internal" href="processes-factorised.html">Factorised processes: formalism</a></li>
+<li class="toctree-l1"><a class="reference internal" href="processes-central.html">Factorised processes: catalogue</a></li>
+<li class="toctree-l1"><a class="reference internal" href="processes-comparisons.html">Validation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="processes-devel.html">Development of new processes</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Advanced usage:</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="structure-functions.html">Structure functions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="survival-factors.html">Gap survival factors</a></li>
+<li class="toctree-l1"><a class="reference internal" href="helicity-amplitudes.html">Helicity amplitudes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="integrators.html">Monte Carlo numerical integrators</a></li>
+<li class="toctree-l1"><a class="reference internal" href="random-generators.html">Random number generators</a></li>
+<li class="toctree-l1"><a class="reference internal" href="processes-madgraph.html">MG5_aMC@NLO interface</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cards-lpair.html">LPAIR-like steering cards</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+<a href="https://github.com/cepgen/cepgen" target="_blank"
+   class="btn btn-sm btn-source-repository-button"
+   title="Source repository"
+   data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+
+</a>
+
+
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+  </ul>
+</div>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Changelog</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#latest-revisions">Latest revisions</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#release-1-4-0pre6">v1.4.0pre6</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#what-s-changed">What’s Changed</a><ul class="nav section-nav flex-column">
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#core">Core</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#physics">Physics</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#add-ons">Add-ons</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#release-1-4-0pre5">v1.4.0pre5</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#release-1-4-0pre4">v1.4.0pre4</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#release-1-4-0pre3">v1.4.0pre3</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#what-s-changed">What’s Changed</a><ul class="nav section-nav flex-column">
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#core">Core</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#physics">Physics</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#continuous-integration">Continuous integration</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#release-1-4-0pre2">v1.4.0pre2</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#what-s-changed">What’s Changed</a><ul class="nav section-nav flex-column">
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#core">Core</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#physics">Physics</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#release-1-4-0pre1">v1.4.0pre1</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#what-s-changed">What’s Changed</a><ul class="nav section-nav flex-column">
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#core">Core</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#physics">Physics</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#extensions">Extensions</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#ci-related">CI-related</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#release-1-3-1">v1.3.1</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#what-s-changed">What’s Changed</a><ul class="nav section-nav flex-column">
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#core">Core</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#extensions">Extensions</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#release-1-3-0">v1.3.0</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#what-s-changed">What’s Changed</a><ul class="nav section-nav flex-column">
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#core">Core</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#extensions">Extensions</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#documentation">Documentation</a></li>
+</ul>
+</li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#new-contributors">New Contributors</a></li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#release-1-2-5">v1.2.5</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#what-s-changed">What’s changed</a><ul class="nav section-nav flex-column">
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#core">Core</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#extensions">Extensions</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#release-1-2-4patch1">v1.2.4patch1</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#what-s-changed">What’s Changed</a><ul class="nav section-nav flex-column">
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#core">Core</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#utilities">Utilities</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#release-1-2-4">v1.2.4</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#what-s-changed">What’s Changed</a><ul class="nav section-nav flex-column">
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#core">Core</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#physics">Physics</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#extensions">Extensions</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#release-1-2-3">v1.2.3</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#what-s-changed">What’s Changed</a><ul class="nav section-nav flex-column">
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#core">Core</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#physics">Physics</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#extensions">Extensions</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#release-1-2-2">v1.2.2</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#what-s-changed">What’s Changed</a><ul class="nav section-nav flex-column">
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#core">Core</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#physics">Physics</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#extensions">Extensions</a></li>
+</ul>
+</li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#contributors">Contributors</a></li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#release-1-0-0">v1.0.0</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#what-s-changed">What’s Changed</a><ul class="nav section-nav flex-column">
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#core">Core</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#physics">Physics</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#extensions">Extensions</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#release-0-9-11">v0.9.11</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#what-s-changed">What’s Changed</a><ul class="nav section-nav flex-column">
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#core">Core</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#physics">Physics</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#extensions">Extensions</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#release-0-9-10">v0.9.10</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#what-s-changed">What’s Changed</a><ul class="nav section-nav flex-column">
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#core">Core</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#physics">Physics</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#extensions">Extensions</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#release-0-9-7">v0.9.7</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#what-s-changed">What’s Changed</a><ul class="nav section-nav flex-column">
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#core">Core</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#extensions">Extensions</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#release-0-9-6">v0.9.6</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#what-s-changed">What’s Changed</a><ul class="nav section-nav flex-column">
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#core">Core</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#extensions">Extensions</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#release-1-2-1">v1.2.1</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#what-s-changed">What’s Changed</a><ul class="nav section-nav flex-column">
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#physics">Physics</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#extensions">Extensions</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#release-1-2-0">v1.2.0</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#what-s-changed">What’s Changed</a><ul class="nav section-nav flex-column">
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#core">Core</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#physics">Physics</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#extensions">Extensions</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#release-1-1-0">v1.1.0</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#what-s-changed">What’s Changed</a><ul class="nav section-nav flex-column">
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#core">Core</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#physics">Physics</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#extensions">Extensions</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#release-1-0-2">v1.0.2</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#what-s-changed">What’s Changed</a><ul class="nav section-nav flex-column">
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#core">Core</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#release-1-0-1patch1">v1.0.1patch1</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#what-s-changed">What’s Changed</a><ul class="nav section-nav flex-column">
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#core">Core</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#release-1-0-1">v1.0.1</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#what-s-changed">What’s Changed</a><ul class="nav section-nav flex-column">
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#core">Core</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#extensions">Extensions</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#performances-benchmarks">Performances benchmarks</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section id="changelog">
+<h1>Changelog<a class="headerlink" href="#changelog" title="Link to this heading">#</a></h1>
+<section id="latest-revisions">
+<h2>Latest revisions<a class="headerlink" href="#latest-revisions" title="Link to this heading">#</a></h2>
+<section id="release-1-4-0pre6">
+<h3>v1.4.0pre6<a class="headerlink" href="#release-1-4-0pre6" title="Link to this heading">#</a></h3>
+<p><em>Released on 2026-12-09 - <a class="reference external" href="https://github.com/cepgen/cepgen/releases/tag/1.4.0pre6">GitHub</a></em></p>
+<section id="what-s-changed">
+<span id="whats-changed"></span><h4>What’s Changed<a class="headerlink" href="#what-s-changed" title="Link to this heading">#</a></h4>
+<section id="core">
+<span id="core"></span><h5>Core<a class="headerlink" href="#core" title="Link to this heading">#</a></h5>
+<ul class="simple">
+<li><p>Simplified Lorentz boosts through updated API in ebb211997cb22cc1697b0b34ed4a2f7b92e4e9f9, 74db66e597038e2796152f191b7180bd8a1b4776</p></li>
+<li><p>Made progress bar MT-safe in d4d7a5b95355893f0994efb4317f866329d086d0</p></li>
+</ul>
+</section>
+<section id="physics">
+<span id="physics"></span><h5>Physics<a class="headerlink" href="#physics" title="Link to this heading">#</a></h5>
+<ul class="simple">
+<li><p>PDG: store particles spin instead of fermion/not-fermion in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/164">cepgen/cepgen#164</a></p></li>
+<li><p>Support non-identical final state particles in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/165">cepgen/cepgen#165</a></p></li>
+<li><p>Diffractive/dissociative mass-dependent parton sampler in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/170">cepgen/cepgen#170</a></p></li>
+</ul>
+</section>
+<section id="add-ons">
+<span id="add-ons"></span><h5>Add-ons<a class="headerlink" href="#add-ons" title="Link to this heading">#</a></h5>
+<ul class="simple">
+<li><p>Better Sciplot/Gnuplot histograms in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/168">cepgen/cepgen#168</a></p></li>
+<li><p>Less resets of GSL 1D integrator state in 187a94d17848bda03e15a85c0dded5241fa1ef85</p></li>
+</ul>
+<p><strong>Full Changelog</strong>: <a class="reference external" href="https://github.com/cepgen/cepgen/compare/1.4.0pre5...1.4.0pre6">https://github.com/cepgen/cepgen/compare/1.4.0pre5…1.4.0pre6</a></p>
+</section>
+</section>
+</section>
+<section id="release-1-4-0pre5">
+<h3>v1.4.0pre5<a class="headerlink" href="#release-1-4-0pre5" title="Link to this heading">#</a></h3>
+<p><em>Released on 2026-11-28 - <a class="reference external" href="https://github.com/cepgen/cepgen/releases/tag/1.4.0pre5">GitHub</a></em></p>
+<p>Another technical pre-release to try fixing homebrew/ubuntu builds and dependencies retrieval.</p>
+<p><strong>Full Changelog</strong>: <a class="reference external" href="https://github.com/cepgen/cepgen/compare/1.4.0pre4...1.4.0pre5">https://github.com/cepgen/cepgen/compare/1.4.0pre4…1.4.0pre5</a></p>
+</section>
+<section id="release-1-4-0pre4">
+<h3>v1.4.0pre4<a class="headerlink" href="#release-1-4-0pre4" title="Link to this heading">#</a></h3>
+<p><em>Released on 2026-11-28 - <a class="reference external" href="https://github.com/cepgen/cepgen/releases/tag/1.4.0pre4">GitHub</a></em></p>
+<p>Technical pre-release to enable safer CI packaging.</p>
+<p><strong>Full Changelog</strong>: <a class="reference external" href="https://github.com/cepgen/cepgen/compare/1.4.0pre3...1.4.0pre4">https://github.com/cepgen/cepgen/compare/1.4.0pre3…1.4.0pre4</a></p>
+</section>
+<section id="release-1-4-0pre3">
+<h3>v1.4.0pre3<a class="headerlink" href="#release-1-4-0pre3" title="Link to this heading">#</a></h3>
+<p><em>Released on 2026-11-28 - <a class="reference external" href="https://github.com/cepgen/cepgen/releases/tag/1.4.0pre3">GitHub</a></em></p>
+<section id="what-s-changed">
+<h4>What’s Changed<a class="headerlink" href="#what-s-changed" title="Link to this heading">#</a></h4>
+<section id="core">
+<h5>Core<a class="headerlink" href="#core" title="Link to this heading">#</a></h5>
+<ul class="simple">
+<li><p>Refactoring of add-ons loading/building in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/163">cepgen/cepgen#163</a></p></li>
+</ul>
+</section>
+<section id="physics">
+<h5>Physics<a class="headerlink" href="#physics" title="Link to this heading">#</a></h5>
+<ul class="simple">
+<li><p>On-shell production with polarised amplitudes in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/161">cepgen/cepgen#161</a></p></li>
+<li><p>Mass smearing for final state particles in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/160">cepgen/cepgen#160</a></p></li>
+</ul>
+</section>
+<section id="continuous-integration">
+<span id="continuous-integration"></span><h5>Continuous integration<a class="headerlink" href="#continuous-integration" title="Link to this heading">#</a></h5>
+<ul class="simple">
+<li><p>CI: added add-ons packages in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/162">cepgen/cepgen#162</a></p></li>
+</ul>
+<p>This pre-release is mosly motivated by the modification of CI rules allowing to build add-ons packages along with the core CepGen one (COPR+PPA)</p>
+<p><strong>Full Changelog</strong>: <a class="reference external" href="https://github.com/cepgen/cepgen/compare/1.4.0pre2...1.4.0pre3">https://github.com/cepgen/cepgen/compare/1.4.0pre2…1.4.0pre3</a></p>
+</section>
+</section>
+</section>
+<section id="release-1-4-0pre2">
+<h3>v1.4.0pre2<a class="headerlink" href="#release-1-4-0pre2" title="Link to this heading">#</a></h3>
+<p><em>Released on 2026-11-28 - <a class="reference external" href="https://github.com/cepgen/cepgen/releases/tag/1.4.0pre2">GitHub</a></em></p>
+<section id="what-s-changed">
+<h4>What’s Changed<a class="headerlink" href="#what-s-changed" title="Link to this heading">#</a></h4>
+<section id="core">
+<h5>Core<a class="headerlink" href="#core" title="Link to this heading">#</a></h5>
+<ul class="simple">
+<li><p>Refactoring of parameters list in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/148">cepgen/cepgen#148</a></p></li>
+<li><p>Multithreaded validation in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/153">cepgen/cepgen#153</a></p></li>
+</ul>
+</section>
+<section id="physics">
+<h5>Physics<a class="headerlink" href="#physics" title="Link to this heading">#</a></h5>
+<ul class="simple">
+<li><p>Added support for more factorised processes:</p>
+<ul>
+<li><p>Two-photon production of a chargino pair in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/151">cepgen/cepgen#151</a></p></li>
+<li><p>Two-photon production of a pair of charged BSM scalars in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/152">cepgen/cepgen#152</a></p></li>
+<li><p>Dimension-6 AQGCs &amp; PPtoZZ process in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/145">cepgen/cepgen#145</a></p></li>
+</ul>
+</li>
+<li><p>A1 electromagnetic form factors in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/143">cepgen/cepgen#143</a></p></li>
+<li><p>Refactoring of helicity amplitudes in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/146">cepgen/cepgen#146</a></p></li>
+<li><p>Correction on on Budnev (in)elastic kt-dependent fluxes factors in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/147">cepgen/cepgen#147</a></p></li>
+<li><p>CM boost of factorised processes in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/149">cepgen/cepgen#149</a></p></li>
+<li><p>Use of HelicityAmplitudes in QED processes in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/155">cepgen/cepgen#155</a></p></li>
+<li><p>Base object for PPtoPair in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/156">cepgen/cepgen#156</a></p></li>
+<li><p>Factorised processes numerical optimisations in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/158">cepgen/cepgen#158</a></p></li>
+<li><p>Merging of kt-factorised &amp; collinear validation for leptons in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/154">cepgen/cepgen#154</a></p></li>
+</ul>
+<p><strong>Full Changelog</strong>: <a class="reference external" href="https://github.com/cepgen/cepgen/compare/1.4.0pre1...1.4.0pre2">https://github.com/cepgen/cepgen/compare/1.4.0pre1…1.4.0pre2</a></p>
+</section>
+</section>
+</section>
+<section id="release-1-4-0pre1">
+<h3>v1.4.0pre1<a class="headerlink" href="#release-1-4-0pre1" title="Link to this heading">#</a></h3>
+<p><em>Released on 2026-11-16 - <a class="reference external" href="https://github.com/cepgen/cepgen/releases/tag/1.4.0pre1">GitHub</a></em></p>
+<section id="what-s-changed">
+<h4>What’s Changed<a class="headerlink" href="#what-s-changed" title="Link to this heading">#</a></h4>
+<p>This version introduces a large set of features developed for the <code class="docutils literal notranslate"><span class="pre">master</span></code> branch, and which converged when migrating to  <code class="docutils literal notranslate"><span class="pre">main</span></code>. Some of these were long-awaited (convergence on multithreading, and uniformised diffractive system handling for hadronisers, survival factors framework, weighted events generation), some others are purely technical.</p>
+<section id="core">
+<h5>Core<a class="headerlink" href="#core" title="Link to this heading">#</a></h5>
+<ul class="simple">
+<li><p>Weighted events generation in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/124">cepgen/cepgen#124</a></p></li>
+<li><p>Optional event weight retrieval in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/125">cepgen/cepgen#125</a></p></li>
+<li><p>Use of <code class="docutils literal notranslate"><span class="pre">cepgen::Limits</span></code> for random number generation by in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/130">cepgen/cepgen#130</a></p></li>
+<li><p>Refactoring of exceptions in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/133">cepgen/cepgen#133</a></p></li>
+<li><p>Multithreaded event generation in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/137">cepgen/cepgen#137</a></p></li>
+</ul>
+</section>
+<section id="physics">
+<h5>Physics<a class="headerlink" href="#physics" title="Link to this heading">#</a></h5>
+<ul class="simple">
+<li><p>Survival factors framework in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/122">cepgen/cepgen#122</a></p></li>
+<li><p>N-dimensional interpolation grids for survival factors in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/123">cepgen/cepgen#123</a></p></li>
+<li><p>Base objects for remnants fragmentation in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/129">cepgen/cepgen#129</a></p></li>
+<li><p>Central phase space generators in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/134">cepgen/cepgen#134</a></p></li>
+</ul>
+</section>
+<section id="extensions">
+<span id="extensions"></span><h5>Extensions<a class="headerlink" href="#extensions" title="Link to this heading">#</a></h5>
+<ul class="simple">
+<li><p>Use Pybind11 for python bindings in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/126">cepgen/cepgen#126</a></p></li>
+<li><p>Unique temporary paths for mg5_aMCatNLO processes definition in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/127">cepgen/cepgen#127</a></p></li>
+<li><p>Herwig 6 remnants fragmentation in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/128">cepgen/cepgen#128</a></p></li>
+<li><p>Sherpa hadronisation module in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/131">cepgen/cepgen#131</a></p></li>
+<li><p>Using common Hadroniser interface in Pythia 8 in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/132">cepgen/cepgen#132</a></p></li>
+<li><p>gammaUPC collinear flux in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/135">cepgen/cepgen#135</a></p></li>
+</ul>
+</section>
+<section id="ci-related">
+<span id="ci-related"></span><h5>CI-related<a class="headerlink" href="#ci-related" title="Link to this heading">#</a></h5>
+<ul class="simple">
+<li><p>Automatic packaging through CI in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/138">cepgen/cepgen#138</a></p></li>
+<li><p>Usual actions packages version bumps: <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/139">cepgen/cepgen#139</a>, <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/140">cepgen/cepgen#140</a>, <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/141">cepgen/cepgen#141</a>, <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/142">cepgen/cepgen#142</a></p></li>
+</ul>
+<p><strong>Full Changelog</strong>: <a class="reference external" href="https://github.com/cepgen/cepgen/compare/1.3.1...1.4.0pre1">https://github.com/cepgen/cepgen/compare/1.3.1…1.4.0pre1</a></p>
+</section>
+</section>
+</section>
+<section id="release-1-3-1">
+<h3>v1.3.1<a class="headerlink" href="#release-1-3-1" title="Link to this heading">#</a></h3>
+<p><em>Released on 2026-11-04 - <a class="reference external" href="https://github.com/cepgen/cepgen/releases/tag/1.3.1">GitHub</a></em></p>
+<section id="what-s-changed">
+<h4>What’s Changed<a class="headerlink" href="#what-s-changed" title="Link to this heading">#</a></h4>
+<p>This is a minor version collecting the last year of commits and PRs to the main branch.</p>
+<section id="core">
+<h5>Core<a class="headerlink" href="#core" title="Link to this heading">#</a></h5>
+<ul class="simple">
+<li><p>FormFactors: store the beam particle id as a signed integer in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/121">cepgen/cepgen#121</a></p></li>
+<li><p>KMR flux: express flux as a function of <span class="math notranslate nohighlight">\(q^2\)</span> instead of <span class="math notranslate nohighlight">\(m_X\)</span> (cbca477040d9dd5546450cb3bd7798948666c705)</p></li>
+<li><p>Made extra length on progress bar a constructor parameter (df293fe4515fce8b174d2c829df3fbbd8a2d91a3)</p></li>
+<li><p>Print generated event multiplicity along generation if requested (24e43249f79e582ad71768f4c4e0a57dc7a025f9)</p></li>
+</ul>
+</section>
+<section id="extensions">
+<h5>Extensions<a class="headerlink" href="#extensions" title="Link to this heading">#</a></h5>
+<ul class="simple">
+<li><p>Validated and modernised interface to TopDrawer (facf117bcbae1e60e0959472ed5ecf8f4a4d7577)</p></li>
+</ul>
+<p><strong>Full Changelog</strong>: <a class="reference external" href="https://github.com/cepgen/cepgen/compare/1.3.0...1.3.1">https://github.com/cepgen/cepgen/compare/1.3.0…1.3.1</a></p>
+</section>
+</section>
+</section>
+<section id="release-1-3-0">
+<h3>v1.3.0<a class="headerlink" href="#release-1-3-0" title="Link to this heading">#</a></h3>
+<p><em>Released on 2025-11-24 - <a class="reference external" href="https://github.com/cepgen/cepgen/releases/tag/1.3.0">GitHub</a></em></p>
+<section id="what-s-changed">
+<h4>What’s Changed<a class="headerlink" href="#what-s-changed" title="Link to this heading">#</a></h4>
+<p>This is a major release including several build, and runtime specifications simplifications. It follows the <code class="docutils literal notranslate"><span class="pre">master</span></code> branch developments as of November 2025.</p>
+<section id="core">
+<h5>Core<a class="headerlink" href="#core" title="Link to this heading">#</a></h5>
+<ul class="simple">
+<li><p>Allowing runtime environment to unload libraries in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/103">cepgen/cepgen#103</a></p></li>
+<li><p>Splitting of sources/includes paths in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/93">cepgen/cepgen#93</a></p></li>
+<li><p>Cleanup of the event harvester structure in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/107">cepgen/cepgen#107</a></p></li>
+</ul>
+</section>
+<section id="extensions">
+<h5>Extensions<a class="headerlink" href="#extensions" title="Link to this heading">#</a></h5>
+<ul class="simple">
+<li><p>CLHEP random number generator integration in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/94">cepgen/cepgen#94</a></p></li>
+<li><p>Added a single integrator base object in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/98">cepgen/cepgen#98</a></p></li>
+<li><p>Added support for the fparser (<a class="github reference external" href="https://github.com/cepgen/cepgen/pull/100">cepgen/cepgen#100</a>) and ATMSP (<a class="github reference external" href="https://github.com/cepgen/cepgen/pull/99">cepgen/cepgen#99</a>) functional parsers</p></li>
+<li><p>Added a Sciplot drawer extension in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/106">cepgen/cepgen#106</a></p></li>
+</ul>
+</section>
+<section id="documentation">
+<span id="documentation"></span><h5>Documentation<a class="headerlink" href="#documentation" title="Link to this heading">#</a></h5>
+<ul class="simple">
+<li><p>Add published MISER reference by &#64;oljemark in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/96">cepgen/cepgen#96</a></p></li>
+</ul>
+</section>
+</section>
+<section id="new-contributors">
+<span id="new-contributors"></span><h4>New Contributors<a class="headerlink" href="#new-contributors" title="Link to this heading">#</a></h4>
+<ul class="simple">
+<li><p>&#64;oljemark made their first contribution in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/96">cepgen/cepgen#96</a></p></li>
+</ul>
+<p><strong>Full Changelog</strong>: <a class="reference external" href="https://github.com/cepgen/cepgen/compare/1.2.6...1.3.0">https://github.com/cepgen/cepgen/compare/1.2.6…1.3.0</a></p>
+</section>
+</section>
+<section id="release-1-2-5">
+<h3>v1.2.5<a class="headerlink" href="#release-1-2-5" title="Link to this heading">#</a></h3>
+<p><em>Released on 2024-07-19 - <a class="reference external" href="https://github.com/cepgen/cepgen/releases/tag/1.2.5">GitHub</a></em></p>
+<section id="what-s-changed">
+<h4>What’s changed<a class="headerlink" href="#what-s-changed" title="Link to this heading">#</a></h4>
+<section id="core">
+<h5>Core<a class="headerlink" href="#core" title="Link to this heading">#</a></h5>
+<ul class="simple">
+<li><p>Added an event content comparison operator</p></li>
+<li><p>Test: added extra event filling cases to event output test</p></li>
+</ul>
+</section>
+<section id="extensions">
+<h5>Extensions<a class="headerlink" href="#extensions" title="Link to this heading">#</a></h5>
+<ul class="simple">
+<li><p>Python: improved floating point variables output in Python auto-generated configuration snippets</p></li>
+<li><p>HepMC2: particles status are now properly fed to HepMC2 event content. Fixes #88</p></li>
+<li><p>CTML: improved internal linking of auto-generated HTML documentation</p></li>
+</ul>
+<p><strong>Full Changelog</strong>: <a class="reference external" href="https://github.com/cepgen/cepgen/compare/1.2.4...1.2.5">https://github.com/cepgen/cepgen/compare/1.2.4…1.2.5</a></p>
+</section>
+</section>
+</section>
+<section id="release-1-2-4patch1">
+<h3>v1.2.4patch1<a class="headerlink" href="#release-1-2-4patch1" title="Link to this heading">#</a></h3>
+<p><em>Released on 2024-07-05 - <a class="reference external" href="https://github.com/cepgen/cepgen/releases/tag/1.2.4patch1">GitHub</a></em></p>
+<section id="what-s-changed">
+<h4>What’s Changed<a class="headerlink" href="#what-s-changed" title="Link to this heading">#</a></h4>
+<section id="core">
+<h5>Core<a class="headerlink" href="#core" title="Link to this heading">#</a></h5>
+<ul class="simple">
+<li><p>Fixed a few warnings and errors when compiling with clang++ (v16): explicit template specialisation for <code class="docutils literal notranslate"><span class="pre">cepgen::ModuleFactory</span></code>, a few unnecessary <code class="docutils literal notranslate"><span class="pre">std::move</span></code>, wrong signature in values comparisons, …</p></li>
+<li><p>Fixed an infinite recursion in <code class="docutils literal notranslate"><span class="pre">Integrator::integrate</span></code></p></li>
+</ul>
+</section>
+<section id="utilities">
+<span id="utilities"></span><h5>Utilities<a class="headerlink" href="#utilities" title="Link to this heading">#</a></h5>
+<ul class="simple">
+<li><p>Improved the <code class="docutils literal notranslate"><span class="pre">cepgenScan</span></code> user-steerable parameters, uniformised with other utilities</p></li>
+</ul>
+<p><strong>Full Changelog</strong>: <a class="reference external" href="https://github.com/cepgen/cepgen/compare/1.2.4...1.2.4patch1">https://github.com/cepgen/cepgen/compare/1.2.4…1.2.4patch1</a></p>
+</section>
+</section>
+</section>
+<section id="release-1-2-4">
+<h3>v1.2.4<a class="headerlink" href="#release-1-2-4" title="Link to this heading">#</a></h3>
+<p><em>Released on 2024-07-04 - <a class="reference external" href="https://github.com/cepgen/cepgen/releases/tag/1.2.4">GitHub</a></em></p>
+<section id="what-s-changed">
+<h4>What’s Changed<a class="headerlink" href="#what-s-changed" title="Link to this heading">#</a></h4>
+<section id="core">
+<h5>Core<a class="headerlink" href="#core" title="Link to this heading">#</a></h5>
+<ul class="simple">
+<li><p>Improved Fortran interface, in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/87">cepgen/cepgen#87</a> (e.g. allow handling multiple structure functions/couplings modellings)</p></li>
+<li><p>Safer handling of parameters description + parameters list object, allow vector of limits to be handled</p></li>
+<li><p>Refactoring of event by-role and by-particle status retrieval, improved parentage setting/retrieval</p></li>
+<li><p>Added a few <code class="docutils literal notranslate"><span class="pre">ParametersDescription::allow</span></code> implementations in various modules</p></li>
+</ul>
+</section>
+<section id="physics">
+<h5>Physics<a class="headerlink" href="#physics" title="Link to this heading">#</a></h5>
+<ul class="simple">
+<li><p>Asymmetric parton virtualities constraints, in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/85">cepgen/cepgen#85</a></p></li>
+</ul>
+</section>
+<section id="extensions">
+<h5>Extensions<a class="headerlink" href="#extensions" title="Link to this heading">#</a></h5>
+<ul class="simple">
+<li><p>APFEL++: α<sub>S</sub>, α<sub>EM</sub>, and F<sub>2</sub>/F<sub>L</sub> structure functions evolution algorithms interface, in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/81">cepgen/cepgen#81</a></p></li>
+</ul>
+<p><strong>Full Changelog</strong>: <a class="reference external" href="https://github.com/cepgen/cepgen/compare/1.2.3...1.2.4">https://github.com/cepgen/cepgen/compare/1.2.3…1.2.4</a></p>
+</section>
+</section>
+</section>
+<section id="release-1-2-3">
+<h3>v1.2.3<a class="headerlink" href="#release-1-2-3" title="Link to this heading">#</a></h3>
+<p><em>Released on 2024-04-06 - <a class="reference external" href="https://github.com/cepgen/cepgen/releases/tag/1.2.3">GitHub</a></em></p>
+<section id="what-s-changed">
+<h4>What’s Changed<a class="headerlink" href="#what-s-changed" title="Link to this heading">#</a></h4>
+<section id="core">
+<h5>Core<a class="headerlink" href="#core" title="Link to this heading">#</a></h5>
+<ul class="simple">
+<li><p>Refactoring of the factories, only to accept string-keyed objects definitions, in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/73">cepgen/cepgen#73</a>. For backward compatibility, index-keyed modules (structure functions, sigma L/T ratios) are given integer aliases and can be constructed from it through an association map.</p></li>
+<li><p>Parameters description now support sets of allowed values for a given parameter, in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/76">cepgen/cepgen#76</a>. This allows to spot a misconfiguration before launching a steered module, and improves general documentation.</p></li>
+</ul>
+</section>
+<section id="physics">
+<h5>Physics<a class="headerlink" href="#physics" title="Link to this heading">#</a></h5>
+<ul class="simple">
+<li><p>LPAIR, and factorised processes allow to properly symmetrise the single-dissociation kinematics mode, in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/79">cepgen/cepgen#79</a>.</p></li>
+</ul>
+</section>
+<section id="extensions">
+<h5>Extensions<a class="headerlink" href="#extensions" title="Link to this heading">#</a></h5>
+<ul class="simple">
+<li><p>Herwig6: added alpha(S), alpha(EM), and structure functions modellings in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/74">cepgen/cepgen#74</a> and <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/77">cepgen/cepgen#77</a>.</p></li>
+<li><p>APFEL: added DIS structure functions modelling, in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/75">cepgen/cepgen#75</a> (thanks to &#64;hamzeh-khanpour’s suggestion!)</p></li>
+<li><p>Python steering of structure functions and sigma ratio modellings now count on automatically generated <code class="docutils literal notranslate"><span class="pre">python_modules</span></code> imports, instead of a manually maintained collection of modellings.</p></li>
+</ul>
+<p><strong>Full Changelog</strong>: <a class="reference external" href="https://github.com/cepgen/cepgen/compare/1.2.2...1.2.3">https://github.com/cepgen/cepgen/compare/1.2.2…1.2.3</a></p>
+</section>
+</section>
+</section>
+<section id="release-1-2-2">
+<h3>v1.2.2<a class="headerlink" href="#release-1-2-2" title="Link to this heading">#</a></h3>
+<p><em>Released on 2024-03-29 - <a class="reference external" href="https://github.com/cepgen/cepgen/releases/tag/1.2.2">GitHub</a></em></p>
+<section id="what-s-changed">
+<h4>What’s Changed<a class="headerlink" href="#what-s-changed" title="Link to this heading">#</a></h4>
+<section id="core">
+<h5>Core<a class="headerlink" href="#core" title="Link to this heading">#</a></h5>
+<ul class="simple">
+<li><p>Phase space variables generator intermediate object, in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/56">cepgen/cepgen#56</a>. This sets the ground for faster phase space mappers algorithms to be interfaced, such as Rambo.</p></li>
+<li><p>Refactoring of factories implementation, in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/60">cepgen/cepgen#60</a></p></li>
+<li><p>RPM packaging was added in CI since <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/59">cepgen/cepgen#59</a></p></li>
+</ul>
+</section>
+<section id="physics">
+<h5>Physics<a class="headerlink" href="#physics" title="Link to this heading">#</a></h5>
+<ul class="simple">
+<li><p>Fix of LPAIR z-dependent distributions in SD mode, in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/58">cepgen/cepgen#58</a></p></li>
+<li><p>Allow signed PDG indices to be used in processes, and in particle properties definitions, in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/61">cepgen/cepgen#61</a> and <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/62">cepgen/cepgen#62</a></p></li>
+<li><p>Refactoring of steering cards interface, in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/65">cepgen/cepgen#65</a></p></li>
+<li><p>A new type of steered module with registration is handled: modules descriptor objects, in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/66">cepgen/cepgen#66</a></p></li>
+<li><p>Allows form factors to be set at the individual beam level, in case of asymmetric beam-beam interactions, in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/71">cepgen/cepgen#71</a></p></li>
+<li><p>LPAIR now allows asymmetric beams to be handled, in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/72">cepgen/cepgen#72</a> (useful for pPb, or ep cases)</p></li>
+</ul>
+</section>
+<section id="extensions">
+<h5>Extensions<a class="headerlink" href="#extensions" title="Link to this heading">#</a></h5>
+<ul class="simple">
+<li><p>Porting of the MG5_aMC features in the new factorised process environment, in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/63">cepgen/cepgen#63</a></p></li>
+<li><p>MadGraph5_aMC&#64;NLO in CI, in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/64">cepgen/cepgen#64</a></p></li>
+<li><p>Bump actions/checkout from 3 to 4, and github/codeql-action from 2 to 3 in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/67">cepgen/cepgen#67</a> and <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/68">cepgen/cepgen#68</a></p></li>
+<li><p>Python+CTML documentation generators, in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/69">cepgen/cepgen#69</a></p></li>
+<li><p>Python: automatic modules steering generation, in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/70">cepgen/cepgen#70</a>. This allows the automatic generation of steered modules configuration in Python, easily importable and modifiable, and allows a cleanup of most of the Python configurations already written.</p></li>
+</ul>
+</section>
+</section>
+<section id="contributors">
+<span id="contributors"></span><h4>Contributors<a class="headerlink" href="#contributors" title="Link to this heading">#</a></h4>
+<ul class="simple">
+<li><p>&#64;forthommel</p></li>
+</ul>
+<p><strong>Full Changelog</strong>: <a class="reference external" href="https://github.com/cepgen/cepgen/compare/1.2.1...1.2.2">https://github.com/cepgen/cepgen/compare/1.2.1…1.2.2</a></p>
+</section>
+</section>
+<section id="release-1-0-0">
+<h3>v1.0.0<a class="headerlink" href="#release-1-0-0" title="Link to this heading">#</a></h3>
+<p><em>Released on 2024-03-13 - <a class="reference external" href="https://github.com/cepgen/cepgen/releases/tag/1.0.0">GitHub</a></em></p>
+<section id="what-s-changed">
+<h4>What’s Changed<a class="headerlink" href="#what-s-changed" title="Link to this heading">#</a></h4>
+<section id="core">
+<h5>Core<a class="headerlink" href="#core" title="Link to this heading">#</a></h5>
+<ul class="simple">
+<li><p>Several utilities are now converted into the post-0.9.X modules schema.
+This allows to delegate a few definitions in the runtime loading of all libraries compiled against CepGen, thus reducing the overhead of dependencies for the CepGen core library.</p></li>
+<li><p>A new parameters documentation system was introduced to list all possible keys and their default/expected values and ease the user-interaction with all module parameters.</p></li>
+<li><p>Added a set of utilities to ease the drawing of 1- and 2-dimensional graphs and histograms.</p></li>
+</ul>
+</section>
+<section id="physics">
+<h5>Physics<a class="headerlink" href="#physics" title="Link to this heading">#</a></h5>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">PPtoWW</span></code> now includes more (incl. anomalous) matrix element implementations listed in <a class="reference external" href="https://doi.org/10.1140/epjc/s2005-02450-3">Eur.Phys.J.C45:679-691,2006</a>.</p></li>
+<li><p>New hybrid Kulagin-Barinov structure functions, as implemented in <a class="reference external" href="https://doi.org/10.1103/PhysRevC.105.045204">Phys. Rev. C 105 (2022) 045204</a>.</p></li>
+</ul>
+</section>
+<section id="extensions">
+<h5>Extensions<a class="headerlink" href="#extensions" title="Link to this heading">#</a></h5>
+<ul class="simple">
+<li><p>In addition to the “standard” text-based renderer, several libraries are interfaced to generate their output (ROOT, YODA, Gnuplot, Matplotlib, Topdrawer).</p></li>
+<li><p>Python cards steering et al. interface is now stripped off the core <code class="docutils literal notranslate"><span class="pre">CepGen</span></code> library into a dedicated <code class="docutils literal notranslate"><span class="pre">CepGenPython</span></code> library. It now includes a functional parser and output configuration producer.</p></li>
+<li><p>HepMC interface is now further split between its pre3 and 3+ versions. This allows to ease the interfacing between CepGen event content and several libraries accepting a HepMC2 or HepMC3 event content.</p></li>
+<li><p>Added a Photos++ and a Tauola++ algorithms interface for event modification.</p></li>
+<li><p>Included a testing suite for e.g. Pythia 6 steering through its CepGen interface.</p></li>
+</ul>
+<p><strong>Full Changelog</strong>: <a class="reference external" href="https://github.com/cepgen/cepgen/compare/0.9.11...1.0.0">https://github.com/cepgen/cepgen/compare/0.9.11…1.0.0</a></p>
+</section>
+</section>
+</section>
+<section id="release-0-9-11">
+<h3>v0.9.11<a class="headerlink" href="#release-0-9-11" title="Link to this heading">#</a></h3>
+<p><em>Released on 2024-03-13 - <a class="reference external" href="https://github.com/cepgen/cepgen/releases/tag/0.9.11">GitHub</a></em></p>
+<section id="what-s-changed">
+<h4>What’s Changed<a class="headerlink" href="#what-s-changed" title="Link to this heading">#</a></h4>
+<section id="core">
+<h5>Core<a class="headerlink" href="#core" title="Link to this heading">#</a></h5>
+<ul class="simple">
+<li><p>Form factors are now modularised the same way as e.g. structure functions</p></li>
+<li><p>Showing default value in parameters list steering debug</p></li>
+<li><p>Refactoring of the process kinematics/incoming beams storage and handling</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">CepGenAddOns</span></code> extensions are now completely self-embedded, with their own checks done internally</p></li>
+</ul>
+</section>
+<section id="physics">
+<h5>Physics<a class="headerlink" href="#physics" title="Link to this heading">#</a></h5>
+<ul class="simple">
+<li><p>New Arrington et al. (<a class="reference external" href="https://doi.org/10.1103/PhysRevC.76.035205">Phys.Rev.C 76 (2007) 035205</a>), Brash et al. (<a class="reference external" href="https://doi.org/10.1103/PhysRevC.65.051001">Phys.Rev.C 65 (2002) 051001</a>), Mergell et al. (<a class="reference external" href="https://doi.org/10.1016/0375-9474(95)00339-8">Nucl.Phys.A 596 (1996) 367</a>) electromagnetic nucleon form factors modellings</p></li>
+</ul>
+</section>
+<section id="extensions">
+<h5>Extensions<a class="headerlink" href="#extensions" title="Link to this heading">#</a></h5>
+<ul class="simple">
+<li><p>Added interface to the APFEL alpha(S) evolution computation algorithm</p></li>
+</ul>
+<p><strong>Full Changelog</strong>: <a class="reference external" href="https://github.com/cepgen/cepgen/compare/0.9.10...0.9.11">https://github.com/cepgen/cepgen/compare/0.9.10…0.9.11</a></p>
+</section>
+</section>
+</section>
+<section id="release-0-9-10">
+<h3>v0.9.10<a class="headerlink" href="#release-0-9-10" title="Link to this heading">#</a></h3>
+<p><em>Released on 2024-03-13 - <a class="reference external" href="https://github.com/cepgen/cepgen/releases/tag/0.9.10">GitHub</a></em></p>
+<section id="what-s-changed">
+<h4>What’s Changed<a class="headerlink" href="#what-s-changed" title="Link to this heading">#</a></h4>
+<section id="core">
+<h5>Core<a class="headerlink" href="#core" title="Link to this heading">#</a></h5>
+<ul class="simple">
+<li><p>Added a command line handler to “digest” user-steered <code class="docutils literal notranslate"><span class="pre">cepgen</span></code> executable steering</p></li>
+<li><p>Added a new base object for event export</p></li>
+<li><p>Modularised the event generator worker in preparation to multithreading support</p></li>
+<li><p>Modularised the numerical integration algorithms</p></li>
+<li><p>New dynamic libraries loading extension to increase modularity</p></li>
+</ul>
+</section>
+<section id="physics">
+<h5>Physics<a class="headerlink" href="#physics" title="Link to this heading">#</a></h5>
+<ul class="simple">
+<li><p>Refactored the kinematics cuts definition and usage</p></li>
+</ul>
+</section>
+<section id="extensions">
+<h5>Extensions<a class="headerlink" href="#extensions" title="Link to this heading">#</a></h5>
+<ul class="simple">
+<li><p>Support of Python v3</p></li>
+<li><p>Optionally build Foam ROOT extension</p></li>
+<li><p>Pythia6: added Z2star underlying event modelling</p></li>
+</ul>
+<p><strong>Full Changelog</strong>: <a class="reference external" href="https://github.com/cepgen/cepgen/compare/0.9.9...0.9.10">https://github.com/cepgen/cepgen/compare/0.9.9…0.9.10</a></p>
+</section>
+</section>
+</section>
+<section id="release-0-9-7">
+<h3>v0.9.7<a class="headerlink" href="#release-0-9-7" title="Link to this heading">#</a></h3>
+<p><em>Released on 2024-03-13 - <a class="reference external" href="https://github.com/cepgen/cepgen/releases/tag/0.9.7">GitHub</a></em></p>
+<section id="what-s-changed">
+<h4>What’s Changed<a class="headerlink" href="#what-s-changed" title="Link to this heading">#</a></h4>
+<section id="core">
+<h5>Core<a class="headerlink" href="#core" title="Link to this heading">#</a></h5>
+<ul class="simple">
+<li><p>Fortran processes can now be fed a generic set of parameters, thanks to additional getter functions</p></li>
+<li><p>Output handlers may now be constructed directly from steering cards, thus enhancing overall modularity (see b8e5927e52, 507f8ccdc8)</p></li>
+<li><p>New text output handler for raw text output, and ASCII histograms (see d59f3702ca)</p></li>
+<li><p>Added a helper for the retrieval of events properties through human-readable getters (see 65ae85039c)</p></li>
+</ul>
+</section>
+<section id="extensions">
+<h5>Extensions<a class="headerlink" href="#extensions" title="Link to this heading">#</a></h5>
+<ul class="simple">
+<li><p>New HepMC ASCII output handler (for HepMC v&lt;3), refactored HepMC event builder in preparation for future developments (see 7f982e3a3d)</p></li>
+<li><p>New ROOT histogram collections and ntuple files writers. Dropped the support for the <code class="docutils literal notranslate"><span class="pre">cepgen-root</span></code> executable (see e467dcf1a0, e3b10e3572)</p></li>
+<li><p>Interface to Delphes for the simulation of detectors effects (see 0f0e541a2f)</p></li>
+</ul>
+<p><strong>Full Changelog</strong>: <a class="reference external" href="https://github.com/cepgen/cepgen/compare/0.9.6...0.9.7">https://github.com/cepgen/cepgen/compare/0.9.6…0.9.7</a></p>
+</section>
+</section>
+</section>
+<section id="release-0-9-6">
+<h3>v0.9.6<a class="headerlink" href="#release-0-9-6" title="Link to this heading">#</a></h3>
+<p><em>Released on 2024-03-13 - <a class="reference external" href="https://github.com/cepgen/cepgen/releases/tag/0.9.6">GitHub</a></em></p>
+<section id="what-s-changed">
+<h4>What’s Changed<a class="headerlink" href="#what-s-changed" title="Link to this heading">#</a></h4>
+<section id="core">
+<h5>Core<a class="headerlink" href="#core" title="Link to this heading">#</a></h5>
+<ul class="simple">
+<li><p>Improved the structure functions parameterisation objects definition (see 7c57a24d31, 1c5e353895)</p></li>
+</ul>
+</section>
+<section id="extensions">
+<h5>Extensions<a class="headerlink" href="#extensions" title="Link to this heading">#</a></h5>
+<ul class="simple">
+<li><p>Added support of Pythia6 hadronisation/fragmentation algorithm for legacy tests (see 06ebf75259)</p></li>
+<li><p>New output modes handled for HepMC interfacing module</p></li>
+</ul>
+<p><strong>Full Changelog</strong>: <a class="reference external" href="https://github.com/cepgen/cepgen/compare/0.9.5...0.9.6">https://github.com/cepgen/cepgen/compare/0.9.5…0.9.6</a></p>
+</section>
+</section>
+</section>
+<section id="release-1-2-1">
+<h3>v1.2.1<a class="headerlink" href="#release-1-2-1" title="Link to this heading">#</a></h3>
+<p><em>Released on 2024-02-26 - <a class="reference external" href="https://github.com/cepgen/cepgen/releases/tag/1.2.1">GitHub</a></em></p>
+<section id="what-s-changed">
+<h4>What’s Changed<a class="headerlink" href="#what-s-changed" title="Link to this heading">#</a></h4>
+<section id="physics">
+<h5>Physics<a class="headerlink" href="#physics" title="Link to this heading">#</a></h5>
+<ul class="simple">
+<li><p>2-to-4 factorised processes now return central systems with PDG status 1 (stable) by default</p></li>
+<li><p>Further simplifications of LPAIR process: the <code class="docutils literal notranslate"><span class="pre">LPAIR::periPP</span></code> method is slightly simplified to exploit process symmetry</p></li>
+</ul>
+</section>
+<section id="extensions">
+<h5>Extensions<a class="headerlink" href="#extensions" title="Link to this heading">#</a></h5>
+<ul class="simple">
+<li><p>Fix of HepMC3 output PDG id and factorised processes central particles status codes in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/54">cepgen/cepgen#54</a></p></li>
+<li><p>Consequently, added event importer for HepMC3 event formats, and adapted test to check for <code class="docutils literal notranslate"><span class="pre">Particle::integerPdgId()</span></code> instead of sign-insensitive <code class="docutils literal notranslate"><span class="pre">Particle::pdgId()</span></code></p></li>
+<li><p>ROOT version-dependent calls to <code class="docutils literal notranslate"><span class="pre">TPad::PlaceBox</span></code> (fixes <a class="github reference external" href="https://github.com/cepgen/cepgen/issues/55">cepgen/cepgen#55</a>)</p></li>
+</ul>
+<p><strong>Full Changelog</strong>: <a class="reference external" href="https://github.com/cepgen/cepgen/compare/1.2.0...1.2.1">https://github.com/cepgen/cepgen/compare/1.2.0…1.2.1</a></p>
+</section>
+</section>
+</section>
+<section id="release-1-2-0">
+<h3>v1.2.0<a class="headerlink" href="#release-1-2-0" title="Link to this heading">#</a></h3>
+<p><em>Released on 2024-02-22 - <a class="reference external" href="https://github.com/cepgen/cepgen/releases/tag/1.2.0">GitHub</a></em></p>
+<section id="what-s-changed">
+<h4>What’s Changed<a class="headerlink" href="#what-s-changed" title="Link to this heading">#</a></h4>
+<p>This major release introduces a collection of bug fixes and new features to be used in future processes developments.</p>
+<section id="core">
+<h5>Core<a class="headerlink" href="#core" title="Link to this heading">#</a></h5>
+<ul class="simple">
+<li><p>Large scale refactoring of factorised matrix elements in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/30">cepgen/cepgen#30</a>, allowing to introduce collinear parton emission and fluxes estimations in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/32">cepgen/cepgen#32</a> to provide a 1-to-1 comparison to other two-photon processes generators.</p></li>
+<li><p>Long-awaited bug fix in single-dissociative LPAIR production (elastic-inelastic could result in cross sections 1000x larger than inelastic-elastic ones) in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/28">cepgen/cepgen#28</a></p></li>
+<li><p>A few other features were also transformed into modules to ease user-steering</p>
+<ul>
+<li><p>generator workers in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/27">cepgen/cepgen#27</a>, allowing events to be generated using Foam, with future tools to be provided in the future</p></li>
+<li><p>event import modules are now provided to allow for future hadronisation/modification/output of events produced in another generator (transforming CepGen into an event filter) in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/50">cepgen/cepgen#50</a></p></li>
+<li><p>random number generator engines in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/39">cepgen/cepgen#39</a></p></li>
+</ul>
+</li>
+</ul>
+<ul class="simple">
+<li><p>New value with uncertainty object, allowing for an easier propagation of numerical uncertainties in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/29">cepgen/cepgen#29</a></p></li>
+<li><p>Refactoring of the run parameters object in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/46">cepgen/cepgen#46</a></p></li>
+<li><p>Added GSL wrappers to matrices/vectors to perform some basic linear algebra in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/44">cepgen/cepgen#44</a></p></li>
+<li><p>Little fix in the MCD parser to detect empty/invalid info in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/51">cepgen/cepgen#51</a></p></li>
+<li><p>Continuous integration fix in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/19">cepgen/cepgen#19</a></p></li>
+</ul>
+</section>
+<section id="physics">
+<h5>Physics<a class="headerlink" href="#physics" title="Link to this heading">#</a></h5>
+<ul class="simple">
+<li><p>Added support for all fermions types in LPAIR in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/33">cepgen/cepgen#33</a></p></li>
+<li><p>Added Webber alpha(S) modelling, as described in <a class="reference external" href="https://arxiv.org/abs/hep-ph/9805484">arXiv:hep-ph/9805484</a> or <a class="reference external" href="https://doi.org/10.1088/1126-6708/1998/10/012">JHEP 9810:012,1998</a>, in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/42">cepgen/cepgen#42</a></p></li>
+</ul>
+</section>
+<section id="extensions">
+<h5>Extensions<a class="headerlink" href="#extensions" title="Link to this heading">#</a></h5>
+<ul class="simple">
+<li><p>Added an interfacing to MadGraph5_aMC&#64;NLO processes generation in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/34">cepgen/cepgen#34</a></p></li>
+<li><p>Exposing structure functions to Boost’s python interface in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/24">cepgen/cepgen#24</a></p></li>
+<li><p>Python: added the capability to call for Python algorithms to perform a numerical integration. For instance, Vegas in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/25">cepgen/cepgen#25</a>, or <code class="docutils literal notranslate"><span class="pre">torchquad</span></code> in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/36">cepgen/cepgen#36</a></p></li>
+<li><p>Python: a few fixes allowing for compilation with Python 3.12 in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/38">cepgen/cepgen#38</a>, refactoring of the directory structure in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/26">cepgen/cepgen#26</a> and <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/41">cepgen/cepgen#41</a></p></li>
+<li><p>Refactoring of the Pythia 6 filter in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/37">cepgen/cepgen#37</a></p></li>
+<li><p>Added a process debugging helper to allow for the generation of weighted event distributions in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/43">cepgen/cepgen#43</a></p></li>
+<li><p>Aligning with the Grape MC event generator, added interfacing to the Bases integration algorithm in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/48">cepgen/cepgen#48</a>, and the Spring generator worker in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/49">cepgen/cepgen#49</a></p></li>
+</ul>
+<p><strong>Full Changelog</strong>: <a class="reference external" href="https://github.com/cepgen/cepgen/compare/1.1.0...1.2.0">https://github.com/cepgen/cepgen/compare/1.1.0…1.2.0</a></p>
+</section>
+</section>
+</section>
+<section id="release-1-1-0">
+<h3>v1.1.0<a class="headerlink" href="#release-1-1-0" title="Link to this heading">#</a></h3>
+<p><em>Released on 2023-02-17 - <a class="reference external" href="https://github.com/cepgen/cepgen/releases/tag/1.1.0">GitHub</a></em></p>
+<section id="what-s-changed">
+<h4>What’s Changed<a class="headerlink" href="#what-s-changed" title="Link to this heading">#</a></h4>
+<p>This major release introduces a few features, both in core FW and in the physics performances parts.</p>
+<section id="core">
+<h5>Core<a class="headerlink" href="#core" title="Link to this heading">#</a></h5>
+<ul class="simple">
+<li><p>Stripped all factories from their objects’ namespaces ; now require a <code class="docutils literal notranslate"><span class="pre">;</span></code> at registration, because why not?</p></li>
+<li><p>Base objects for event interaction modules (modifiers, output handlers, …) now all derive from a base <code class="docutils literal notranslate"><span class="pre">cepgen::EventHandler</span></code> object, and are now given a full <code class="docutils literal notranslate"><span class="pre">CepGen/EventFilter</span></code> directory ; new <code class="docutils literal notranslate"><span class="pre">cepgen::EventHarvester</span></code> base object to hold integrated distributions to be displayed</p></li>
+<li><p>Added accessor for external algorithm’s base object (if defined)</p></li>
+<li><p>Grid parameters for event generation are now downgraded with single-precision floats</p></li>
+<li><p>Large refactoring of the analytic integrators algorithms, which have a shared API with numerical/MC integrators</p></li>
+<li><p>New numerical derivators wrapper (ROOT, GSL)</p></li>
+<li><p>Fix of continuous integration in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/17">cepgen/cepgen#17</a> and <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/18">cepgen/cepgen#18</a></p></li>
+</ul>
+</section>
+<section id="physics">
+<h5>Physics<a class="headerlink" href="#physics" title="Link to this heading">#</a></h5>
+<ul class="simple">
+<li><p>Improvement in form factors modellings API, stripped most of the LPAIR-specific cases</p></li>
+<li><p>Huge simplification of the kinematics definitions object, introduced a new intermediate beam parton fluxes objects to generalise the flux computation in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/20">cepgen/cepgen#20</a></p></li>
+<li><p>New HI fluxes</p></li>
+<li><p>New Bodek, Kang, and Xu hybrid F1/F2 structure functions in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/22">cepgen/cepgen#22</a></p></li>
+<li><p>alpha(EM) Q^2 evolution can be used in fortran processes, as for alpha(S)</p></li>
+</ul>
+</section>
+<section id="extensions">
+<h5>Extensions<a class="headerlink" href="#extensions" title="Link to this heading">#</a></h5>
+<ul class="simple">
+<li><p>Added an interface to the REvolver alpha(S) evolution algorithm in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/21">cepgen/cepgen#21</a></p></li>
+</ul>
+<p><strong>Full Changelog</strong>: <a class="reference external" href="https://github.com/cepgen/cepgen/compare/1.0.2...1.1.0">https://github.com/cepgen/cepgen/compare/1.0.2…1.1.0</a></p>
+</section>
+</section>
+</section>
+<section id="release-1-0-2">
+<h3>v1.0.2<a class="headerlink" href="#release-1-0-2" title="Link to this heading">#</a></h3>
+<p><em>Released on 2022-08-22 - <a class="reference external" href="https://github.com/cepgen/cepgen/releases/tag/1.0.2">GitHub</a></em></p>
+<section id="what-s-changed">
+<h4>What’s Changed<a class="headerlink" href="#what-s-changed" title="Link to this heading">#</a></h4>
+<section id="core">
+<h5>Core<a class="headerlink" href="#core" title="Link to this heading">#</a></h5>
+<ul class="simple">
+<li><p>An analytic integrators base class was introduced in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/4">cepgen/cepgen#4</a>, including the few GSL-based implementations already present since the earlier version, along with Boost- and ROOT-based integrators</p></li>
+<li><p>Use OpenBLAS instead of GSL’s CBLAS in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/7">cepgen/cepgen#7</a> and <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/8">cepgen/cepgen#8</a></p></li>
+<li><p>Single event generation handling in <a class="github reference external" href="https://github.com/cepgen/cepgen/pull/9">cepgen/cepgen#9</a></p></li>
+</ul>
+<p><strong>Full Changelog</strong>: <a class="reference external" href="https://github.com/cepgen/cepgen/compare/1.0.1...1.0.2">https://github.com/cepgen/cepgen/compare/1.0.1…1.0.2</a></p>
+</section>
+</section>
+</section>
+<section id="release-1-0-1patch1">
+<h3>v1.0.1patch1<a class="headerlink" href="#release-1-0-1patch1" title="Link to this heading">#</a></h3>
+<p><em>Released on 2022-08-19 - <a class="reference external" href="https://github.com/cepgen/cepgen/releases/tag/1.0.1patch1">GitHub</a></em></p>
+<section id="what-s-changed">
+<h4>What’s Changed<a class="headerlink" href="#what-s-changed" title="Link to this heading">#</a></h4>
+<section id="core">
+<h5>Core<a class="headerlink" href="#core" title="Link to this heading">#</a></h5>
+<ul class="simple">
+<li><p>Switch BLAS default routines definitions from GSL’s implementation to the optimised <a class="reference external" href="https://www.openblas.net/">OpenBLAS</a>. As a fallback solution if not found on environment, GSL’s implementation can be used instead.</p></li>
+</ul>
+<p><strong>Full Changelog</strong>: <a class="reference external" href="https://github.com/cepgen/cepgen/compare/1.0.1...1.0.1patch1">https://github.com/cepgen/cepgen/compare/1.0.1…1.0.1patch1</a></p>
+</section>
+</section>
+</section>
+<section id="release-1-0-1">
+<h3>v1.0.1<a class="headerlink" href="#release-1-0-1" title="Link to this heading">#</a></h3>
+<p><em>Released on 2022-08-01 - <a class="reference external" href="https://github.com/cepgen/cepgen/releases/tag/1.0.1">GitHub</a></em></p>
+<section id="what-s-changed">
+<h4>What’s Changed<a class="headerlink" href="#what-s-changed" title="Link to this heading">#</a></h4>
+<section id="core">
+<h5>Core<a class="headerlink" href="#core" title="Link to this heading">#</a></h5>
+<ul class="simple">
+<li><p>This version fixes a few coding flaws and allows build using Clang versions 12+.</p></li>
+<li><p>Build on LXPLUS/environment capable of accessing LCG releases is made safer through the use of standard LCG v101.</p></li>
+<li><p>A wrapper to a good fraction of the GSL one-dimensional integration algorithms is introduced. This paves the ground for the future (integrated) collinear fluxes computation and several underlying utilities.</p></li>
+<li><p>Command lines arguments parser now allows limits to be specified through a min,max couple.</p></li>
+</ul>
+</section>
+<section id="extensions">
+<h5>Extensions<a class="headerlink" href="#extensions" title="Link to this heading">#</a></h5>
+<ul class="simple">
+<li><p>The ROOT drawer is also made safer through the use of standard colours if the number of subplots exceeds the pool of CepGen-themed colours.</p></li>
+</ul>
+<p><strong>Full Changelog</strong>: <a class="reference external" href="https://github.com/cepgen/cepgen/compare/1.0.0...1.0.1">https://github.com/cepgen/cepgen/compare/1.0.0…1.0.1</a></p>
+</section>
+</section>
+</section>
+</section>
+<section id="performances-benchmarks">
+<h2>Performances benchmarks<a class="headerlink" href="#performances-benchmarks" title="Link to this heading">#</a></h2>
+<p>The benchmarks as evaluated from a <a class="reference external" href="https://docs.github.com/en/actions/using-github-hosted-runners/about-github-hosted-runners/about-github-hosted-runners#standard-github-hosted-runners-for-public-repositories">GitHub-hosted runner</a> can be found <a class="reference internal" href="benchmarks.html"><span class="std std-doc">here</span></a>.</p>
+</section>
+</section>
+
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="index.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">CepGen, a generic central exclusive processes events generator</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="install.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Installation procedure</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#latest-revisions">Latest revisions</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#release-1-4-0pre6">v1.4.0pre6</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#what-s-changed">What’s Changed</a><ul class="nav section-nav flex-column">
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#core">Core</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#physics">Physics</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#add-ons">Add-ons</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#release-1-4-0pre5">v1.4.0pre5</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#release-1-4-0pre4">v1.4.0pre4</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#release-1-4-0pre3">v1.4.0pre3</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#what-s-changed">What’s Changed</a><ul class="nav section-nav flex-column">
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#core">Core</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#physics">Physics</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#continuous-integration">Continuous integration</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#release-1-4-0pre2">v1.4.0pre2</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#what-s-changed">What’s Changed</a><ul class="nav section-nav flex-column">
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#core">Core</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#physics">Physics</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#release-1-4-0pre1">v1.4.0pre1</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#what-s-changed">What’s Changed</a><ul class="nav section-nav flex-column">
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#core">Core</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#physics">Physics</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#extensions">Extensions</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#ci-related">CI-related</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#release-1-3-1">v1.3.1</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#what-s-changed">What’s Changed</a><ul class="nav section-nav flex-column">
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#core">Core</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#extensions">Extensions</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#release-1-3-0">v1.3.0</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#what-s-changed">What’s Changed</a><ul class="nav section-nav flex-column">
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#core">Core</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#extensions">Extensions</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#documentation">Documentation</a></li>
+</ul>
+</li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#new-contributors">New Contributors</a></li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#release-1-2-5">v1.2.5</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#what-s-changed">What’s changed</a><ul class="nav section-nav flex-column">
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#core">Core</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#extensions">Extensions</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#release-1-2-4patch1">v1.2.4patch1</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#what-s-changed">What’s Changed</a><ul class="nav section-nav flex-column">
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#core">Core</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#utilities">Utilities</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#release-1-2-4">v1.2.4</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#what-s-changed">What’s Changed</a><ul class="nav section-nav flex-column">
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#core">Core</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#physics">Physics</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#extensions">Extensions</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#release-1-2-3">v1.2.3</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#what-s-changed">What’s Changed</a><ul class="nav section-nav flex-column">
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#core">Core</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#physics">Physics</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#extensions">Extensions</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#release-1-2-2">v1.2.2</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#what-s-changed">What’s Changed</a><ul class="nav section-nav flex-column">
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#core">Core</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#physics">Physics</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#extensions">Extensions</a></li>
+</ul>
+</li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#contributors">Contributors</a></li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#release-1-0-0">v1.0.0</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#what-s-changed">What’s Changed</a><ul class="nav section-nav flex-column">
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#core">Core</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#physics">Physics</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#extensions">Extensions</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#release-0-9-11">v0.9.11</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#what-s-changed">What’s Changed</a><ul class="nav section-nav flex-column">
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#core">Core</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#physics">Physics</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#extensions">Extensions</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#release-0-9-10">v0.9.10</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#what-s-changed">What’s Changed</a><ul class="nav section-nav flex-column">
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#core">Core</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#physics">Physics</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#extensions">Extensions</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#release-0-9-7">v0.9.7</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#what-s-changed">What’s Changed</a><ul class="nav section-nav flex-column">
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#core">Core</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#extensions">Extensions</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#release-0-9-6">v0.9.6</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#what-s-changed">What’s Changed</a><ul class="nav section-nav flex-column">
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#core">Core</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#extensions">Extensions</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#release-1-2-1">v1.2.1</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#what-s-changed">What’s Changed</a><ul class="nav section-nav flex-column">
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#physics">Physics</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#extensions">Extensions</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#release-1-2-0">v1.2.0</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#what-s-changed">What’s Changed</a><ul class="nav section-nav flex-column">
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#core">Core</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#physics">Physics</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#extensions">Extensions</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#release-1-1-0">v1.1.0</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#what-s-changed">What’s Changed</a><ul class="nav section-nav flex-column">
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#core">Core</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#physics">Physics</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#extensions">Extensions</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#release-1-0-2">v1.0.2</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#what-s-changed">What’s Changed</a><ul class="nav section-nav flex-column">
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#core">Core</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#release-1-0-1patch1">v1.0.1patch1</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#what-s-changed">What’s Changed</a><ul class="nav section-nav flex-column">
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#core">Core</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#release-1-0-1">v1.0.1</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#what-s-changed">What’s Changed</a><ul class="nav section-nav flex-column">
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#core">Core</a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#extensions">Extensions</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#performances-benchmarks">Performances benchmarks</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By Laurent Forthomme
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2013-2026, the CepGen Collaboration.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="_static/scripts/bootstrap.js?digest=90905a2f556bf617f1a9"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=90905a2f556bf617f1a9"></script>
+
+<!-- Matomo -->
+<script>
+  var _paq = window._paq = window._paq || [];
+  /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+  _paq.push(['trackPageView']);
+  _paq.push(['enableLinkTracking']);
+  (function() {
+    var u="https://track.laufor.cloud/";
+    _paq.push(['setTrackerUrl', u+'matomo.php']);
+    _paq.push(['setSiteId', '1']);
+    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+    g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+  })();
+</script>
+<!-- End Matomo Code -->
+
+  </body>
+</html>

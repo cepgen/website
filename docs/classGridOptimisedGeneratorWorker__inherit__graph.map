@@ -1,0 +1,12 @@
+<map id="GridOptimisedGeneratorWorker" name="GridOptimisedGeneratorWorker">
+<area shape="rect" id="Node000001" title="A Vegas grid&#45;aware optimised event generator." alt="" coords="5,358,229,388"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1GeneratorWorker.html" title="Event generator worker instance." alt="" coords="50,279,184,309"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="120,324,120,358,114,358,114,324"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1SteeredObject.html" title=" " alt="" coords="24,181,210,230"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="120,245,120,278,114,278,114,245"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="72,5,152,35"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="115,50,119,181,114,181,110,50"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="133,84,272,114"/>
+<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="141,43,188,82,184,86,138,47"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="183,128,139,182,134,179,179,124"/>
+</map>

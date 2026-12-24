@@ -1,0 +1,11 @@
+<map id="include/CepGen/Utils/ResonanceModel.h" name="include/CepGen/Utils/ResonanceModel.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="231,5,383,54"/>
+<area shape="rect" id="Node000002" href="$CentralPhaseSpace2to1_8cpp.html" title=" " alt="" coords="5,102,204,151"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="244,63,156,104,154,99,242,59"/>
+<area shape="rect" id="Node000003" href="$ResonanceModel_8cpp.html" title=" " alt="" coords="228,102,386,151"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="310,69,310,101,305,101,305,69"/>
+<area shape="rect" id="Node000004" href="$ModuleFactoryImpl_8h.html" title=" " alt="" coords="410,102,588,151"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="370,59,452,99,450,104,367,64"/>
+<area shape="rect" id="Node000005" href="$ModuleFactory_8cpp.html" title=" " alt="" coords="421,199,578,247"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="502,166,502,198,497,198,497,166"/>
+</map>

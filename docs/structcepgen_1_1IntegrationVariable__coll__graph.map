@@ -1,0 +1,9 @@
+<map id="IntegrationVariable" name="IntegrationVariable">
+<area shape="rect" id="Node000001" title="Description of one integration variable declared by a phase space building block (single&#45;beam parton ..." alt="" coords="60,200,202,230"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1Limits.html" title="Validity interval for a variable." alt="" coords="57,84,114,114"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="89,129,93,152,101,175,118,198,113,201,96,177,88,154,84,130"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,5,166,35"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="88,50,88,84,83,84,83,50"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="138,84,196,114"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="160,129,138,200,133,199,155,128"/>
+</map>

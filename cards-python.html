@@ -1,0 +1,812 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="./" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Python configurations &#8212; CepGen  documentation</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=90905a2f556bf617f1a9" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=90905a2f556bf617f1a9" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=a746c00c" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=4418a689" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="_static/hacks.css?v=171731b5" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="_static/scripts/fontawesome.js?digest=90905a2f556bf617f1a9"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=90905a2f556bf617f1a9" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=90905a2f556bf617f1a9" />
+
+    <script src="_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="_static/togglebutton.js?v=b8b12719"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>window.MathJax = {"tex": {"inlineMath": [["\\(", "\\)"]], "displayMath": [["\\[", "\\]"]], "processEscapes": true, "macros": {"Pom": "{\\rm I\\!P}", "Reg": "{\\rm I\\!R}", "gg": ["{\\gamma\\gamma\\rightarrow #1}", 1], "ggx": "{\\gg{X}}", "ggll": "{\\gg{\\ell^+\\ell^-}}", "ggff": "{\\gg{f\\bar f}}", "ggww": "{\\gg{W^+W^-}}", "kt": "{k_{\\rm T}}", "pt": "{p_{\\rm T}}", "tot": "{\\rm tot}", "vecqt": "{\\bf q_{\\rm T}}", "xbj": "{x_{\\rm Bj}}"}}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'cards-python';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="Event content definition" href="event.html" />
+    <link rel="prev" title="References" href="zz-bibliography.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="_static/searchtools.js"></script>
+    <script src="_static/language_data.js"></script>
+    <script src="searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search..."
+         aria-label="Search..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+<header id="pst-header" class="bd-header d-none" aria-hidden="true"></header>
+
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="index.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="_static/small-cepgen-logo.png" class="logo__image only-light" alt="CepGen  documentation - Home"/>
+    <img src="_static/small-cepgen-logo-dark.png" class="logo__image only-dark pst-js-only" alt="CepGen  documentation - Home"/>
+  
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Basics:</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference external" href="https://github.com/cepgen/cepgen/releases">Downloads</a></li>
+<li class="toctree-l1"><a class="reference internal" href="changelog.html">Changelog</a></li>
+<li class="toctree-l1"><a class="reference internal" href="install.html">Installation procedure</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usage.html">General usage</a></li>
+<li class="toctree-l1"><a class="reference internal" href="raw-modules.html">Modules parameters</a></li>
+<li class="toctree-l1"><a class="reference internal" href="zz-bibliography.html">Bibliography</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://cepgen.hepforge.org/docs">Reference</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Configuration:</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">Python configurations</a></li>
+<li class="toctree-l1"><a class="reference internal" href="event.html">Event content definition</a></li>
+<li class="toctree-l1"><a class="reference internal" href="event-modifiers.html">Event modification algorithms</a></li>
+<li class="toctree-l1"><a class="reference internal" href="output-formats.html">Output formats</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Processes:</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="processes.html">General concepts</a></li>
+<li class="toctree-l1"><a class="reference internal" href="processes-lpair.html">LPAIR</a></li>
+<li class="toctree-l1"><a class="reference internal" href="processes-factorised.html">Factorised processes: formalism</a></li>
+<li class="toctree-l1"><a class="reference internal" href="processes-central.html">Factorised processes: catalogue</a></li>
+<li class="toctree-l1"><a class="reference internal" href="processes-comparisons.html">Validation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="processes-devel.html">Development of new processes</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Advanced usage:</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="structure-functions.html">Structure functions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="survival-factors.html">Gap survival factors</a></li>
+<li class="toctree-l1"><a class="reference internal" href="helicity-amplitudes.html">Helicity amplitudes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="integrators.html">Monte Carlo numerical integrators</a></li>
+<li class="toctree-l1"><a class="reference internal" href="random-generators.html">Random number generators</a></li>
+<li class="toctree-l1"><a class="reference internal" href="processes-madgraph.html">MG5_aMC@NLO interface</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cards-lpair.html">LPAIR-like steering cards</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+<a href="https://github.com/cepgen/cepgen" target="_blank"
+   class="btn btn-sm btn-source-repository-button"
+   title="Source repository"
+   data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+
+</a>
+
+
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+  </ul>
+</div>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Python configurations</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#integrator-module-block"><code class="docutils literal notranslate"><span class="pre">integrator</span></code> module block</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#usage">Usage</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#generator-module-block"><code class="docutils literal notranslate"><span class="pre">generator</span></code> module block</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#variable-definition">Variable definition</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#python.Config.generator_cfi.generator"><code class="docutils literal notranslate"><span class="pre">generator</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#members">Members</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#eventsequence-sequence-block"><code class="docutils literal notranslate"><span class="pre">eventSequence</span></code> sequence block</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pdg-block"><code class="docutils literal notranslate"><span class="pre">PDG</span></code> parameters block</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#python.Config.PDG_cfi"><code class="docutils literal notranslate"><span class="pre">python::Config::PDG_cfi</span></code></a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#python.Config.PDG_cfi.registerParticle"><code class="docutils literal notranslate"><span class="pre">registerParticle()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#python.Config.PDG_cfi.PDG"><code class="docutils literal notranslate"><span class="pre">PDG</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#process-module-block"><code class="docutils literal notranslate"><span class="pre">process</span></code> module block</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#process-inkinematics-parameters-block"><code class="docutils literal notranslate"><span class="pre">process.inKinematics</span></code> parameters block</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#process-outkinematics-parameters-block"><code class="docutils literal notranslate"><span class="pre">process.outKinematics</span></code> parameters block</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#process-parameters"><code class="docutils literal notranslate"><span class="pre">process.processParameters</span></code> parameters block</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#python.Config.ProcessMode_cff.ProcessMode"><code class="docutils literal notranslate"><span class="pre">python::Config::ProcessMode_cff::ProcessMode</span></code></a><ul class="nav section-nav flex-column">
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#python.Config.ProcessMode_cff.ProcessMode.ElectronProton"><code class="docutils literal notranslate"><span class="pre">ElectronProton</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#python.Config.ProcessMode_cff.ProcessMode.ElasticElastic"><code class="docutils literal notranslate"><span class="pre">ElasticElastic</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#python.Config.ProcessMode_cff.ProcessMode.ElasticInelastic"><code class="docutils literal notranslate"><span class="pre">ElasticInelastic</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#python.Config.ProcessMode_cff.ProcessMode.InelasticElastic"><code class="docutils literal notranslate"><span class="pre">InelasticElastic</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#python.Config.ProcessMode_cff.ProcessMode.InelasticInelastic"><code class="docutils literal notranslate"><span class="pre">InelasticInelastic</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#output-module-sequence-block"><code class="docutils literal notranslate"><span class="pre">output</span></code> module/sequence block</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#configuration-card-example-python">Configuration card example</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section id="python-configurations">
+<h1>Python configurations<a class="headerlink" href="#python-configurations" title="Link to this heading">#</a></h1>
+<p>The default steering format for CepGen is Python 3 configuration files.</p>
+<p>Thanks to the huge modularity Python allows (e.g. through <code class="docutils literal notranslate"><span class="pre">import</span></code> statements, dynamic typing, and large choice of widely-used modules), the configuration overhead is largely reduced, allowing the user to concentrate on the physics process definition.</p>
+<p>The steering capability, and deployment of all overhead scripts relies on the <code class="docutils literal notranslate"><span class="pre">CepGenPython</span></code> add-ons library.
+This latter obviously relies on the Python C API presence (<code class="docutils literal notranslate"><span class="pre">python3-devel</span></code> or <code class="docutils literal notranslate"><span class="pre">python3-dev</span></code> packages on RPM/DEB managers respectively) on the machine at compile or installation time.</p>
+<p>Two core object types (both inheriting from Python’s <code class="docutils literal notranslate"><span class="pre">dict</span></code> containers) are imported in the scripting scope through the general statement:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span> <span class="nn">Config.Core</span> <span class="k">as</span> <span class="nn">cepgen</span>
+</pre></div>
+</div>
+<p>When parsed by one of the CepGen executables, all paths required for this import are automatically set.
+To use it from a standalone Python shell, you may have to override the Python search path to let it know about the CepGen path too:</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span><span class="nb">export</span><span class="w"> </span><span class="nv">PYTHONPATH</span><span class="o">=</span>/path/to/install/share/CepGen/python:/path/to/install/share/CepGen/python_modules:<span class="nv">$PYTHONPATH</span>
+</pre></div>
+</div>
+<p>In case of failure, it might be useful to ensure the <code class="docutils literal notranslate"><span class="pre">CEPGEN_PATH</span></code> environment variable is well set to your CepGen sources path.
+This latter is not required if you installed CepGen through pre-compiled packages.</p>
+<p>Beside the <code class="docutils literal notranslate"><span class="pre">Config</span></code> directory, hosting the base definitions, a Python counterpart of all modules found at compilation time is automatically generated with their default parameters values.
+These are sorted by category (<code class="docutils literal notranslate"><span class="pre">Processes</span></code>, <code class="docutils literal notranslate"><span class="pre">Integrators</span></code>, <code class="docutils literal notranslate"><span class="pre">EventModifiers</span></code>, <code class="docutils literal notranslate"><span class="pre">OutputModules</span></code>, <code class="docutils literal notranslate"><span class="pre">StructureFunctions</span></code>, <code class="docutils literal notranslate"><span class="pre">FormFactors</span></code>, …), and can be imported in your steering card, e.g. for the <code class="docutils literal notranslate"><span class="pre">Vegas</span></code> integrator:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span> <span class="nn">Integrators.vegas_cfi</span> <span class="kn">import</span> <span class="n">vegas</span>
+</pre></div>
+</div>
+<p>Once all set, you will have access to the two types described above: <code class="docutils literal notranslate"><span class="pre">Module</span></code>, and <code class="docutils literal notranslate"><span class="pre">Parameters</span></code>.
+The earlier is a subset of the latter, with the first string-type attribute defining the module name.</p>
+<p>The common usage for such a module definition is, for instance:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span> <span class="nn">Config.Core</span> <span class="k">as</span> <span class="nn">cepgen</span>
+<span class="n">module</span> <span class="o">=</span> <span class="n">cepgen</span><span class="o">.</span><span class="n">Module</span><span class="p">(</span><span class="s1">&#39;my_first_module&#39;</span><span class="p">,</span> <span class="n">foo</span> <span class="o">=</span> <span class="s1">&#39;bar&#39;</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>Additionally, as of CepGen version 0.9.7, a third base type, i.e. a sequence of modules (inherited from Python’s <code class="docutils literal notranslate"><span class="pre">list</span></code> containers) is introduced.
+It allows to define an ordered chain of modules to launch, for instance to modify the events content according to an external library or trigger a chain of output modules at each event generation.</p>
+<p>In <a class="reference internal" href="python-containers.html"><span class="std std-doc">this page</span></a>, one can see an illustrated example of this <code class="docutils literal notranslate"><span class="pre">Module</span></code>/<code class="docutils literal notranslate"><span class="pre">Parameters</span></code>/<code class="docutils literal notranslate"><span class="pre">dict</span></code> and <code class="docutils literal notranslate"><span class="pre">Sequence</span></code>/<code class="docutils literal notranslate"><span class="pre">list</span></code> relations.</p>
+<p>Several blocks are required to be defined in a CepGen steering card.
+In the following sections, you may find a non-exhaustive (and evolving) list of such attributes.</p>
+<section id="integrator-module-block">
+<h2><code class="docutils literal notranslate"><span class="pre">integrator</span></code> module block<a class="headerlink" href="#integrator-module-block" title="Link to this heading">#</a></h2>
+<p>This collection of parameters allows the user to steer the cross section estimation part of the run.</p>
+<p>As of version 0.8 of CepGen, the three GSL implementations of the following integration algorithms are supported:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">Vegas</span></code> by Lepage <span class="bibtex-citation" id="id1">[<a class="reference internal" href="zz-bibliography.html#id4" title="G. Peter Lepage. A New Algorithm for Adaptive Multidimensional Integration. J. Comput. Phys., 27:192, 1978. doi:10.1016/0021-9991(78)90004-9.">Lep78</a>]</span>,</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">MISER</span></code> stratified sampling by Press et al. <span class="bibtex-citation" id="id2">[<a class="reference internal" href="zz-bibliography.html#id5" title="William H. Press and Glennys R. Farrar. Recursive stratified sampling for multidimensional Monte Carlo integration. Submitted to: Comp.in Phys., 1989.">PF89</a>]</span>,</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">plain</span></code> “hit-and-miss” algorithm.</p></li>
+</ul>
+<p>Since then, several add-ons were introduced, to quote a few:</p>
+<ul class="simple">
+<li><p>a “<code class="docutils literal notranslate"><span class="pre">Naive</span></code>” Boost integrator, as documented in <a class="reference external" href="https://www.boost.org/doc/libs/1_81_0/libs/math/doc/html/math_toolkit/naive_monte_carlo.html">the official Boost documentation</a>,</p></li>
+<li><p>an interface to <code class="docutils literal notranslate"><span class="pre">ROOT</span></code>’s <a class="reference external" href="https://root.cern.ch/doc/master/classROOT_1_1Math_1_1IntegratorOneDim.html">ROOT::Math::IntegratorOneDim</a> and <a class="reference external" href="https://root.cern.ch/doc/master/classROOT_1_1Math_1_1IntegratorMultiDim.html">ROOT::Math::IntegratorMultiDim</a> general purpose MC integrator algorithms, and the more specific interface to the <a class="reference external" href="https://root.cern.ch/doc/master/classTFoam.html">TFoam</a> implementation of the FOAM algorithm <span class="bibtex-citation" id="id3">[<a class="reference internal" href="zz-bibliography.html#id3" title="S. Jadach. Foam: A General purpose cellular Monte Carlo event generator. Comput. Phys. Commun., 152:55–100, 2003. arXiv:physics/0203033, doi:10.1016/S0010-4655(02)00755-5.">Jad03</a>]</span>,</p></li>
+<li><p>the various interfaces to the integrators of the <code class="docutils literal notranslate"><span class="pre">Cuba</span></code> suite: <code class="docutils literal notranslate"><span class="pre">cuba_vegas</span></code>, <code class="docutils literal notranslate"><span class="pre">cuba_suave</span></code>, <code class="docutils literal notranslate"><span class="pre">cuba_divonne</span></code>, and <code class="docutils literal notranslate"><span class="pre">cuba_cuhre</span></code>, as documented in <a class="reference external" href="https://feynarts.de/cuba/">the official Cuba library documentation from FeynArts</a>.</p></li>
+</ul>
+<p>The default parameters for each of these can be found <a class="reference internal" href="raw-modules.html#integr"><span class="std std-ref">here</span></a>.</p>
+<section id="usage">
+<h3>Usage<a class="headerlink" href="#usage" title="Link to this heading">#</a></h3>
+<p>To import one of these modules in your steering card, we advise you to load it into a private variable, and modify its attribute through cloning (to avoid strange behaviours in complex chains with Python’s reference modification).
+For instance, to import (and steer) the Vegas algorithm:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span> <span class="nn">Integrators.vegas_cfi</span> <span class="kn">import</span> <span class="n">vegas</span> <span class="k">as</span> <span class="n">_integ</span>
+<span class="c1"># ...</span>
+<span class="n">integrator</span> <span class="o">=</span> <span class="n">_integ</span><span class="o">.</span><span class="n">clone</span><span class="p">(</span>
+    <span class="n">iterations</span> <span class="o">=</span> <span class="mi">5</span><span class="p">,</span>
+    <span class="n">verbosity</span> <span class="o">=</span> <span class="mi">0</span><span class="p">,</span>
+    <span class="c1"># ...</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+<p>But you can also define the module directly (instead of the Python-steered configuration loaded through the <code class="docutils literal notranslate"><span class="pre">import</span></code> method above, the <a class="reference internal" href="raw-modules.html#integr"><span class="std std-ref">default module parameters</span></a> will be loaded instead).</p>
+</section>
+</section>
+<section id="generator-module-block">
+<h2><code class="docutils literal notranslate"><span class="pre">generator</span></code> module block<a class="headerlink" href="#generator-module-block" title="Link to this heading">#</a></h2>
+<p>This <a class="reference external" href="/docs/namespacepython_1_1Config_1_1generator__cfi.html#ad18616e742f0f017314e5ead22459ce4">collection of parameters</a> allows the user to steer the event generation part of the run.</p>
+<section id="variable-definition">
+<h3>Variable definition<a class="headerlink" href="#variable-definition" title="Link to this heading">#</a></h3>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="python.Config.generator_cfi.generator">
+<span class="target" id="namespacepython_1_1Config_1_1generator__cfi_1ad18616e742f0f017314e5ead22459ce4"></span><span class="sig-prename descclassname"><span class="pre">python.Config.generator_cfi.</span></span><span class="sig-name descname"><span class="pre">generator</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">Parameters(numEvents</span> <span class="pre">=</span> <span class="pre">100000,numPoints</span> <span class="pre">=</span> <span class="pre">100,printEvery</span> <span class="pre">=</span> <span class="pre">10000,numThreads</span> <span class="pre">=</span> <span class="pre">2,)</span></span><a class="headerlink" href="#python.Config.generator_cfi.generator" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+</section>
+<section id="members">
+<h3>Members<a class="headerlink" href="#members" title="Link to this heading">#</a></h3>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">numEvents</span></code>: number of events to generate in this run</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">numPoints</span></code>: number of points to generate in integration time</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">printEvery</span></code>: period at which the event content will be dump in the terminal when generating events</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">numThreads</span></code>: number of threads to use to generate events (see <a class="reference internal" href="usage.html#events-generation"><span class="std std-ref">here</span></a> for more details)</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">worker</span></code>: events generation algorithm, to be chosen from <a class="reference internal" href="raw-modules.html#evtgen"><span class="std std-ref">this list</span></a></p></li>
+</ul>
+</section>
+</section>
+<section id="eventsequence-sequence-block">
+<h2><code class="docutils literal notranslate"><span class="pre">eventSequence</span></code> sequence block<a class="headerlink" href="#eventsequence-sequence-block" title="Link to this heading">#</a></h2>
+<p>As of version 0.9.7 of CepGen, an ordered collection of modification algorithms can be triggered on an event-by-event basis
+for the modification, hadronisation, correction, … of the full event kinematics.</p>
+<p>The full list and description of algorithms with an interfacing already implemented in CepGen <a class="reference internal" href="event-modifiers.html"><span class="std std-doc">may be found here</span></a>.</p>
+<p>Being sequential, this block acts on a <em>first-come, first-served</em> basis, hence if two hadronisers/decay modules are to be triggered
+one after the other, the first defined in this sequence will act the first.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Prior to version 0.9.7, this sequence was defined as a single <code class="docutils literal notranslate"><span class="pre">hadroniser</span></code> module.
+This latter is still properly parsed for legacy configurations, but we encourage you to update your scripts
+accordingly.</p>
+<p>For instance:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">hadroniser</span> <span class="o">=</span> <span class="n">cepgen</span><span class="o">.</span><span class="n">Module</span><span class="p">(</span><span class="s1">&#39;pythia8&#39;</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>should become</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">pythia</span> <span class="o">=</span> <span class="n">cepgen</span><span class="o">.</span><span class="n">Module</span><span class="p">(</span><span class="s1">&#39;pythia8&#39;</span><span class="p">)</span>
+<span class="n">eventSequence</span> <span class="o">=</span> <span class="n">cepgen</span><span class="o">.</span><span class="n">Sequence</span><span class="p">(</span>
+    <span class="n">pythia</span><span class="p">,</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</section>
+<section id="pdg-block">
+<span id="pdg-parameters-block"></span><h2><code class="docutils literal notranslate"><span class="pre">PDG</span></code> parameters block<a class="headerlink" href="#pdg-block" title="Link to this heading">#</a></h2>
+<p>The <code class="xref py py-mod docutils literal notranslate"><span class="pre">PDG</span></code> module consists of a <code class="docutils literal notranslate"><span class="pre">PDG</span></code> container object holding the list of particles definitions is parsed by the CepGen core at the initialisation level, and utility functions.</p>
+<p>The former allows to specify new PDG members and propagate their properties for its usage in all parts of the framework.</p>
+<p>A single <code class="docutils literal notranslate"><span class="pre">registerParticle</span></code> utility function allows to add such a particle in one single line before the <code class="docutils literal notranslate"><span class="pre">process</span></code> block definition.
+Its arguments are the PDG identifier and name of this particle, and (optionally) its mass and width (in GeV), charge (in units of <span class="math notranslate nohighlight">\(e\)</span>), colour factor, and spin. For instance:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span> <span class="nn">Config.PDG_cfi</span> <span class="kn">import</span> <span class="n">PDG</span><span class="p">,</span> <span class="n">registerParticle</span>
+<span class="n">registerParticle</span><span class="p">(</span><span class="mi">1000024</span><span class="p">,</span> <span class="s1">&#39;chargino_1&#39;</span><span class="p">,</span> <span class="n">mass</span><span class="o">=</span><span class="mf">150.</span><span class="p">,</span> <span class="n">charge</span><span class="o">=</span><span class="mf">1.</span><span class="p">,</span> <span class="n">colour</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">spin</span><span class="o">=</span><span class="mf">0.5</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>can then be accessed through <code class="docutils literal notranslate"><span class="pre">PDG.chargino_1</span></code>.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>As from version 1.4.0, the particle’s spin is used instead of a fermion/boson flag.
+The properties (e.g. the mass) of any particle already defined in the PDG library can also be overridden this way.</p>
+</div>
+<div class="toggle docutils container">
+<dl class="py class">
+<dt class="sig sig-object py" id="python.Config.PDG_cfi">
+<span class="target" id="namespacepython_1_1Config_1_1PDG__cfi"></span><span class="property"><span class="pre">module</span> </span><span class="sig-name descname"><span class="pre">PDG_cfi</span></span><a class="headerlink" href="#python.Config.PDG_cfi" title="Link to this definition">#</a></dt>
+<dd><div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-functions">Functions</p>
+<dl class="py function">
+<dt class="sig sig-object py" id="python.Config.PDG_cfi.registerParticle">
+<span class="target" id="namespacepython_1_1Config_1_1PDG__cfi_1ac29daf6c93cf88b97db192dcf55ef963"></span><span class="sig-name descname"><span class="pre">registerParticle</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">int</span> <span class="pre">pdgid</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">str</span> <span class="pre">name</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">float</span> <span class="pre">mass</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0.</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">float</span> <span class="pre">width</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0.</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">float</span> <span class="pre">charge</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0.</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">int</span> <span class="pre">colour</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">1</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">float</span> <span class="pre">spin</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">-1.</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#python.Config.PDG_cfi.registerParticle" title="Link to this definition">#</a></dt>
+<dd><p>Define a new particle type into the PDG library. </p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>The C++ particle properties store the electric charge as a list of integers, in units of e/3, under the key ‘charges’, and the colour factor under the key ‘colours’. </p>
+</div>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>pdgid</strong> – Integer-type PDG identifier </p></li>
+<li><p><strong>name</strong> – Computer-safe (and preferably human-readable) particle name </p></li>
+<li><p><strong>mass</strong> – Particle on-shell mass (in GeV/c^2) </p></li>
+<li><p><strong>width</strong> – Decay width (in GeV) </p></li>
+<li><p><strong>charge</strong> – Particle electric charge (in e, may be fractional, e.g. 2./3.) </p></li>
+<li><p><strong>colour</strong> – Colour factor (0 for a colourless particle) </p></li>
+<li><p><strong>spin</strong> – Particle spin (in units of hbar, multiple of 1/2); negative if not defined. Half-integer spin: fermion </p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+</div>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-variables">Variables</p>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="python.Config.PDG_cfi.PDG">
+<span class="target" id="namespacepython_1_1Config_1_1PDG__cfi_1a5485f196b205d4e5d4e6b0479662568b"></span><span class="sig-name descname"><span class="pre">PDG</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">Parameters(down</span>&#160;&#160;&#160;&#160;&#160; <span class="pre">=Parameters(pdgid</span> <span class="pre">=</span> <span class="pre">1),up</span>&#160;&#160;&#160;&#160;&#160;&#160;&#160; <span class="pre">=Parameters(pdgid</span> <span class="pre">=</span> <span class="pre">2),strange</span>&#160;&#160; <span class="pre">=Parameters(pdgid</span> <span class="pre">=</span> <span class="pre">3),charm</span>&#160;&#160;&#160;&#160; <span class="pre">=Parameters(pdgid</span> <span class="pre">=</span> <span class="pre">4),bottom</span>&#160;&#160;&#160; <span class="pre">=Parameters(pdgid</span> <span class="pre">=</span> <span class="pre">5),top</span>&#160;&#160;&#160;&#160;&#160;&#160; <span class="pre">=Parameters(pdgid</span> <span class="pre">=</span> <span class="pre">6),electron</span>&#160; <span class="pre">=Parameters(pdgid</span> <span class="pre">=</span> <span class="pre">11),positron</span>&#160; <span class="pre">=Parameters(pdgid</span> <span class="pre">=</span> <span class="pre">11),muon</span>&#160;&#160;&#160;&#160;&#160; <span class="pre">=Parameters(pdgid</span> <span class="pre">=</span> <span class="pre">13),tau</span>&#160;&#160;&#160;&#160;&#160;&#160; <span class="pre">=Parameters(pdgid</span> <span class="pre">=</span> <span class="pre">15),gluon</span>&#160;&#160;&#160;&#160; <span class="pre">=Parameters(pdgid</span> <span class="pre">=</span> <span class="pre">21),photon</span>&#160;&#160;&#160; <span class="pre">=Parameters(pdgid</span> <span class="pre">=</span> <span class="pre">22),Z</span>&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160; <span class="pre">=Parameters(pdgid</span> <span class="pre">=</span> <span class="pre">23),W</span>&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160; <span class="pre">=Parameters(pdgid</span> <span class="pre">=</span> <span class="pre">24),proton</span>&#160;&#160;&#160; <span class="pre">=Parameters(pdgid</span> <span class="pre">=</span> <span class="pre">2212),neutron</span>&#160;&#160; <span class="pre">=Parameters(pdgid</span> <span class="pre">=</span> <span class="pre">2112),)</span></span><a class="headerlink" href="#python.Config.PDG_cfi.PDG" title="Link to this definition">#</a></dt>
+<dd><p>Named list of PDG identifiers. </p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Minimal information required is the pdgid (unsigned int) attribute </p>
+</div>
+</dd></dl>
+
+</div>
+</dd></dl>
+
+</div>
+</section>
+<section id="process-module-block">
+<h2><code class="docutils literal notranslate"><span class="pre">process</span></code> module block<a class="headerlink" href="#process-module-block" title="Link to this heading">#</a></h2>
+<p>This block comes as a required <code class="docutils literal notranslate"><span class="pre">Module</span></code> object defined in the general scope.
+Its first feature is to specify the process to account for in the user-defined run.
+See the list of processes section of the left hand side menu to find your model of interest.</p>
+<section id="process-inkinematics-parameters-block">
+<h3><code class="docutils literal notranslate"><span class="pre">process.inKinematics</span></code> parameters block<a class="headerlink" href="#process-inkinematics-parameters-block" title="Link to this heading">#</a></h3>
+<p>A <code class="docutils literal notranslate"><span class="pre">pz</span></code> Python pair (or list) of floating point numbers allows to specify the two incoming beam particles’ longitudinal momentum (in GeV, and per nucleon for heavy ions).
+The <code class="docutils literal notranslate"><span class="pre">sqrtS</span></code> (or, equivalently, <code class="docutils literal notranslate"><span class="pre">cmEnergy</span></code>) keyword can also be used to define directly the centre of mass energy <span class="math notranslate nohighlight">\(\sqrt{s}\)</span> of the two incoming beams for symmetric, head-on collisions.
+In that latter case, <span class="math notranslate nohighlight">\(p _ {z,1-2} = \pm \sqrt{s}/2\)</span>.</p>
+<p>Equivalently, a <code class="docutils literal notranslate"><span class="pre">pdgIds</span></code> pair/list of <a class="reference external" href="http://pdg.lbl.gov/2007/reviews/montecarlorpp.pdf">integer-type PDG identifiers</a> (complete list handled <a class="reference internal" href="#pdg-block"><span class="std std-ref">here</span></a>) may be used to control beam particles type.
+For instance, a proton-proton initial state is defined as <code class="docutils literal notranslate"><span class="pre">pdgIds</span> <span class="pre">=</span> <span class="pre">(2212,</span> <span class="pre">2212)</span></code>, or equivalently <code class="docutils literal notranslate"><span class="pre">(PDG.proton,</span> <span class="pre">PDG.proton)</span></code>.
+We advise you to always specify this attribute, as the mass and form factors of the beam particles depend on it.</p>
+<p>The <code class="docutils literal notranslate"><span class="pre">structureFunctions</span></code> attribute specifies the <span class="math notranslate nohighlight">\(F _ {2/L}(\xbj,Q^2)\)</span> structure function to use in the parameterisation of the incoming photon fluxes.
+The name of the structure functions set (see <a class="reference internal" href="structure-functions.html"><span class="std std-doc">the complete list here</span></a>), starting with a lower case letter, has to be prepended by <code class="docutils literal notranslate"><span class="pre">StructureFunctions</span></code>.</p>
+<p>For instance, the <em>Suri-Yennie</em> set may either be selected through the <code class="docutils literal notranslate"><span class="pre">cepgen.StructureFunctions.suriYennie</span></code> object, or its name, <code class="docutils literal notranslate"><span class="pre">cepgen.Module('SuriYennie')</span></code>.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>In older versions of CepGen, this set was a collection of enumerated values, starting with an upper case letter (e.g. <code class="docutils literal notranslate"><span class="pre">StructureFunctions.SuriYennie</span></code>).
+Please update your scripts accordingly.</p>
+</div>
+<p>Similarly, the <code class="docutils literal notranslate"><span class="pre">formFactors</span></code> attribute specifies the pair of <a class="reference internal" href="raw-modules.html#formfac"><span class="std std-ref">elastic form factors</span></a> to use for the two beams, and <code class="docutils literal notranslate"><span class="pre">partonFluxes</span></code> the pair of <a class="reference internal" href="processes-factorised.html#parton-fluxes"><span class="std std-ref">parton fluxes</span></a> for all factorised processes.
+The <code class="docutils literal notranslate"><span class="pre">Config.ktFluxes_cff</span></code> and <code class="docutils literal notranslate"><span class="pre">Config.collinearFluxes_cff</span></code> fragments are collecting the most common definitions of the latter.</p>
+</section>
+<section id="process-outkinematics-parameters-block">
+<h3><code class="docutils literal notranslate"><span class="pre">process.outKinematics</span></code> parameters block<a class="headerlink" href="#process-outkinematics-parameters-block" title="Link to this heading">#</a></h3>
+<p>The kinematics phase space to be used in the integration and events production can be specified using a set of cuts applied on the matrix element level:</p>
+<ul>
+<li><p><code class="docutils literal notranslate"><span class="pre">pt</span></code>: single central particle transverse momentum range definition,</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">energy</span></code>: single central particle energy range definition,</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">eta</span></code>: single central particle pseudo-rapidity range definition,</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">rapidity</span></code>: single central particle rapidity range definition,</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">mx</span></code>: outgoing excited proton mass range definition,</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">xi</span></code>: outgoing proton fractional longitudinal momentum loss <span class="math notranslate nohighlight">\(\xi = \Delta p/p\)</span>.</p>
+<div class="versionadded">
+<p><span class="versionmodified added">Added in version 0.9.2.</span></p>
+</div>
+</li>
+</ul>
+<p>Additionally, the central system as a whole can be constrained with the <code class="docutils literal notranslate"><span class="pre">invmass</span></code> (invariant mass), <code class="docutils literal notranslate"><span class="pre">ptsum</span></code> (transverse momentum), <code class="docutils literal notranslate"><span class="pre">ptdiff</span></code>, <code class="docutils literal notranslate"><span class="pre">dphi</span></code>, and <code class="docutils literal notranslate"><span class="pre">rapiditydiff</span></code> (differences in transverse momentum, azimuthal angle, and rapidity between its two particles) ranges.</p>
+</section>
+<section id="process-parameters">
+<span id="process-processparameters-parameters-block"></span><h3><code class="docutils literal notranslate"><span class="pre">process.processParameters</span></code> parameters block<a class="headerlink" href="#process-parameters" title="Link to this heading">#</a></h3>
+<p>This block is a generic placeholder for all process-dependent parameters.
+The usual basic parameter for this block is the process mode, which tells about the type of kinematics to be considered when defining its phase space:</p>
+<dl class="py class">
+<dt class="sig sig-object py" id="python.Config.ProcessMode_cff.ProcessMode">
+<span class="target" id="classpython_1_1Config_1_1ProcessMode__cff_1_1ProcessMode"></span><span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">ProcessMode</span></span><a class="headerlink" href="#python.Config.ProcessMode_cff.ProcessMode" title="Link to this definition">#</a></dt>
+<dd><div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">Types</span> <span class="n">of</span> <span class="n">processes</span> <span class="n">supported</span>
+</pre></div>
+</div>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-static-attributes">Public Static Attributes</p>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="python.Config.ProcessMode_cff.ProcessMode.ElectronProton">
+<span class="target" id="classpython_1_1Config_1_1ProcessMode__cff_1_1ProcessMode_1a7237ba2983162f2c3dfcfbbe6a834d59"></span><span class="sig-name descname"><span class="pre">ElectronProton</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">0</span></span><a class="headerlink" href="#python.Config.ProcessMode_cff.ProcessMode.ElectronProton" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="python.Config.ProcessMode_cff.ProcessMode.ElasticElastic">
+<span class="target" id="classpython_1_1Config_1_1ProcessMode__cff_1_1ProcessMode_1a0ed6880d0eeee8d2a8c128ec1ab522ee"></span><span class="sig-name descname"><span class="pre">ElasticElastic</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">1</span></span><a class="headerlink" href="#python.Config.ProcessMode_cff.ProcessMode.ElasticElastic" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="python.Config.ProcessMode_cff.ProcessMode.ElasticInelastic">
+<span class="target" id="classpython_1_1Config_1_1ProcessMode__cff_1_1ProcessMode_1aabf9e46d8b1e2e7ea472e17f2511ac04"></span><span class="sig-name descname"><span class="pre">ElasticInelastic</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">2</span></span><a class="headerlink" href="#python.Config.ProcessMode_cff.ProcessMode.ElasticInelastic" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="python.Config.ProcessMode_cff.ProcessMode.InelasticElastic">
+<span class="target" id="classpython_1_1Config_1_1ProcessMode__cff_1_1ProcessMode_1ae39e9e679bd4c6a6f6564025cbf542ba"></span><span class="sig-name descname"><span class="pre">InelasticElastic</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">3</span></span><a class="headerlink" href="#python.Config.ProcessMode_cff.ProcessMode.InelasticElastic" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="python.Config.ProcessMode_cff.ProcessMode.InelasticInelastic">
+<span class="target" id="classpython_1_1Config_1_1ProcessMode__cff_1_1ProcessMode_1aad2754f8cfe8fd5932d2210de4eb52cd"></span><span class="sig-name descname"><span class="pre">InelasticInelastic</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">4</span></span><a class="headerlink" href="#python.Config.ProcessMode_cff.ProcessMode.InelasticInelastic" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+</div>
+</dd></dl>
+
+<p>A <a class="reference internal" href="survival-factors.html"><span class="std std-doc">gap survival factor</span></a> can also be specified in this block for all processes, through its <code class="docutils literal notranslate"><span class="pre">survivalFactor</span></code> attribute.</p>
+<p>See the description page of each process to get a list of supported parameters to include in this collection.</p>
+</section>
+</section>
+<section id="output-module-sequence-block">
+<h2><code class="docutils literal notranslate"><span class="pre">output</span></code> module/sequence block<a class="headerlink" href="#output-module-sequence-block" title="Link to this heading">#</a></h2>
+<p>Like the <code class="docutils literal notranslate"><span class="pre">eventSequence</span></code> block described above, the steering of output module(s) is operated through the definition of an <code class="docutils literal notranslate"><span class="pre">output</span></code> sequence of modules.
+Even for one single module, this latter has to be enclosed in a <code class="docutils literal notranslate"><span class="pre">cepgen.Sequence</span></code> object.</p>
+</section>
+<section id="configuration-card-example-python">
+<span id="configuration-card-example"></span><h2>Configuration card example<a class="headerlink" href="#configuration-card-example-python" title="Link to this heading">#</a></h2>
+<p>The generation of 100k single-dissociative <span class="math notranslate nohighlight">\(\gg{\mu^+\mu^-}\)</span> events at 13 TeV with the <a class="reference internal" href="processes-lpair.html"><span class="std std-doc">LPAIR matrix element</span></a> implementation with the following phase space cuts:</p>
+<ul class="simple">
+<li><p><span class="math notranslate nohighlight">\(\pt(\mu^\pm)&gt;\)</span> 25 GeV, <span class="math notranslate nohighlight">\(\lvert\eta(\mu^\pm)\rvert&lt; \)</span> 2.5</p></li>
+<li><p>1.07 <span class="math notranslate nohighlight">\(&lt; M_X &lt;\)</span> 1000 GeV</p></li>
+</ul>
+<p>can be steered using the following card:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span> <span class="nn">Config.Core</span> <span class="k">as</span> <span class="nn">cepgen</span>
+<span class="kn">from</span> <span class="nn">Config.generator_cfi</span> <span class="kn">import</span> <span class="n">generator</span> <span class="k">as</span> <span class="n">gentmpl</span>
+<span class="kn">from</span> <span class="nn">Config.PDG_cfi</span> <span class="kn">import</span> <span class="n">PDG</span>
+
+<span class="n">process</span> <span class="o">=</span> <span class="n">cepgen</span><span class="o">.</span><span class="n">Module</span><span class="p">(</span><span class="s1">&#39;lpair&#39;</span><span class="p">,</span>
+    <span class="n">processParameters</span> <span class="o">=</span> <span class="n">cepgen</span><span class="o">.</span><span class="n">Parameters</span><span class="p">(</span>
+        <span class="n">mode</span> <span class="o">=</span> <span class="n">cepgen</span><span class="o">.</span><span class="n">ProcessMode</span><span class="o">.</span><span class="n">InelasticElastic</span><span class="p">,</span> <span class="c1"># single-dissociation</span>
+        <span class="n">pair</span> <span class="o">=</span> <span class="n">PDG</span><span class="o">.</span><span class="n">muon</span><span class="p">,</span> <span class="c1"># or, equivalently, 13</span>
+    <span class="p">),</span>
+    <span class="n">inKinematics</span> <span class="o">=</span> <span class="n">cepgen</span><span class="o">.</span><span class="n">Parameters</span><span class="p">(</span>
+        <span class="n">pdgIds</span> <span class="o">=</span> <span class="p">(</span><span class="n">PDG</span><span class="o">.</span><span class="n">proton</span><span class="p">,</span> <span class="n">PDG</span><span class="o">.</span><span class="n">proton</span><span class="p">),</span>
+        <span class="n">pz</span> <span class="o">=</span> <span class="p">(</span><span class="mf">6500.</span><span class="p">,</span> <span class="mf">6500.</span><span class="p">),</span> <span class="c1"># or sqrtS = 13.e3,</span>
+        <span class="n">structureFunctions</span> <span class="o">=</span> <span class="n">cepgen</span><span class="o">.</span><span class="n">StructureFunctions</span><span class="o">.</span><span class="n">suriYennie</span><span class="p">,</span>
+    <span class="p">),</span>
+    <span class="n">outKinematics</span> <span class="o">=</span> <span class="n">cepgen</span><span class="o">.</span><span class="n">Parameters</span><span class="p">(</span>
+        <span class="n">pt</span> <span class="o">=</span> <span class="p">(</span><span class="mf">25.</span><span class="p">,</span> <span class="p">),</span>
+        <span class="n">energy</span> <span class="o">=</span> <span class="p">(</span><span class="mf">0.</span><span class="p">,</span> <span class="p">),</span>
+        <span class="n">eta</span> <span class="o">=</span> <span class="p">(</span><span class="o">-</span><span class="mf">2.5</span><span class="p">,</span> <span class="mf">2.5</span><span class="p">),</span>
+        <span class="n">mx</span> <span class="o">=</span> <span class="p">(</span><span class="mf">1.07</span><span class="p">,</span> <span class="mf">1000.</span><span class="p">),</span>
+    <span class="p">)</span>
+<span class="p">)</span>
+
+<span class="n">generator</span> <span class="o">=</span> <span class="n">gentmpl</span><span class="o">.</span><span class="n">clone</span><span class="p">(</span>
+    <span class="n">numEvents</span> <span class="o">=</span> <span class="mi">100000</span><span class="p">,</span>
+<span class="p">)</span>
+
+<span class="n">output</span> <span class="o">=</span> <span class="n">cepgen</span><span class="o">.</span><span class="n">Sequence</span><span class="p">(</span>
+    <span class="n">cepgen</span><span class="o">.</span><span class="n">Module</span><span class="p">(</span><span class="s1">&#39;lhef&#39;</span><span class="p">,</span> <span class="n">filename</span> <span class="o">=</span> <span class="s1">&#39;lpair-example.lhef&#39;</span><span class="p">),</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+<p>This configuration is equivalent to the <em>LPAIR card</em> shown <a class="reference internal" href="cards-lpair.html#configuration-card-example-lpair"><span class="std std-ref">here</span></a>.</p>
+</section>
+</section>
+
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="zz-bibliography.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">References</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="event.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Event content definition</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#integrator-module-block"><code class="docutils literal notranslate"><span class="pre">integrator</span></code> module block</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#usage">Usage</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#generator-module-block"><code class="docutils literal notranslate"><span class="pre">generator</span></code> module block</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#variable-definition">Variable definition</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#python.Config.generator_cfi.generator"><code class="docutils literal notranslate"><span class="pre">generator</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#members">Members</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#eventsequence-sequence-block"><code class="docutils literal notranslate"><span class="pre">eventSequence</span></code> sequence block</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pdg-block"><code class="docutils literal notranslate"><span class="pre">PDG</span></code> parameters block</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#python.Config.PDG_cfi"><code class="docutils literal notranslate"><span class="pre">python::Config::PDG_cfi</span></code></a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#python.Config.PDG_cfi.registerParticle"><code class="docutils literal notranslate"><span class="pre">registerParticle()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#python.Config.PDG_cfi.PDG"><code class="docutils literal notranslate"><span class="pre">PDG</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#process-module-block"><code class="docutils literal notranslate"><span class="pre">process</span></code> module block</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#process-inkinematics-parameters-block"><code class="docutils literal notranslate"><span class="pre">process.inKinematics</span></code> parameters block</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#process-outkinematics-parameters-block"><code class="docutils literal notranslate"><span class="pre">process.outKinematics</span></code> parameters block</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#process-parameters"><code class="docutils literal notranslate"><span class="pre">process.processParameters</span></code> parameters block</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#python.Config.ProcessMode_cff.ProcessMode"><code class="docutils literal notranslate"><span class="pre">python::Config::ProcessMode_cff::ProcessMode</span></code></a><ul class="nav section-nav flex-column">
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#python.Config.ProcessMode_cff.ProcessMode.ElectronProton"><code class="docutils literal notranslate"><span class="pre">ElectronProton</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#python.Config.ProcessMode_cff.ProcessMode.ElasticElastic"><code class="docutils literal notranslate"><span class="pre">ElasticElastic</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#python.Config.ProcessMode_cff.ProcessMode.ElasticInelastic"><code class="docutils literal notranslate"><span class="pre">ElasticInelastic</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#python.Config.ProcessMode_cff.ProcessMode.InelasticElastic"><code class="docutils literal notranslate"><span class="pre">InelasticElastic</span></code></a></li>
+<li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#python.Config.ProcessMode_cff.ProcessMode.InelasticInelastic"><code class="docutils literal notranslate"><span class="pre">InelasticInelastic</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#output-module-sequence-block"><code class="docutils literal notranslate"><span class="pre">output</span></code> module/sequence block</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#configuration-card-example-python">Configuration card example</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By Laurent Forthomme
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2013-2026, the CepGen Collaboration.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="_static/scripts/bootstrap.js?digest=90905a2f556bf617f1a9"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=90905a2f556bf617f1a9"></script>
+
+<!-- Matomo -->
+<script>
+  var _paq = window._paq = window._paq || [];
+  /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+  _paq.push(['trackPageView']);
+  _paq.push(['enableLinkTracking']);
+  (function() {
+    var u="https://track.laufor.cloud/";
+    _paq.push(['setTrackerUrl', u+'matomo.php']);
+    _paq.push(['setSiteId', '1']);
+    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+    g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+  })();
+</script>
+<!-- End Matomo Code -->
+
+  </body>
+</html>

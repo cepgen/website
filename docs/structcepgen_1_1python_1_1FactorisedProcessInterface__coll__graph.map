@@ -1,0 +1,23 @@
+<map id="FactorisedProcessInterface" name="FactorisedProcessInterface">
+<area shape="rect" id="Node000001" title="Python&#45;side base object of a user&#45;defined factorised process." alt="" coords="5,719,196,748"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1python_1_1FactorisedProcess.html" title="C++ proxy for a factorised process with Python matrix element." alt="" coords="34,622,167,652"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="103,667,103,718,98,718,98,667"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1proc_1_1FactorisedProcess.html" title="Generic parton emission&#45;factorised process." alt="" coords="34,543,167,573"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="94,588,96,621,91,622,89,588"/>
+<area shape="poly" id="edge11_Node000002_Node000003" title=" " alt="" coords="112,588,110,622,105,621,107,588"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1proc_1_1Process.html" title="Class template to define any process to compute using this MC integrator/events generator." alt="" coords="66,464,135,494"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="103,509,103,543,98,543,98,509"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="9,385,192,415"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="103,430,103,464,98,464,98,430"/>
+<area shape="rect" id="Node000006" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="10,235,149,264"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="86,280,101,384,96,385,81,280"/>
+<area shape="rect" id="Node000007" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="55,102,135,132"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="94,147,84,235,78,234,89,147"/>
+<area shape="rect" id="Node000010" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="116,181,256,211"/>
+<area shape="poly" id="edge10_Node000010_Node000007" title=" " alt="" coords="125,140,171,179,168,183,121,144"/>
+<area shape="rect" id="Node000008" href="$classcepgen_1_1ParametersList.html" title=" " alt="" coords="38,5,152,35"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="98,51,98,102,93,102,93,51"/>
+<area shape="rect" id="Node000009" href="$classcepgen_1_1NamedModule.html" title="Base runtime module object." alt="" coords="116,288,258,318"/>
+<area shape="poly" id="edge8_Node000005_Node000009" title=" " alt="" coords="166,331,115,386,111,383,162,328"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="189,226,190,288,184,288,184,227"/>
+</map>

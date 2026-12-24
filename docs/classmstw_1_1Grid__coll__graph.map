@@ -1,0 +1,24 @@
+<map id="Grid" name="Grid">
+<area shape="rect" id="Node000001" title="A MSTW &#160;structure functions grid interpolator." alt="" coords="361,561,409,590"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1strfun_1_1Parameterisation.html" title="Base object for the parameterisation of nucleon structure functions." alt="" coords="242,482,370,511"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="333,521,372,558,368,562,330,524"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="5,385,247,415"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="168,420,281,479,278,484,165,425"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="35,235,174,264"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="112,280,127,384,121,385,106,280"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="81,102,161,132"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="120,147,109,235,104,234,114,147"/>
+<area shape="rect" id="Node000008" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="142,181,281,211"/>
+<area shape="poly" id="edge8_Node000008_Node000005" title=" " alt="" coords="150,140,197,179,193,183,147,144"/>
+<area shape="rect" id="Node000006" href="$classcepgen_1_1ParametersList.html" title=" " alt="" coords="64,5,178,35"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="123,51,123,102,118,102,118,51"/>
+<area shape="rect" id="Node000007" href="$classcepgen_1_1NamedModule.html" title="Base runtime module object." alt="" coords="142,288,284,318"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="192,331,141,386,137,383,188,328"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="214,226,215,288,210,288,209,227"/>
+<area shape="rect" id="Node000009" href="$structcepgen_1_1strfun_1_1Parameterisation_1_1Arguments.html" title=" " alt="" coords="270,385,361,415"/>
+<area shape="poly" id="edge9_Node000002_Node000009" title=" " alt="" coords="315,430,310,482,305,481,310,430"/>
+<area shape="rect" id="Node000010" href="$classcepgen_1_1GridHandler.html" title=" " alt="" coords="394,482,538,511"/>
+<area shape="poly" id="edge10_Node000001_Node000010" title=" " alt="" coords="442,524,401,562,398,558,438,520"/>
+<area shape="rect" id="Node000011" href="$classcepgen_1_1GridHandler.html" title="A generic class for &#160;grid interpolation." alt="" coords="393,385,539,415"/>
+<area shape="poly" id="edge11_Node000010_Node000011" title=" " alt="" coords="469,430,469,481,463,481,463,430"/>
+</map>

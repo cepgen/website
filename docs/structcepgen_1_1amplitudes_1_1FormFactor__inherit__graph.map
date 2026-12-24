@@ -1,0 +1,18 @@
+<map id="FormFactor" name="FormFactor">
+<area shape="rect" id="Node000001" title="Form factor taming the growth of anomalous couplings with the two&#45;photon invariant mass ." alt="" coords="103,367,196,397"/>
+<area shape="rect" id="Node000007" href="$classDipoleFormFactor.html" title="Dipole form factor, as described for &#160;in arXiv:0807.1121." alt="" coords="5,446,139,476"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="126,410,88,448,84,444,122,406"/>
+<area shape="rect" id="Node000008" href="$classSharpFormFactor.html" title=" " alt="" coords="163,446,293,476"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="177,406,216,444,212,448,173,410"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="46,288,253,318"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="152,333,152,367,147,367,147,333"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="58,138,198,168"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="135,183,150,288,145,288,130,184"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="104,5,184,35"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="143,51,132,138,127,137,138,50"/>
+<area shape="rect" id="Node000006" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="165,84,304,114"/>
+<area shape="poly" id="edge6_Node000006_Node000004" title=" " alt="" coords="174,43,220,82,216,86,170,47"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1NamedModule.html" title="Base runtime module object." alt="" coords="165,192,307,221"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="215,235,164,290,160,286,211,231"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="238,130,238,191,233,191,232,130"/>
+</map>

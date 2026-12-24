@@ -1,0 +1,32 @@
+<map id="include/CepGen/Utils/AbortHandler.h" name="include/CepGen/Utils/AbortHandler.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,158,54"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="194,335,257,365"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="65,56,52,78,41,103,29,157,31,180,41,208,69,248,105,281,144,307,181,327,179,332,142,312,102,285,65,251,36,211,25,182,23,157,36,101,47,76,61,53"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="50,102,113,132"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="84,55,84,86,79,86,79,55"/>
+<area shape="rect" id="Node000004" href="$Exception_8h.html" title=" " alt="" coords="137,102,319,132"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="124,52,192,92,189,96,121,57"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="51,180,125,209"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="203,135,129,174,127,170,201,130"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="149,180,230,209"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="223,133,206,167,201,165,219,131"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="254,180,341,209"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="243,130,276,166,272,170,239,134"/>
+<area shape="rect" id="Node000008" href="$Message_8h.html" title=" " alt="" coords="365,180,540,209"/>
+<area shape="poly" id="edge7_Node000004_Node000008" title=" " alt="" coords="271,130,397,172,395,177,269,135"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="232,257,272,287"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="414,212,288,259,286,254,412,207"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="297,257,367,287"/>
+<area shape="poly" id="edge9_Node000008_Node000010" title=" " alt="" coords="431,212,369,251,366,247,428,208"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="392,257,512,287"/>
+<area shape="poly" id="edge10_Node000008_Node000011" title=" " alt="" coords="455,210,455,242,450,242,450,210"/>
+<area shape="rect" id="Node000012" href="$Logger_8h.html" title=" " alt="" coords="536,257,699,287"/>
+<area shape="poly" id="edge11_Node000008_Node000012" title=" " alt="" coords="484,208,574,248,572,253,482,212"/>
+<area shape="poly" id="edge12_Node000012_Node000002" title=" " alt="" coords="544,290,273,342,272,337,543,285"/>
+<area shape="rect" id="Node000013" title=" " alt="" coords="492,335,548,365"/>
+<area shape="poly" id="edge13_Node000012_Node000013" title=" " alt="" coords="601,290,552,327,549,323,598,285"/>
+<area shape="rect" id="Node000014" title=" " alt="" coords="572,335,663,365"/>
+<area shape="poly" id="edge14_Node000012_Node000014" title=" " alt="" coords="620,288,620,319,615,319,615,288"/>
+<area shape="rect" id="Node000015" title=" " alt="" coords="687,335,748,365"/>
+<area shape="poly" id="edge15_Node000012_Node000015" title=" " alt="" coords="638,285,689,323,685,328,635,290"/>
+</map>

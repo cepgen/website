@@ -1,0 +1,12 @@
+<map id="CollinearPartonSampler" name="CollinearPartonSampler">
+<area shape="rect" id="Node000001" title="Sampler for collinear parton fluxes: one variable, the parton virtuality." alt="" coords="34,339,202,369"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1PartonSampler.html" title="Incoming parton kinematics sampler for a single beam." alt="" coords="61,260,175,290"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="121,305,121,339,115,339,115,305"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1SteeredObject.html" title=" " alt="" coords="5,181,231,211"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="121,226,121,260,115,260,115,226"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="73,5,153,35"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="116,51,120,181,115,181,111,51"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="134,84,273,114"/>
+<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="142,43,189,82,185,86,139,47"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="183,127,133,182,129,179,179,124"/>
+</map>

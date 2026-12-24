@@ -1,0 +1,1235 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="./" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Structure functions &#8212; CepGen  documentation</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=90905a2f556bf617f1a9" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=90905a2f556bf617f1a9" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=a746c00c" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=4418a689" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="_static/hacks.css?v=171731b5" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="_static/scripts/fontawesome.js?digest=90905a2f556bf617f1a9"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=90905a2f556bf617f1a9" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=90905a2f556bf617f1a9" />
+
+    <script src="_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="_static/togglebutton.js?v=b8b12719"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>window.MathJax = {"tex": {"inlineMath": [["\\(", "\\)"]], "displayMath": [["\\[", "\\]"]], "processEscapes": true, "macros": {"Pom": "{\\rm I\\!P}", "Reg": "{\\rm I\\!R}", "gg": ["{\\gamma\\gamma\\rightarrow #1}", 1], "ggx": "{\\gg{X}}", "ggll": "{\\gg{\\ell^+\\ell^-}}", "ggff": "{\\gg{f\\bar f}}", "ggww": "{\\gg{W^+W^-}}", "kt": "{k_{\\rm T}}", "pt": "{p_{\\rm T}}", "tot": "{\\rm tot}", "vecqt": "{\\bf q_{\\rm T}}", "xbj": "{x_{\\rm Bj}}"}}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'structure-functions';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="Gap survival factors" href="survival-factors.html" />
+    <link rel="prev" title="Development of new processes" href="processes-devel.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="_static/searchtools.js"></script>
+    <script src="_static/language_data.js"></script>
+    <script src="searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search..."
+         aria-label="Search..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+<header id="pst-header" class="bd-header d-none" aria-hidden="true"></header>
+
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="index.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="_static/small-cepgen-logo.png" class="logo__image only-light" alt="CepGen  documentation - Home"/>
+    <img src="_static/small-cepgen-logo-dark.png" class="logo__image only-dark pst-js-only" alt="CepGen  documentation - Home"/>
+  
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Basics:</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference external" href="https://github.com/cepgen/cepgen/releases">Downloads</a></li>
+<li class="toctree-l1"><a class="reference internal" href="changelog.html">Changelog</a></li>
+<li class="toctree-l1"><a class="reference internal" href="install.html">Installation procedure</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usage.html">General usage</a></li>
+<li class="toctree-l1"><a class="reference internal" href="raw-modules.html">Modules parameters</a></li>
+<li class="toctree-l1"><a class="reference internal" href="zz-bibliography.html">Bibliography</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://cepgen.hepforge.org/docs">Reference</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Configuration:</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="cards-python.html">Python configurations</a></li>
+<li class="toctree-l1"><a class="reference internal" href="event.html">Event content definition</a></li>
+<li class="toctree-l1"><a class="reference internal" href="event-modifiers.html">Event modification algorithms</a></li>
+<li class="toctree-l1"><a class="reference internal" href="output-formats.html">Output formats</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Processes:</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="processes.html">General concepts</a></li>
+<li class="toctree-l1"><a class="reference internal" href="processes-lpair.html">LPAIR</a></li>
+<li class="toctree-l1"><a class="reference internal" href="processes-factorised.html">Factorised processes: formalism</a></li>
+<li class="toctree-l1"><a class="reference internal" href="processes-central.html">Factorised processes: catalogue</a></li>
+<li class="toctree-l1"><a class="reference internal" href="processes-comparisons.html">Validation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="processes-devel.html">Development of new processes</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Advanced usage:</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">Structure functions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="survival-factors.html">Gap survival factors</a></li>
+<li class="toctree-l1"><a class="reference internal" href="helicity-amplitudes.html">Helicity amplitudes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="integrators.html">Monte Carlo numerical integrators</a></li>
+<li class="toctree-l1"><a class="reference internal" href="random-generators.html">Random number generators</a></li>
+<li class="toctree-l1"><a class="reference internal" href="processes-madgraph.html">MG5_aMC@NLO interface</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cards-lpair.html">LPAIR-like steering cards</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+<a href="https://github.com/cepgen/cepgen" target="_blank"
+   class="btn btn-sm btn-source-repository-button"
+   title="Source repository"
+   data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+
+</a>
+
+
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+  </ul>
+</div>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Structure functions</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen6strfun16ParameterisationE"><code class="docutils literal notranslate"><span class="pre">cepgen::strfun::Parameterisation</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#hybrid-models">Hybrid models</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#luxlike">LUX-like</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#shamov">Shamov</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#kulaginbarinov">Kulagin-Barinov</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#bodekkangxu">Bodek-Kang-Xu</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#continuum-models">Continuum models</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#suriyennie">Suri-Yennie</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#szczurekuleshchenko">Szczurek-Uleshchenko</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#bdh">Block-Durand-Ha</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#allm-parameterisation">ALLM parameterisation</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#resonance-models">Resonance models</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#fiorebrasse">Fiore-Brasse</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#christybosted">Christy-Bosted</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#clas">CLAS</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#perturbative-models">Perturbative models</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#mstw-grid">MSTW grid</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N4mstw4GridE"><code class="docutils literal notranslate"><span class="pre">mstw::Grid</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#external-interfaces">External interfaces</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen6strfun24PartonicParameterisationE"><code class="docutils literal notranslate"><span class="pre">cepgen::strfun::PartonicParameterisation</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#lhapdf-interface">LHAPDF interface</a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#apfel-interface">APFEL++ interface</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section id="strfun">
+<span id="structure-functions"></span><h1>Structure functions<a class="headerlink" href="#strfun" title="Link to this heading">#</a></h1>
+<p>This documentation page lists all <span class="math notranslate nohighlight">\(F_{2/L}(\xbj,Q^2)\)</span> nucleon structure functions types modelled and embedded in the CepGen library.
+These modellings are intensively used in the photon fluxes computation, and each of these are tuned for a specific kinematics range.</p>
+<p>All parameterisations derive from the following base class:</p>
+<dl class="cpp class">
+<dt class="sig sig-object cpp" id="_CPPv4N6cepgen6strfun16ParameterisationE">
+<span id="_CPPv3N6cepgen6strfun16ParameterisationE"></span><span id="_CPPv2N6cepgen6strfun16ParameterisationE"></span><span id="cepgen::strfun::Parameterisation"></span><span class="target" id="classcepgen_1_1strfun_1_1Parameterisation"></span><span class="k"><span class="pre">class</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">Parameterisation</span></span></span><span class="w"> </span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="k"><span class="pre">public</span></span><span class="w"> </span><span class="n"><span class="pre">NamedModule</span></span><span class="p"><span class="pre">&lt;</span></span><a class="reference internal" href="#_CPPv4N6cepgen6strfun16ParameterisationE" title="cepgen::strfun::Parameterisation"><span class="n"><span class="pre">Parameterisation</span></span></a><span class="p"><span class="pre">&gt;</span></span><a class="headerlink" href="#_CPPv4N6cepgen6strfun16ParameterisationE" title="Link to this definition">#</a><br /></dt>
+<dd><p>Subclassed by EvolutionStructureFunctions, EvolutionStructureFunctions, StructureFunctions, ALLM, BlockDurandHa, BodekKangXu, CLAS, CapellaEtAl, ChristyBosted, DonnachieLandshoff, FioreBrasse, KulaginBarinov, <a class="reference internal" href="#classcepgen_1_1strfun_1_1PartonicParameterisation"><span class="std std-ref">PartonicParameterisation</span></a>, Schaefer, Shamov, SuriYennie, SzczurekUleshchenko, <a class="reference internal" href="#classmstw_1_1Grid"><span class="std std-ref">Grid</span></a></p>
+</dd></dl>
+
+<p>Detailed description</p>
+<div class="toggle docutils container">
+<dl class="cpp class">
+<dt class="sig sig-object cpp">
+<span class="k"><span class="pre">class</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">Parameterisation</span></span></span><span class="w"> </span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="k"><span class="pre">public</span></span><span class="w"> </span><span class="n"><span class="pre">NamedModule</span></span><span class="p"><span class="pre">&lt;</span></span><a class="reference internal" href="#_CPPv4N6cepgen6strfun16ParameterisationE" title="cepgen::strfun::Parameterisation"><span class="n"><span class="pre">Parameterisation</span></span></a><span class="p"><span class="pre">&gt;</span></span><br /></dt>
+<dd><p>Base object for the parameterisation of nucleon structure functions. </p>
+<p>Subclassed by EvolutionStructureFunctions, EvolutionStructureFunctions, StructureFunctions, ALLM, BlockDurandHa, BodekKangXu, CLAS, CapellaEtAl, ChristyBosted, DonnachieLandshoff, FioreBrasse, KulaginBarinov, <a class="reference internal" href="#classcepgen_1_1strfun_1_1PartonicParameterisation"><span class="std std-ref">PartonicParameterisation</span></a>, Schaefer, Shamov, SuriYennie, SzczurekUleshchenko, <a class="reference internal" href="#classmstw_1_1Grid"><span class="std std-ref">Grid</span></a></p>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-functions">Public Functions</p>
+<dl class="cpp function">
+<dt class="sig sig-object cpp">
+<span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="k"><span class="pre">virtual</span></span><span class="w"> </span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">singleThreaded</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="k"><span class="pre">override</span></span><br /></dt>
+<dd><p>Is module intended for one single thread at a time? </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp">
+<span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="k"><span class="pre">virtual</span></span><span class="w"> </span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">hasW1W2</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><br /></dt>
+<dd><p>provides modelling for W_1/W_2? Longitudinal/transverse cross section ratio parameterisation used to compute <span class="math notranslate nohighlight">\(F_{1/L}\)</span></p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp">
+<a class="reference internal" href="#_CPPv4N6cepgen6strfun16ParameterisationE" title="cepgen::strfun::Parameterisation"><span class="n"><span class="pre">Parameterisation</span></span></a><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="sig-name descname"><span class="k"><span class="pre">operator</span></span><span class="o"><span class="pre">()</span></span></span><span class="sig-paren">(</span><span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">xbj</span></span>, <span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">q2</span></span><span class="sig-paren">)</span><br /></dt>
+<dd><p>Compute all relevant structure functions for a given <span class="math notranslate nohighlight">\((x_{\rm Bj},Q^2)\)</span> couple. </p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>xbj</strong> – <strong>[in]</strong> Bjorken’s x variable </p></li>
+<li><p><strong>q2</strong> – <strong>[in]</strong> Squared 4-momentum transfer (in GeV^2) </p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp">
+<span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">F2</span></span></span><span class="sig-paren">(</span><span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">xbj</span></span>, <span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">q2</span></span><span class="sig-paren">)</span><br /></dt>
+<dd><p>Transverse structure function. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp">
+<span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">FL</span></span></span><span class="sig-paren">(</span><span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">xbj</span></span>, <span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">q2</span></span><span class="sig-paren">)</span><br /></dt>
+<dd><p>Longitudinal structure function. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp">
+<span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">FT</span></span></span><span class="sig-paren">(</span><span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">xbj</span></span>, <span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">q2</span></span><span class="sig-paren">)</span><br /></dt>
+<dd><p>Transverse structure function. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp">
+<span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">W1</span></span></span><span class="sig-paren">(</span><span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">xbj</span></span>, <span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">q2</span></span><span class="sig-paren">)</span><br /></dt>
+<dd><p>Longitudinal form factor. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp">
+<span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">FE</span></span></span><span class="sig-paren">(</span><span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">xbj</span></span>, <span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">q2</span></span><span class="sig-paren">)</span><br /></dt>
+<dd><p>Electric proton form factor. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp">
+<span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">FM</span></span></span><span class="sig-paren">(</span><span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">xbj</span></span>, <span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">q2</span></span><span class="sig-paren">)</span><br /></dt>
+<dd><p>Magnetic proton form factor. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp">
+<span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">F1</span></span></span><span class="sig-paren">(</span><span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">xbj</span></span>, <span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">q2</span></span><span class="sig-paren">)</span><br /></dt>
+<dd><p><span class="math notranslate nohighlight">\(F_1\)</span> structure function </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp">
+<span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="sig-name descname"><span class="n"><span class="pre">name</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><br /></dt>
+<dd><p>Module unique indexing name. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp">
+<span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="k"><span class="pre">operator</span></span><span class="o"><span class="pre">==</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">SteeredObject</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">oth</span></span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><br /></dt>
+<dd><p>Equality operator. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp">
+<span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="k"><span class="pre">operator</span></span><span class="o"><span class="pre">!=</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">SteeredObject</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">oth</span></span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><br /></dt>
+<dd><p>Inequality operator. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp">
+<span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="k"><span class="pre">virtual</span></span><span class="w"> </span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">ParametersList</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="sig-name descname"><span class="n"><span class="pre">parameters</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="k"><span class="pre">override</span></span><br /></dt>
+<dd><p>Module user-defined parameters. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp">
+<span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="k"><span class="pre">virtual</span></span><span class="w"> </span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">setParameters</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">ParametersList</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">params</span></span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">override</span></span><br /></dt>
+<dd><p>Set module parameters. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp">
+<span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">setDescribedParameters</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">ParametersList</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">params_orig</span></span><span class="sig-paren">)</span><br /></dt>
+<dd><p>Set (documented) module parameters. </p>
+</dd></dl>
+
+</div>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-static-functions">Public Static Functions</p>
+<dl class="cpp function">
+<dt class="sig sig-object cpp">
+<span class="k"><span class="pre">static</span></span><span class="w"> </span><span class="n"><span class="pre">ParametersDescription</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">description</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><br /></dt>
+<dd><p>Generic description for the structure functions. </p>
+</dd></dl>
+
+</div>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-friends">Friends</p>
+<dl class="cpp function">
+<dt class="sig sig-object cpp">
+<span class="k"><span class="pre">friend</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">ostream</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="sig-name descname"><span class="k"><span class="pre">operator</span></span><span class="o"><span class="pre">&lt;&lt;</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">ostream</span></span><span class="p"><span class="pre">&amp;</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv4N6cepgen6strfun16ParameterisationE" title="cepgen::strfun::Parameterisation"><span class="n"><span class="pre">Parameterisation</span></span></a><span class="p"><span class="pre">&amp;</span></span><span class="sig-paren">)</span><br /></dt>
+<dd><p>Human-readable dump of the SF parameterisation at this (xBj,Q^2) value. </p>
+</dd></dl>
+
+</div>
+<dl class="cpp struct">
+<dt class="sig sig-object cpp">
+<span class="k"><span class="pre">struct</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">Arguments</span></span></span><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp struct">
+<dt class="sig sig-object cpp">
+<span class="k"><span class="pre">struct</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">Values</span></span></span><br /></dt>
+<dd><div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-members">Public Members</p>
+<dl class="cpp var">
+<dt class="sig sig-object cpp">
+<span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">f2</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="m"><span class="pre">0.</span></span><span class="p"><span class="pre">}</span></span><br /></dt>
+<dd><p>Last computed transverse structure function value. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp">
+<span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">fl</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="m"><span class="pre">0.</span></span><span class="p"><span class="pre">}</span></span><br /></dt>
+<dd><p>Last computed longitudinal structure function value. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp">
+<span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">w1</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="m"><span class="pre">0.</span></span><span class="p"><span class="pre">}</span></span><br /></dt>
+<dd><p>Longitudinal form factor. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp">
+<span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">fe</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="m"><span class="pre">0.</span></span><span class="p"><span class="pre">}</span></span><br /></dt>
+<dd><p>Electric proton form factor. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp">
+<span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">fm</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="m"><span class="pre">0.</span></span><span class="p"><span class="pre">}</span></span><br /></dt>
+<dd><p>Magnetic proton form factor. </p>
+</dd></dl>
+
+</div>
+</dd></dl>
+
+</dd></dl>
+
+</div>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>All of these may be used and linked against any external code.</p>
+</div>
+<p>The parameterisation types handled in CepGen are listed in the <code class="code docutils literal notranslate"><span class="pre">cepgen::StructureFunctionsFactory</span></code>.
+They may also be listed, and evaluated, from Python through the <code class="docutils literal notranslate"><span class="pre">StructureFunctions</span></code> builder of the <a class="reference internal" href="usage.html#pycepgen"><span class="std std-ref"><code class="docutils literal notranslate"><span class="pre">pycepgen</span></code> module</span></a>.</p>
+<p>Below, a semi-detailed review of a subset of the modellings handled in CepGen is presented.</p>
+<p>Whenever not specified explicitely in the modelling, the <span class="math notranslate nohighlight">\(F_L\)</span> structure function can be computed from the <span class="math notranslate nohighlight">\(R\)</span> modelling-dependent relation:</p>
+<div class="math notranslate nohighlight">
+\[F_L(\xbj,Q^2) = \left(1+\frac{4m_p^2\xbj^2}{Q^2}\right)\frac{R}{1+R}F_2(\xbj,Q^2).\]</div>
+<p>Where this <span class="math notranslate nohighlight">\(R\)</span> ratio can be evaluated for any <span class="math notranslate nohighlight">\((\xbj,Q^2)\)</span> range of interest <span class="bibtex-citation" id="id1">[<a class="reference internal" href="zz-bibliography.html#id33" title="K. Abe and others. Measurements of \(R=\sigma _L/\sigma _T\) for \(0.03 &lt; x &lt; 0.1\) and fit to world data. Phys. Lett., B452:194-200, 1999. arXiv:hep-ex/9808028, doi:10.1016/S0370-2693(99)00244-0.">A+99</a>, <a class="reference internal" href="zz-bibliography.html#id34" title="J. Beringer and others. Review of Particle Physics (RPP). Phys. Rev., D86:010001, 2012. doi:10.1103/PhysRevD.86.010001.">B+12</a>, <a class="reference internal" href="zz-bibliography.html#id35" title="A. Sibirtsev and P. G. Blunden. \(Q^2\) evolution of the electric and magnetic polarizabilities of the proton. Phys. Rev., C88(6):065202, 2013. arXiv:1311.6482, doi:10.1103/PhysRevC.88.065202.">SB13</a>, <a class="reference internal" href="zz-bibliography.html#id36" title="L. W. Whitlow, Stephen Rock, A. Bodek, E. M. Riordan, and S. Dasu. A Precise extraction of \(R = \sigma _L/\sigma _T\) from a global analysis of the SLAC deep inelastic \(e p\) and \(e d\) scattering cross-sections. Phys. Lett., B250:193-198, 1990. doi:10.1016/0370-2693(90)91176-C.">WRB+90</a>]</span>.</p>
+<section id="hybrid-models">
+<h2>Hybrid models<a class="headerlink" href="#hybrid-models" title="Link to this heading">#</a></h2>
+<p>As the name suggests, this class of model combines multiple extrapolation models valid in multiple kinematic ranges into a set of uniform, continuous structure functions.</p>
+<section id="luxlike">
+<span id="lux-like"></span><h3>LUX-like<a class="headerlink" href="#luxlike" title="Link to this heading">#</a></h3>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<ul class="simple">
+<li><p>Legacy code: <code class="docutils literal notranslate"><span class="pre">301</span></code></p></li>
+<li><p>Structure functions modelled: <span class="math notranslate nohighlight">\(F_2\)</span></p></li>
+<li><p>Implementation: <a class="reference external" href="/docs/classcepgen_1_1strfun_1_1Schaefer.html">cepgen::strfun::Schaefer</a></p></li>
+<li><p><a class="reference internal" href="raw-modules.html#strfunLUXLike"><span class="std std-ref">Module parameters</span></a></p></li>
+</ul>
+</div>
+<p>This model covers a wide part of the <span class="math notranslate nohighlight">\((x_{\rm{Bj}}, Q^2)\)</span> phase space through a <span class="math notranslate nohighlight">\(F_2\)</span> mapping of the three main kinematic regions and a smooth transition between these:</p>
+<ul class="simple">
+<li><p>the resonances part, covering the low-<span class="math notranslate nohighlight">\(w\)</span>, high-<span class="math notranslate nohighlight">\(x_{\rm{Bj}}\)</span> kinematics cases, and often expressed as a more or less complex fit of resonances data from fixed-target experiments ;</p></li>
+<li><p>the high-<span class="math notranslate nohighlight">\(Q^2\)</span> perturbative region, expressed from parton distribution functions (see below),</p></li>
+<li><p>the intermediate, continuum region.</p></li>
+</ul>
+<p>By default, the standard LUX-like implementation in CepGen uses the following three parameterisations:</p>
+<ul class="simple">
+<li><p>Christy-Bosted, for the resonances region,</p></li>
+<li><p>a MSTW fit of the perturbative regime experimental data,</p></li>
+<li><p>the GD11p flavour of the ALLM continuum structure functions.</p></li>
+</ul>
+<a class="reference internal image-reference" href="_images/luxlike_f2.png"><img alt="_images/luxlike_f2.png" src="_images/luxlike_f2.png" style="width: 48%;" />
+</a>
+<a class="reference internal image-reference" href="_images/luxlike_fl.png"><img alt="_images/luxlike_fl.png" src="_images/luxlike_fl.png" style="width: 48%;" />
+</a>
+</section>
+<section id="shamov">
+<span id="id2"></span><h3>Shamov<a class="headerlink" href="#shamov" title="Link to this heading">#</a></h3>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<ul class="simple">
+<li><p>Legacy code: <code class="docutils literal notranslate"><span class="pre">302</span></code></p></li>
+<li><p>Structure functions modelled: <span class="math notranslate nohighlight">\(W_1\)</span>, <span class="math notranslate nohighlight">\(W_2\)</span>, <span class="math notranslate nohighlight">\(F_2\)</span></p></li>
+<li><p>Implementation: <a class="reference external" href="/docs/classcepgen_1_1strfun_1_1Shamov.html">cepgen::strfun::Shamov</a></p></li>
+<li><p><a class="reference internal" href="raw-modules.html#strfunShamov"><span class="std std-ref">Module parameters</span></a></p></li>
+</ul>
+</div>
+<p>This model is designed for soft, low-<span class="math notranslate nohighlight">\(Q^2\)</span> regimes under a broad range of <span class="math notranslate nohighlight">\(x_{\rm Bj}\)</span>. Several operation modes are proposed, steered by the <code class="docutils literal notranslate"><span class="pre">mode</span></code> parameter:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">SuriYennie</span></code>, the standard, Suri and Yennie continuum (see below) ;</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">RealRes</span></code>, using a linear grid interpolation of the real photon cross section for <span class="math notranslate nohighlight">\(Q^2\to 0\)</span> with resonances dependance as for <span class="math notranslate nohighlight">\(\Delta(1232)\)</span> ;</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">RealResAndNonRes</span></code>, like the earlier, and using the Suri and Yennie non-resonant contribution ;</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">RealAndSuriYennieNonRes</span></code>, using the Suri and Yennie non-resonant contribution ;</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">RealAndFitNonRes</span></code>, like the <code class="docutils literal notranslate"><span class="pre">RealResAndNonRes</span></code>, but using a fit for the non-resonant contributions.</p></li>
+</ul>
+<a class="reference internal image-reference" href="_images/shamov_f2.png"><img alt="_images/shamov_f2.png" src="_images/shamov_f2.png" style="width: 48%;" />
+</a>
+</section>
+<section id="kulaginbarinov">
+<span id="kulagin-barinov"></span><h3>Kulagin-Barinov<a class="headerlink" href="#kulaginbarinov" title="Link to this heading">#</a></h3>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<ul class="simple">
+<li><p>Legacy code: <code class="docutils literal notranslate"><span class="pre">303</span></code></p></li>
+<li><p>Structure functions modelled: <span class="math notranslate nohighlight">\(F_2\)</span>, <span class="math notranslate nohighlight">\(F_L\)</span></p></li>
+<li><p>Reference: <span class="bibtex-citation" id="id3">[<a class="reference internal" href="zz-bibliography.html#id28" title="S. A. Kulagin and V. V. Barinov. Hybrid model of proton structure functions. Phys. Rev. C, 105:045204, 2022. arXiv:2103.00158, doi:10.1103/PhysRevC.105.045204.">KB22</a>]</span></p></li>
+<li><p>Implementation: <a class="reference external" href="/docs/classcepgen_1_1strfun_1_1KulaginBarinov.html">cepgen::strfun::KulaginBarinov</a></p></li>
+<li><p><a class="reference internal" href="raw-modules.html#strfunKulaginBarinov"><span class="std std-ref">Module parameters</span></a></p></li>
+</ul>
+</div>
+<p>Resonances are modelled through Breit-Wigner contributions from five states. For the DIS part, a higher twist correction is available from a global QCD fit.</p>
+<a class="reference internal image-reference" href="_images/kulaginbarinov_f2.png"><img alt="_images/kulaginbarinov_f2.png" src="_images/kulaginbarinov_f2.png" style="width: 48%;" />
+</a>
+<a class="reference internal image-reference" href="_images/kulaginbarinov_fl.png"><img alt="_images/kulaginbarinov_fl.png" src="_images/kulaginbarinov_fl.png" style="width: 48%;" />
+</a>
+</section>
+<section id="bodekkangxu">
+<span id="bodek-kang-xu"></span><h3>Bodek-Kang-Xu<a class="headerlink" href="#bodekkangxu" title="Link to this heading">#</a></h3>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<ul class="simple">
+<li><p>Legacy code: <code class="docutils literal notranslate"><span class="pre">304</span></code></p></li>
+<li><p>Structure functions modelled: <span class="math notranslate nohighlight">\(F_1\)</span>, <span class="math notranslate nohighlight">\(F_2\)</span></p></li>
+<li><p>Reference: <span class="bibtex-citation" id="id4">[<a class="reference internal" href="zz-bibliography.html#id22" title="Arie Bodek, Un Ki Yang, and Yang Xu. Inelastic axial and vector structure functions for lepton-nucleon scattering 2021 Update. 8 2021. arXiv:2108.09240.">BYX21</a>]</span></p></li>
+<li><p>Implementation: <a class="reference external" href="/docs/classcepgen_1_1strfun_1_1BodekKangXu.html">cepgen::strfun::BodekKangXu</a></p></li>
+<li><p><a class="reference internal" href="raw-modules.html#strfunBodekKangXu"><span class="std std-ref">Module parameters</span></a></p></li>
+</ul>
+</div>
+<a class="reference internal image-reference" href="_images/bodek_f2.png"><img alt="_images/bodek_f2.png" src="_images/bodek_f2.png" style="width: 48%;" />
+</a>
+<a class="reference internal image-reference" href="_images/bodek_fl.png"><img alt="_images/bodek_fl.png" src="_images/bodek_fl.png" style="width: 48%;" />
+</a>
+</section>
+</section>
+<section id="continuum-models">
+<h2>Continuum models<a class="headerlink" href="#continuum-models" title="Link to this heading">#</a></h2>
+<section id="suriyennie">
+<span id="suri-yennie"></span><h3>Suri-Yennie<a class="headerlink" href="#suriyennie" title="Link to this heading">#</a></h3>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<ul class="simple">
+<li><p>Legacy code: <code class="docutils literal notranslate"><span class="pre">11</span></code> (and <code class="docutils literal notranslate"><span class="pre">14</span></code> for the alternative parameterisation)</p></li>
+<li><p>Structure functions modelled: <span class="math notranslate nohighlight">\(F_E\)</span>, <span class="math notranslate nohighlight">\(F_M\)</span></p></li>
+<li><p>Reference: <span class="bibtex-citation" id="id5">[<a class="reference internal" href="zz-bibliography.html#id31" title="Ashok Suri and Donald R. Yennie. The space-time phenomenology of photon absorption and inelastic electron scattering. Annals Phys., 72:243, 1972. doi:10.1016/0003-4916(72)90242-4.">SY72</a>]</span></p></li>
+<li><p>Implementations: <a class="reference external" href="/docs/classcepgen_1_1strfun_1_1SuriYennie.html">cepgen::strfun::SuriYennie</a> and <a class="reference external" href="/docs/structcepgen_1_1strfun_1_1SuriYennieAlt.html">cepgen::strfun::SuriYennieAlt</a></p></li>
+<li><p>Module parameters: <a class="reference internal" href="raw-modules.html#strfunSuriYennie"><span class="std std-ref">main</span></a> and <a class="reference internal" href="raw-modules.html#strfunSuriYennieAlt"><span class="std std-ref">alternative</span></a> parameterisations</p></li>
+</ul>
+</div>
+<p>This set was used as a standard option in the LPAIR event generator.
+It provides a reasonable description of SLAC data in the resonance and continuum regions.</p>
+<a class="reference internal image-reference" href="_images/suriyennie_f2.png"><img alt="_images/suriyennie_f2.png" src="_images/suriyennie_f2.png" style="width: 48%;" />
+</a>
+<a class="reference internal image-reference" href="_images/suriyennie_fl.png"><img alt="_images/suriyennie_fl.png" src="_images/suriyennie_fl.png" style="width: 48%;" />
+</a>
+</section>
+<section id="szczurekuleshchenko">
+<span id="szczurek-uleshchenko"></span><h3>Szczurek-Uleshchenko<a class="headerlink" href="#szczurekuleshchenko" title="Link to this heading">#</a></h3>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<ul class="simple">
+<li><p>Legacy code: <code class="docutils literal notranslate"><span class="pre">12</span></code></p></li>
+<li><p>Structure function modelled: <span class="math notranslate nohighlight">\(F_2\)</span></p></li>
+<li><p>Reference: <span class="bibtex-citation" id="id6">[<a class="reference internal" href="zz-bibliography.html#id32" title="A. Szczurek and V. Uleshchenko. On the range of validity of the QCD improved parton model. Phys. Lett., B475:120-126, 2000. arXiv:hep-ph/9911467, doi:10.1016/S0370-2693(00)00066-6.">SU00</a>]</span></p></li>
+<li><p>Implementation: <a class="reference external" href="/docs/classcepgen_1_1strfun_1_1SzczurekUleshchenko.html">cepgen::strfun::SzczurekUleshchenko</a>, relying on the GRV Fortran interpolation subroutine</p></li>
+<li><p><a class="reference internal" href="raw-modules.html#strfunSzczurekUleshchenko"><span class="std std-ref">Module parameters</span></a></p></li>
+</ul>
+</div>
+<p>This set puts an emphasis on the low-to-intermediate <span class="math notranslate nohighlight">\(Q^2\)</span> region and includes a smooth continuation to low-<span class="math notranslate nohighlight">\(Q^2\)</span>.</p>
+</section>
+<section id="bdh">
+<span id="block-durand-ha"></span><h3>Block-Durand-Ha<a class="headerlink" href="#bdh" title="Link to this heading">#</a></h3>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<ul class="simple">
+<li><p>Legacy code: <code class="docutils literal notranslate"><span class="pre">13</span></code></p></li>
+<li><p>Structure function modelled: <span class="math notranslate nohighlight">\(F_2\)</span></p></li>
+<li><p>Reference: <span class="bibtex-citation" id="id7">[<a class="reference internal" href="zz-bibliography.html#id21" title="Martin M. Block, Loyal Durand, and Phuoc Ha. Connection of the virtual \(\gamma ^*p\) cross section of ep deep inelastic scattering to real \(\gamma p\) scattering, and the implications for \(\nu N\) and \(ep\) total cross sections. Phys. Rev., D89(9):094027, 2014. arXiv:1404.4530, doi:10.1103/PhysRevD.89.094027.">BDH14</a>]</span></p></li>
+<li><p>Implementation: <a class="reference external" href="/docs/classcepgen_1_1strfun_1_1BlockDurandHa.html">cepgen::strfun::BlockDurandHa</a></p></li>
+<li><p><a class="reference internal" href="raw-modules.html#strfunBlockDurandHa"><span class="std std-ref">Module parameters</span></a></p></li>
+</ul>
+</div>
+</section>
+<section id="allm-parameterisation">
+<h3>ALLM parameterisation<a class="headerlink" href="#allm-parameterisation" title="Link to this heading">#</a></h3>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<ul>
+<li><p>Structure function modelled: <span class="math notranslate nohighlight">\(F_2\)</span></p></li>
+<li><p>References:</p>
+<blockquote>
+<div><p>A full reference of this parameterisation by <em>Abramowicz et al.</em> can be found in <span class="bibtex-citation" id="id8">[<a class="reference internal" href="zz-bibliography.html#id17" title="H. Abramowicz, E. M. Levin, A. Levy, and U. Maor. A Parametrization of \(\sigma _T(\gamma ^\ast p)\) above the resonance region \(Q^2 \gtrsim 0\). Phys. Lett. B, 269:465-476, 1991. doi:10.1016/0370-2693(91)90202-2.">ALLM91</a>]</span> (<code class="docutils literal notranslate"><span class="pre">ALLM91</span></code>) and <span class="bibtex-citation" id="id9">[<a class="reference internal" href="zz-bibliography.html#id18" title="H. Abramowicz and A. Levy. The ALLM parameterization of \(\sigma _\tot (\gamma ^* p)\): An Update. 1997. arXiv:hep-ph/9712415.">AL97</a>]</span> (<code class="docutils literal notranslate"><span class="pre">ALLM97</span></code>).
+The HERMES Collaboration refits of this modelling, labelled <code class="docutils literal notranslate"><span class="pre">GD07p</span></code> and <code class="docutils literal notranslate"><span class="pre">GD11p</span></code> may be found in <span class="bibtex-citation" id="id10">[<a class="reference internal" href="zz-bibliography.html#id19" title="A. Airapetian and others. Inclusive Measurements of Inelastic Electron and Positron Scattering from Unpolarized Hydrogen and Deuterium Targets. JHEP, 05:126, 2011. arXiv:1103.5704, doi:10.1007/JHEP05(2011)126.">A+11</a>]</span>.</p>
+</div></blockquote>
+</li>
+<li><p>Parameterisations:</p>
+<ul class="simple">
+<li><p>ALLM91</p>
+<ul>
+<li><p>Legacy code: <code class="docutils literal notranslate"><span class="pre">201</span></code></p></li>
+<li><p>Implementation: <a class="reference external" href="/docs/structcepgen_1_1strfun_1_1ALLM91.html">cepgen::strfun::ALLM91</a></p></li>
+<li><p><a class="reference internal" href="raw-modules.html#strfunALLM91"><span class="std std-ref">Module parameters</span></a></p></li>
+</ul>
+</li>
+<li><p>ALLM97</p>
+<ul>
+<li><p>Legacy code: <code class="docutils literal notranslate"><span class="pre">202</span></code></p></li>
+<li><p>Implementation: <a class="reference external" href="/docs/structcepgen_1_1strfun_1_1ALLM97.html">cepgen::strfun::ALLM97</a></p></li>
+<li><p><a class="reference internal" href="raw-modules.html#strfunALLM97"><span class="std std-ref">Module parameters</span></a></p></li>
+</ul>
+</li>
+<li><p>GD07p</p>
+<ul>
+<li><p>Legacy code: <code class="docutils literal notranslate"><span class="pre">203</span></code></p></li>
+<li><p>Implementation: <a class="reference external" href="/docs/structcepgen_1_1strfun_1_1GD07p.html">cepgen::strfun::GD07p</a></p></li>
+<li><p><a class="reference internal" href="raw-modules.html#strfunGD07p"><span class="std std-ref">Module parameters</span></a></p></li>
+</ul>
+</li>
+<li><p>GD11p</p>
+<ul>
+<li><p>Legacy code: <code class="docutils literal notranslate"><span class="pre">204</span></code></p></li>
+<li><p>Implementation: <a class="reference external" href="/docs/structcepgen_1_1strfun_1_1GD11p.html">cepgen::strfun::GD11p</a></p></li>
+<li><p><a class="reference internal" href="raw-modules.html#strfunGD11p"><span class="std std-ref">Module parameters</span></a></p></li>
+</ul>
+</li>
+<li><p>HHTALLM</p>
+<ul>
+<li><p>Legacy code: <code class="docutils literal notranslate"><span class="pre">206</span></code></p></li>
+<li><p>Implementation: <a class="reference external" href="/docs/structcepgen_1_1strfun_1_1HHTALLM.html">cepgen::strfun::HHTALLM</a></p></li>
+<li><p><a class="reference internal" href="raw-modules.html#strfunhtALLM"><span class="std std-ref">Module parameters</span></a></p></li>
+</ul>
+</li>
+<li><p>HHTALLMFT</p>
+<ul>
+<li><p>Legacy code: <code class="docutils literal notranslate"><span class="pre">207</span></code></p></li>
+<li><p>Implementation: <a class="reference external" href="/docs/structcepgen_1_1strfun_1_1HHTALLMFT.html">cepgen::strfun::HHTALLMFT</a></p></li>
+<li><p><a class="reference internal" href="raw-modules.html#strfunhtALLMft"><span class="std std-ref">Module parameters</span></a></p></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</div>
+<p>In this continuum region modelling the <span class="math notranslate nohighlight">\(F_2\)</span> proton structure function is parameterised as:</p>
+<div class="math notranslate nohighlight">
+\[F_2(\xbj,Q^2) = \frac{Q^2}{Q^2+m_0^2}\left[F_2^{\Pom}(\xbj,Q^2)+F_2^{\Reg}(\xbj,Q^2)\right],\]</div>
+<p>with <span class="math notranslate nohighlight">\(m_0\)</span> the effective photon mass. The pomeron/reggeon exchanges terms are parameterised as:</p>
+<div class="math notranslate nohighlight">
+\[F_2^{\Pom,\Reg}(\xbj,Q^2) = c^{\Pom,\Reg}(t) x _ {\Pom,\Reg}^{a^{\Pom,\Reg}(t)} (1-\xbj)^{b^{\Pom,\Reg}(t)},\]</div>
+<p>with the slowly-varying function <span class="math notranslate nohighlight">\(t = t(Q^2)\)</span> defined as:</p>
+<div class="math notranslate nohighlight">
+\[t(Q^2) = \ln\left(\ln\frac{Q^2+Q_0^2}{\Lambda^2}\right)-\ln\left(\ln\frac{Q_0^2}{\Lambda^2}\right),\]</div>
+<p>and the modified Bjorken-<span class="math notranslate nohighlight">\(x\)</span> functions:</p>
+<div class="math notranslate nohighlight">
+\[x _ {\Pom,\Reg} = \left(1+\frac{w^2-m_p^2}{Q^2+m _ {\Pom,\Reg}}\right)^{-1}.\]</div>
+<p>The six functionals <span class="math notranslate nohighlight">\(a^{\Pom,\Reg}(t), b^{\Pom,\Reg}(t), c^{\Pom,\Reg}(t)\)</span> are parameterised as:</p>
+<div class="math notranslate nohighlight">
+\[\begin{split}a^{\Pom}(t) = a^{\Pom}_1+(a^{\Pom}_1-a^{\Pom}_2)\left[\frac{1}{1+t^{a^{\Pom}_3}}-1\right],\\
+b^{\Pom}(t) = b^{\Pom}_1 + b^{\Pom}_2 t^{b^{\Pom}_3},\\
+c^{\Pom}(t) = c^{\Pom}_1+(c^{\Pom}_1-c^{\Pom}_2)\left[\frac{1}{1+t^{c^{\Pom}_3}}-1\right]\end{split}\]</div>
+<p>for the pomeron part, and</p>
+<div class="math notranslate nohighlight">
+\[\begin{split}a^{\Reg}(t) = a^{\Reg}_1 + a^{\Reg}_2 t^{a^{\Reg}_3},\\
+b^{\Reg}(t) = b^{\Reg}_1 + b^{\Reg}_2 t^{b^{\Reg}_3},\\
+c^{\Reg}(t) = c^{\Reg}_1 + c^{\Reg}_2 t^{c^{\Reg}_3},\end{split}\]</div>
+<p>for the reggeon subset.</p>
+<p>Currently, four tunings of the 23 model parameters are embedded within CepGen:</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Parameter</p></th>
+<th class="head"><p>Units</p></th>
+<th class="head"><p>ALLM91</p></th>
+<th class="head"><p>ALLM97</p></th>
+<th class="head"><p>GD07p</p></th>
+<th class="head"><p>GD11p</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(m_0^2\)</span></p></td>
+<td><p>GeV<span class="math notranslate nohighlight">\(^2\)</span></p></td>
+<td><p>0.30508</p></td>
+<td><p>0.31985</p></td>
+<td><p>0.454</p></td>
+<td><p>0.5063</p></td>
+</tr>
+<tr class="row-odd"><td><p><span class="math notranslate nohighlight">\(m _ {\Pom}^2\)</span></p></td>
+<td><p>GeV<span class="math notranslate nohighlight">\(^2\)</span></p></td>
+<td><p>10.676</p></td>
+<td><p>49.457</p></td>
+<td><p>30.7</p></td>
+<td><p>34.75</p></td>
+</tr>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(m _ {\Reg}^2\)</span></p></td>
+<td><p>GeV<span class="math notranslate nohighlight">\(^2\)</span></p></td>
+<td><p>0.20623</p></td>
+<td><p>0.15052</p></td>
+<td><p>0.117</p></td>
+<td><p>0.03190</p></td>
+</tr>
+<tr class="row-odd"><td><p><span class="math notranslate nohighlight">\(Q_0^2\)</span></p></td>
+<td><p>GeV<span class="math notranslate nohighlight">\(^2\)</span></p></td>
+<td><p>0.27799</p></td>
+<td><p>0.52544</p></td>
+<td><p>1.15</p></td>
+<td><p>1.374</p></td>
+</tr>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(\Lambda_0^2\)</span></p></td>
+<td><p>GeV<span class="math notranslate nohighlight">\(^2\)</span></p></td>
+<td><p>0.06527</p></td>
+<td><p>0.06527</p></td>
+<td><p>0.06527</p></td>
+<td><p>0.06527</p></td>
+</tr>
+<tr class="row-odd"><td><p><span class="math notranslate nohighlight">\(a^{\Pom}_1\)</span></p></td>
+<td><p>-</p></td>
+<td><p>-0.04503</p></td>
+<td><p>-0.0808</p></td>
+<td><p>-0.105</p></td>
+<td><p>-0.11895</p></td>
+</tr>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(a^{\Pom}_2\)</span></p></td>
+<td><p>-</p></td>
+<td><p>-0.36407</p></td>
+<td><p>-0.44812</p></td>
+<td><p>-0.495</p></td>
+<td><p>-0.4783</p></td>
+</tr>
+<tr class="row-odd"><td><p><span class="math notranslate nohighlight">\(a^{\Pom}_3\)</span></p></td>
+<td><p>-</p></td>
+<td><p>8.17091</p></td>
+<td><p>1.1709</p></td>
+<td><p>1.29</p></td>
+<td><p>1.353</p></td>
+</tr>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(b^{\Pom}_1\)</span></p></td>
+<td><p>-</p></td>
+<td><p>0.49222</p></td>
+<td><p>0.36292</p></td>
+<td><p>-1.42</p></td>
+<td><p>1.0833</p></td>
+</tr>
+<tr class="row-odd"><td><p><span class="math notranslate nohighlight">\(b^{\Pom}_2\)</span></p></td>
+<td><p>-</p></td>
+<td><p>0.52116</p></td>
+<td><p>1.8917</p></td>
+<td><p>4.51</p></td>
+<td><p>2.656</p></td>
+</tr>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(b^{\Pom}_3\)</span></p></td>
+<td><p>-</p></td>
+<td><p>3.5515</p></td>
+<td><p>1.8439</p></td>
+<td><p>0.551</p></td>
+<td><p>1.771</p></td>
+</tr>
+<tr class="row-odd"><td><p><span class="math notranslate nohighlight">\(c^{\Pom}_1\)</span></p></td>
+<td><p>-</p></td>
+<td><p>0.26550</p></td>
+<td><p>0.28067</p></td>
+<td><p>0.339</p></td>
+<td><p>0.3638</p></td>
+</tr>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(c^{\Pom}_2\)</span></p></td>
+<td><p>-</p></td>
+<td><p>0.04856</p></td>
+<td><p>0.22291</p></td>
+<td><p>0.127</p></td>
+<td><p>0.1211</p></td>
+</tr>
+<tr class="row-odd"><td><p><span class="math notranslate nohighlight">\(c^{\Pom}_3\)</span></p></td>
+<td><p>-</p></td>
+<td><p>1.04682</p></td>
+<td><p>2.1979</p></td>
+<td><p>1.16</p></td>
+<td><p>1.166</p></td>
+</tr>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(a^{\Reg}_1\)</span></p></td>
+<td><p>-</p></td>
+<td><p>0.60408</p></td>
+<td><p>0.584</p></td>
+<td><p>0.374</p></td>
+<td><p>0.3425</p></td>
+</tr>
+<tr class="row-odd"><td><p><span class="math notranslate nohighlight">\(a^{\Reg}_2\)</span></p></td>
+<td><p>-</p></td>
+<td><p>0.17353</p></td>
+<td><p>0.37888</p></td>
+<td><p>0.998</p></td>
+<td><p>1.0603</p></td>
+</tr>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(a^{\Reg}_3\)</span></p></td>
+<td><p>-</p></td>
+<td><p>1.61812</p></td>
+<td><p>2.6063</p></td>
+<td><p>0.775</p></td>
+<td><p>0.5164</p></td>
+</tr>
+<tr class="row-odd"><td><p><span class="math notranslate nohighlight">\(b^{\Reg}_1\)</span></p></td>
+<td><p>-</p></td>
+<td><p>1.26066</p></td>
+<td><p>0.01147</p></td>
+<td><p>2.71</p></td>
+<td><p>-10.408</p></td>
+</tr>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(b^{\Reg}_2\)</span></p></td>
+<td><p>-</p></td>
+<td><p>1.83624</p></td>
+<td><p>3.7582</p></td>
+<td><p>1.83</p></td>
+<td><p>14.857</p></td>
+</tr>
+<tr class="row-odd"><td><p><span class="math notranslate nohighlight">\(b^{\Reg}_3\)</span></p></td>
+<td><p>-</p></td>
+<td><p>0.81141</p></td>
+<td><p>0.49338</p></td>
+<td><p>1.26</p></td>
+<td><p>0.07739</p></td>
+</tr>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(c^{\Reg}_1\)</span></p></td>
+<td><p>-</p></td>
+<td><p>0.67639</p></td>
+<td><p>0.80107</p></td>
+<td><p>0.838</p></td>
+<td><p>1.3633</p></td>
+</tr>
+<tr class="row-odd"><td><p><span class="math notranslate nohighlight">\(c^{\Reg}_2\)</span></p></td>
+<td><p>-</p></td>
+<td><p>0.49027</p></td>
+<td><p>0.97307</p></td>
+<td><p>2.36</p></td>
+<td><p>2.256</p></td>
+</tr>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(c^{\Reg}_3\)</span></p></td>
+<td><p>-</p></td>
+<td><p>2.66275</p></td>
+<td><p>3.4942</p></td>
+<td><p>1.77</p></td>
+<td><p>2.209</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>The ALLM91 tuning is fitted from all pre-HERA data points available.</p>
+<a class="reference internal image-reference" href="_images/allm91_f2.png" id="allm91"><img alt="_images/allm91_f2.png" id="allm91" src="_images/allm91_f2.png" style="width: 48%;" />
+</a>
+<a class="reference internal image-reference" href="_images/allm91_fl.png"><img alt="_images/allm91_fl.png" src="_images/allm91_fl.png" style="width: 48%;" />
+</a>
+<a class="reference internal image-reference" href="_images/allm97_f2.png" id="allm97"><img alt="_images/allm97_f2.png" id="allm97" src="_images/allm97_f2.png" style="width: 48%;" />
+</a>
+<a class="reference internal image-reference" href="_images/allm97_fl.png"><img alt="_images/allm97_fl.png" src="_images/allm97_fl.png" style="width: 48%;" />
+</a>
+<a class="reference internal image-reference" href="_images/gd07p_f2.png" id="gd07p"><img alt="_images/gd07p_f2.png" id="gd07p" src="_images/gd07p_f2.png" style="width: 48%;" />
+</a>
+<a class="reference internal image-reference" href="_images/gd07p_fl.png"><img alt="_images/gd07p_fl.png" src="_images/gd07p_fl.png" style="width: 48%;" />
+</a>
+<a class="reference internal image-reference" href="_images/gd11p_f2.png" id="gd11p"><img alt="_images/gd11p_f2.png" id="gd11p" src="_images/gd11p_f2.png" style="width: 48%;" />
+</a>
+<a class="reference internal image-reference" href="_images/gd11p_fl.png"><img alt="_images/gd11p_fl.png" src="_images/gd11p_fl.png" style="width: 48%;" />
+</a>
+</section>
+</section>
+<section id="resonance-models">
+<h2>Resonance models<a class="headerlink" href="#resonance-models" title="Link to this heading">#</a></h2>
+<section id="fiorebrasse">
+<span id="fiore-brasse"></span><h3>Fiore-Brasse<a class="headerlink" href="#fiorebrasse" title="Link to this heading">#</a></h3>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<ul class="simple">
+<li><p>Legacy code: <code class="docutils literal notranslate"><span class="pre">101</span></code> (core), and <code class="docutils literal notranslate"><span class="pre">104</span></code> (alternative)</p></li>
+<li><p>Structure function modelled: <span class="math notranslate nohighlight">\(F_2\)</span></p></li>
+<li><p>References: <span class="bibtex-citation" id="id11">[<a class="reference internal" href="zz-bibliography.html#id24" title="F. W. Brasse, W. Flauger, Joerg Gayler, S. P. Goel, R. Haidan, M. Merkwitz, and H. Wriedt. Parametrization of the \(q^2\) dependence of \(\gamma _V p\) total cross sections in the resonance region. Nucl. Phys., B110:413-433, 1976. doi:10.1016/0550-3213(76)90231-5.">BFG+76</a>, <a class="reference internal" href="zz-bibliography.html#id27" title="R. Fiore, A. Flachi, Laszlo L. Jenkovszky, A. I. Lengyel, and V. K. Magas. Explicit model realizing parton hadron duality. Eur. Phys. J. A, 15:505-515, 2002. arXiv:hep-ph/0206027, doi:10.1140/epja/i2002-10047-3.">FFJ+02</a>]</span></p></li>
+<li><p>Implementation: <a class="reference external" href="/docs/classcepgen_1_1strfun_1_1FioreBrasse.html">cepgen::strfun::FioreBrasse</a>, and <a class="reference external" href="/docs/classcepgen_1_1strfun_1_1FioreBrasseAlt.html">cepgen::strfun::FioreBrasseAlt</a></p></li>
+<li><p>Modules parameters: <a class="reference internal" href="raw-modules.html#strfunFioreBrasse"><span class="std std-ref">core</span></a> and <a class="reference internal" href="raw-modules.html#strfunFioreBrasseAlt"><span class="std std-ref">alternative</span></a> parameterisations</p></li>
+</ul>
+</div>
+<p>This parameterisation gives a very good description of photoabsorption in the resonance region from low to large <span class="math notranslate nohighlight">\(Q^2\)</span>.
+It is designed to reproduce well JLAB and SLAC data.</p>
+<a class="reference internal image-reference" href="_images/fiorebrasse_f2.png"><img alt="_images/fiorebrasse_f2.png" src="_images/fiorebrasse_f2.png" style="width: 48%;" />
+</a>
+<a class="reference internal image-reference" href="_images/fiorebrasse_fl.png"><img alt="_images/fiorebrasse_fl.png" src="_images/fiorebrasse_fl.png" style="width: 48%;" />
+</a>
+</section>
+<section id="christybosted">
+<span id="christy-bosted"></span><h3>Christy-Bosted<a class="headerlink" href="#christybosted" title="Link to this heading">#</a></h3>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<ul class="simple">
+<li><p>Legacy code: <code class="docutils literal notranslate"><span class="pre">102</span></code></p></li>
+<li><p>Structure functions modelled: <span class="math notranslate nohighlight">\(F_2\)</span>, <span class="math notranslate nohighlight">\(F_L\)</span></p></li>
+<li><p>Reference: <span class="bibtex-citation" id="id12">[<a class="reference internal" href="zz-bibliography.html#id23" title="P. E. Bosted and M. E. Christy. Empirical fit to inelastic electron-deuteron and electron-neutron resonance region transverse cross-sections. Phys. Rev. C, 77:065206, 2008. arXiv:0711.0159, doi:10.1103/PhysRevC.77.065206.">BC08</a>]</span></p></li>
+<li><p>Implementation: <a class="reference external" href="/docs/classcepgen_1_1strfun_1_1ChristyBosted.html">cepgen::strfun::ChristyBosted</a></p></li>
+<li><p><a class="reference internal" href="raw-modules.html#strfunChristyBosted"><span class="std std-ref">Module parameters</span></a></p></li>
+</ul>
+</div>
+<p>The set developed by M.E. Christy and P.E. Bosted is emphasised on the very-low <span class="math notranslate nohighlight">\(Q^2\)</span> regime, with its particular use of JLAB’s Hall-C data on:</p>
+<ul class="simple">
+<li><p>inclusive inelastic (up to <span class="math notranslate nohighlight">\(Q^2\simeq\)</span> 7.5 GeV²),</p></li>
+<li><p>photoproduction at <span class="math notranslate nohighlight">\(Q^2\)</span> = 0, and</p></li>
+<li><p>DIS data at high-<span class="math notranslate nohighlight">\((Q^2,W)\)</span>.</p></li>
+</ul>
+<a class="reference internal image-reference" href="_images/christybosted_f2.png"><img alt="_images/christybosted_f2.png" src="_images/christybosted_f2.png" style="width: 48%;" />
+</a>
+<a class="reference internal image-reference" href="_images/christybosted_fl.png"><img alt="_images/christybosted_fl.png" src="_images/christybosted_fl.png" style="width: 48%;" />
+</a>
+</section>
+<section id="clas">
+<h3>CLAS<a class="headerlink" href="#clas" title="Link to this heading">#</a></h3>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<ul class="simple">
+<li><p>Legacy code: <code class="docutils literal notranslate"><span class="pre">103</span></code></p></li>
+<li><p>Structure functions modelled: <span class="math notranslate nohighlight">\(F_2\)</span></p></li>
+<li><p>Reference: <span class="bibtex-citation" id="id13">[<a class="reference internal" href="zz-bibliography.html#id29" title="M. Osipenko and others. A Kinematically complete measurement of the proton structure function \(F_2\) in the resonance region and evaluation of its moments. Phys. Rev., D67:092001, 2003. arXiv:hep-ph/0301204, doi:10.1103/PhysRevD.67.092001.">O+03</a>]</span></p></li>
+<li><p>Implementation: <a class="reference external" href="/docs/classcepgen_1_1strfun_1_1CLAS.html">cepgen::strfun::CLAS</a></p></li>
+<li><p><a class="reference internal" href="raw-modules.html#strfunCLAS"><span class="std std-ref">Module parameters</span></a></p></li>
+</ul>
+</div>
+</section>
+</section>
+<section id="perturbative-models">
+<h2>Perturbative models<a class="headerlink" href="#perturbative-models" title="Link to this heading">#</a></h2>
+<section id="mstw-grid">
+<h3>MSTW grid<a class="headerlink" href="#mstw-grid" title="Link to this heading">#</a></h3>
+<dl class="cpp class">
+<dt class="sig sig-object cpp" id="_CPPv4N4mstw4GridE">
+<span id="_CPPv3N4mstw4GridE"></span><span id="_CPPv2N4mstw4GridE"></span><span id="mstw::Grid"></span><span class="target" id="classmstw_1_1Grid"></span><span class="k"><span class="pre">class</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">Grid</span></span></span><span class="w"> </span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="k"><span class="pre">public</span></span><span class="w"> </span><span class="n"><span class="pre">Parameterisation</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="k"><span class="pre">private</span></span><span class="w"> </span><span class="n"><span class="pre">GridHandler</span></span><span class="p"><span class="pre">&lt;</span></span><span class="m"><span class="pre">2</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="m"><span class="pre">2</span></span><span class="p"><span class="pre">&gt;</span></span><a class="headerlink" href="#_CPPv4N4mstw4GridE" title="Link to this definition">#</a><br /></dt>
+<dd></dd></dl>
+
+</section>
+<section id="external-interfaces">
+<h3>External interfaces<a class="headerlink" href="#external-interfaces" title="Link to this heading">#</a></h3>
+<p>Several other models can also be interfaced through a base partonic structure functions interface allowing the conversion of PDFs into <span class="math notranslate nohighlight">\(F_2\)</span>/<span class="math notranslate nohighlight">\(F_L\)</span> structure functions.
+This object has the form:</p>
+<dl class="cpp class">
+<dt class="sig sig-object cpp" id="_CPPv4N6cepgen6strfun24PartonicParameterisationE">
+<span id="_CPPv3N6cepgen6strfun24PartonicParameterisationE"></span><span id="_CPPv2N6cepgen6strfun24PartonicParameterisationE"></span><span id="cepgen::strfun::PartonicParameterisation"></span><span class="target" id="classcepgen_1_1strfun_1_1PartonicParameterisation"></span><span class="k"><span class="pre">class</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">PartonicParameterisation</span></span></span><span class="w"> </span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="k"><span class="pre">public</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv4N6cepgen6strfun16ParameterisationE" title="cepgen::strfun::Parameterisation"><span class="n"><span class="pre">Parameterisation</span></span></a><a class="headerlink" href="#_CPPv4N6cepgen6strfun24PartonicParameterisationE" title="Link to this definition">#</a><br /></dt>
+<dd><p>Subclassed by PartonicStructureFunctions, LHAPDFPartonic</p>
+</dd></dl>
+
+<p>The conversion of quark/gluon PDF content into <span class="math notranslate nohighlight">\(F_2\)</span> structure function is computed as follows:</p>
+<div class="math notranslate nohighlight">
+\[\begin{split}F_2^{\rm val}(\xbj,Q^2) = \sum_{i=1}^{n_q} e_i^2 \left[q_i(\xbj,Q^2)-\bar q_i(\xbj,Q^2)\right]\\
+F_2^{\rm sea}(\xbj,Q^2) = 2 \sum_{i=1}^{n_q} e_i^2 \bar q_i(\xbj,Q^2)\\
+F_2^{\rm tot}(\xbj,Q^2) = F_2^{\rm val}(\xbj,Q^2)+F_2^{\rm sea}(\xbj,Q^2)\end{split}\]</div>
+<section id="lhapdf-interface">
+<h4>LHAPDF interface<a class="headerlink" href="#lhapdf-interface" title="Link to this heading">#</a></h4>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<ul class="simple">
+<li><p>Legacy code: <code class="docutils literal notranslate"><span class="pre">401</span></code> (“standard” parameterisation), or a more complex scheme:
+: The legacy-equivalent signature follows the convention <code class="docutils literal notranslate"><span class="pre">1MSSSSSS</span></code>, where:</p>
+<ul>
+<li><p><code class="docutils literal notranslate"><span class="pre">M</span></code> specifies the set of partons included in the sum rule:</p>
+<ul>
+<li><p><code class="docutils literal notranslate"><span class="pre">0</span></code>: all partons,</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">1</span></code>: valence quarks only, and</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">2</span></code>: sea quarks only.</p></li>
+</ul>
+</li>
+<li><p><code class="docutils literal notranslate"><span class="pre">SSSSSS</span></code> is the integer LHAPDF ID code for the selected PDF set.</p></li>
+</ul>
+</li>
+<li><p>Structure function modelled: <span class="math notranslate nohighlight">\(F_2\)</span></p></li>
+<li><p>Reference: <span class="bibtex-citation" id="id14">[<a class="reference internal" href="zz-bibliography.html#id8" title="M. R. Whalley, D. Bourilkov, and R. C. Group. The Les Houches accord PDFs (LHAPDF) and LHAGLUE. In HERA and the LHC: A Workshop on the implications of HERA for LHC physics. Proceedings, Part B, 575-581. 2005. arXiv:hep-ph/0508110.">WBG05</a>]</span></p></li>
+<li><p>Implementation: <a class="reference external" href="/docs/classcepgen_1_1strfun_1_1LHAPDFPartonic.html">cepgen::strfun::LHAPDFPartonic</a></p></li>
+<li><p><a class="reference internal" href="raw-modules.html#strfunlhapdf"><span class="std std-ref">Module parameters</span></a></p></li>
+</ul>
+</div>
+</section>
+<section id="apfel-interface">
+<h4>APFEL++ interface<a class="headerlink" href="#apfel-interface" title="Link to this heading">#</a></h4>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<ul class="simple">
+<li><p>Legacy code: <code class="docutils literal notranslate"><span class="pre">405</span></code></p></li>
+<li><p>Structure function modelled: <span class="math notranslate nohighlight">\(F_2\)</span>, <span class="math notranslate nohighlight">\(F_L\)</span></p></li>
+<li><p>Reference: <span class="bibtex-citation" id="id15">[<a class="reference internal" href="zz-bibliography.html#id20" title="Valerio Bertone. APFEL++: a new PDF evolution library in C++. PoS, DIS2017:201, 2018. arXiv:1708.00911, doi:10.22323/1.297.0201.">Ber18</a>]</span></p></li>
+<li><p>Implementation: <a class="reference external" href="/docs/classcepgen_1_1apfelpp_1_1EvolutionStructureFunctions.html">cepgen::apfelpp::EvolutionStructureFunctions</a></p></li>
+<li><p><a class="reference internal" href="raw-modules.html#strfunapfelppEvol"><span class="std std-ref">Module parameters</span></a></p></li>
+</ul>
+</div>
+<p>This interface to the APFEL++ C++ rewriting of the famous APFEL library covers the computation of order-0/1/2/3 perturbative <span class="math notranslate nohighlight">\(F_{2,L}\)</span> under several assumptions/modellings.
+In particular, two DIS processes are currently handled for the building of interpolation grids: charged currents and neutral currents.</p>
+</section>
+</section>
+</section>
+</section>
+
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="processes-devel.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Development of new processes</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="survival-factors.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Gap survival factors</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen6strfun16ParameterisationE"><code class="docutils literal notranslate"><span class="pre">cepgen::strfun::Parameterisation</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#hybrid-models">Hybrid models</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#luxlike">LUX-like</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#shamov">Shamov</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#kulaginbarinov">Kulagin-Barinov</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#bodekkangxu">Bodek-Kang-Xu</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#continuum-models">Continuum models</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#suriyennie">Suri-Yennie</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#szczurekuleshchenko">Szczurek-Uleshchenko</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#bdh">Block-Durand-Ha</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#allm-parameterisation">ALLM parameterisation</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#resonance-models">Resonance models</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#fiorebrasse">Fiore-Brasse</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#christybosted">Christy-Bosted</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#clas">CLAS</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#perturbative-models">Perturbative models</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#mstw-grid">MSTW grid</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N4mstw4GridE"><code class="docutils literal notranslate"><span class="pre">mstw::Grid</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#external-interfaces">External interfaces</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N6cepgen6strfun24PartonicParameterisationE"><code class="docutils literal notranslate"><span class="pre">cepgen::strfun::PartonicParameterisation</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#lhapdf-interface">LHAPDF interface</a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#apfel-interface">APFEL++ interface</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By Laurent Forthomme
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2013-2026, the CepGen Collaboration.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="_static/scripts/bootstrap.js?digest=90905a2f556bf617f1a9"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=90905a2f556bf617f1a9"></script>
+
+<!-- Matomo -->
+<script>
+  var _paq = window._paq = window._paq || [];
+  /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+  _paq.push(['trackPageView']);
+  _paq.push(['enableLinkTracking']);
+  (function() {
+    var u="https://track.laufor.cloud/";
+    _paq.push(['setTrackerUrl', u+'matomo.php']);
+    _paq.push(['setSiteId', '1']);
+    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+    g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+  })();
+</script>
+<!-- End Matomo Code -->
+
+  </body>
+</html>
