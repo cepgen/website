@@ -205,6 +205,8 @@ Each phase space point also involves a call to the Python interpreter, making th
 
 The example process above is checked to reproduce, point by point, the on-shell matrix element of the C++ `pptoff` process, and is part of the [continuous validation](/processes-comparisons.md) of the $\ggll$ processes.
 
+(fortran-interface)=
+
 ### Fortran interface
 
 For development or testing purposes (and increased flexibility in general), Fortran definitions of physics processes can be fed and used by CepGen for cross section computation and event generation.

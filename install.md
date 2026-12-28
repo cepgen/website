@@ -74,10 +74,20 @@ CepGen was designed to require only a limited set of external dependencies for i
 Among the mandatory dependencies,
 
 - [CMake](https://cmake.org/) version 3.20 or above, for the management of the build process,
-- a C++17-compliant compiler, along with a Fortran one (e.g. `g++` and `gfortran`),
+- a C++17-compliant compiler (e.g. `g++`),
 - [GSL](https://www.gnu.org/software/gsl/), for the integrators definition and general utilitaries.
   A version greater than or equal to `2.1` is recommended for the bilinear spline interpolation capability.
   This latter is used in e.g. the MSTW structure functions and KMR $\kt$-factorised gluon flux definitions.
+
+A Fortran compiler (e.g. `gfortran`) is also recommended, although not required.
+
+```{versionchanged} 1.4.0
+If no Fortran compiler is found, CepGen is built without its Fortran-based components:
+
+- the [Fortran interface](/processes-devel.md#fortran-interface) for the development of new processes, and the `pptoff_f77` process ;
+- the Szczurek-Uleshchenko structure functions, and the PEGASUS $\alpha_S$ evolution algorithm ;
+- the `CepGenGammaUPC` add-on, along with `CepGenPythia6` and `CepGenHerwig6` whenever these generators are to be built from their sources.
+```
 
 Depending on your system architecture and distribution, these dependencies may be installed the following way:
 
