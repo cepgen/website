@@ -89,7 +89,15 @@ This module was previously provided by the `CepGenBoost` add-on.
 ```
 
 In addition to the steering cards described above, a few of the CepGen modellings can be directly accessed from Python through the `pycepgen` module.
-This latter is built along with the `CepGenPython` add-on, and installed alongside the CepGen libraries: their installation path has to be part of your `PYTHONPATH`.
+This latter is built along with the `CepGenPython` add-on, and installed in the `lib/pythonX.Y/site-packages` directory of your installation path (or `lib64/pythonX.Y/site-packages`, depending on your system).
+If CepGen is installed in a location not scanned by your Python interpreter, this directory has to be added to your `PYTHONPATH`:
+
+```sh
+export PYTHONPATH=/path/to/install/lib/pythonX.Y/site-packages:$PYTHONPATH
+```
+
+Another directory can be chosen when [building CepGen from its sources](/install.md#installation-from-sources), through the `CEPGEN_INSTALL_PYTHONDIR` CMake variable (either absolute, or relative to the installation prefix).
+This is not needed for the steering cards run through the CepGen executables, where the module is always available.
 
 For instance, to evaluate the Suri-Yennie structure functions, and the standard dipole form factors:
 

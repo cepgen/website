@@ -187,6 +187,13 @@ The build can be restricted to a subset of them with the `CEPGEN_ADDONS` variabl
 cmake -DCEPGEN_ADDONS="PythonWrapper;LHAPDFWrapper" /path/to/cepgen/sources/
 ```
 
+The [`pycepgen`](/usage.md#pycepgen) Python module is installed in a `pythonX.Y/site-packages` sub-directory of the libraries path.
+This location can be modified with the `CEPGEN_INSTALL_PYTHONDIR` variable, e.g. for an installation in a Python virtual environment:
+
+```sh
+cmake -DCEPGEN_INSTALL_PYTHONDIR=/path/to/venv/lib/pythonX.Y/site-packages /path/to/cepgen/sources/
+```
+
 As described [here](/usage.md), several test executables can be linked against the CepGen libraries.
 
 ```{note}
