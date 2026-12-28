@@ -210,6 +210,24 @@ The kinematics phase space to be used in the integration and events production c
 
 Additionally, the central system as a whole can be constrained with the `invmass` (invariant mass), `ptsum` (transverse momentum), `ptdiff`, `dphi`, and `rapiditydiff` (differences in transverse momentum, azimuthal angle, and rapidity between its two particles) ranges.
 
+Cuts can also be applied to a given type of particle only, through the `cuts` dictionary, indexed by PDG identifier.
+For instance, to select the leptons produced in the decay of a pair of $W$ bosons:
+
+```python
+outKinematics = cepgen.Parameters(
+    pt = (0.,),  # for each W boson
+    cuts = {
+        11: cepgen.Parameters(pt = (20.,), eta = (-2.5, 2.5)),  # electrons
+        13: cepgen.Parameters(pt = (20.,), eta = (-2.5, 2.5)),  # muons
+    },
+)
+```
+
+```{versionchanged} 1.4.0
+The general cuts listed above are applied to the central particles as produced by the process, i.e. **before** any [event modification algorithm](/event-modifiers.md) (particles decay, final state radiation, mass smearing, ...).
+Only the particle-specific `cuts` are applied **after** these algorithms, and therefore also account for the decay products.
+```
+
 (process-parameters)=
 
 ### `process.processParameters` parameters block
