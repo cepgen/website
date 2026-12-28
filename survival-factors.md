@@ -7,6 +7,7 @@
 
 In hadron-hadron collisions, additional soft interactions between the two beam particles may spoil the exclusivity of the final state.
 This effect is commonly accounted for through a (soft) gap survival factor $S^2$, rescaling the process cross section by the probability for such a rescattering not to occur.
+In lepton-hadron collisions, a similar suppression arises when the two-photon interaction takes place inside the hadron, which may then break up (see the [`leptonHadron` modelling](#lepton-hadron) below).
 
 Several modellings of this factor are provided in the core library, or through external add-ons.
 They are all derived from a common {cepgen}`cepgen::SurvivalFactor` object, described below:
@@ -110,3 +111,76 @@ survivalFactor = cepgen.Module('grid1D',
 The `gammaUPC` module, provided by the `CepGenGammaUPC` add-on, computes the beam-beam non-overlap correction from the two-photon fluxes of the [gamma-UPC](https://www.lpthe.jussieu.fr/~hshao/gammaupc.html) library, for proton-proton, proton-ion, and ion-ion collisions.
 
 It is designed to be used in combination with the `gammaUPC` single-beam [collinear flux](/processes-factorised.md#collinear-fluxes), as illustrated in [this steering card](https://github.com/cepgen/cepgen/blob/main/Cards/pptoll_coll_gammaUPC_cfg.py).
+
+(lepton-hadron)=
+
+## Lepton-proton collisions
+
+The `leptonHadron` module, part of the core library, handles the two-photon processes with one lepton and one proton beam, in any order.
+As the lepton does not interact strongly, the proton is only assumed to break up if the two-photon interaction takes place within its radius $R$.
+The survival factor is hence the fraction of the proton photon flux found outside this hard sphere:
+
+```{math}
+S^2(\xi) = 1-\frac{\int_{b<R}\mathrm d^2b~N(\xi,b)}{\int\mathrm d^2b~N(\xi,b)},
+```
+
+with $b$ the distance to the centre of the proton in the transverse plane, and $\xi=xm_p$ for a photon carrying a fraction $x$ of the proton momentum.
+The flux $N(\xi,b)\propto A^2(\xi,b)$ is derived from the photon field amplitude {cite}`Shao:2022cly`
+
+```{math}
+A(\xi,b) = \int\mathrm dk~\frac{k^2 F(k^2+\xi^2)}{k^2+\xi^2}~J_1(bk),
+\quad\text{with}\quad
+F(q^2) = \left(1+\frac{q^2}{\Lambda^2}\right)^{-2},
+```
+
+known in closed form for this dipole form factor: a single one-dimensional integral is thus evaluated for each phase space point, without any interpolation grid.
+With the default parameters, $S^2$ decreases from about 0.94 for $x=10^{-3}$, to 0.89 for $x=10^{-2}$, and 0.69 for $x=0.1$.
+
+It can be steered through the following parameters:
+
+- `radius` (float): hard-sphere radius $R$ of the proton, in metres (default: $0.841\times 10^{-15}$, i.e. 0.841 fm) ;
+- `lambda2` (float): scale $\Lambda^2$ of the dipole form factor (default: 0.71 GeV²) ;
+- `ktDependent` (bool): account for the [transverse momentum of the outgoing proton](#lepton-hadron-kt) (disabled by default) ;
+- `integrator` ({cepgen}`cepgen::ParametersList`): one-dimensional [integration algorithm](/integrators.md) (default: `gsl`).
+
+For instance, for the LPAIR process in ep collisions (see the [full steering card](https://github.com/cepgen/cepgen/blob/main/Cards/lpair_ep_cfg.py), in which this factor is commented out):
+
+```python
+process = cepgen.Module('lpair',
+    processParameters = cepgen.Parameters(
+        mode = cepgen.ProcessMode.ElasticElastic,
+        pair = PDG.muon,
+        survivalFactor = cepgen.Module('leptonHadron'),
+    ),
+    # [...]
+)
+```
+
+The same `survivalFactor` attribute can be used for all [factorised processes](/processes-factorised.md), as in [this other example](https://github.com/cepgen/cepgen/blob/main/Cards/eptoll_cfg.py).
+
+```{note}
+Only proton beams are supported on the hadron side: the run is aborted for heavy ions, or hadron-hadron collisions.
+No correction is applied ($S^2=1$) for lepton-lepton collisions.
+
+This modelling relies on the elastic form factor of the proton, and is therefore meant for its elastic photon emission. This is not checked at run time.
+```
+
+(lepton-hadron-kt)=
+
+### Transverse momentum dependence
+
+If `ktDependent` is enabled, the hard sphere is applied to the photon field amplitude instead of its flux.
+The survival factor then also depends on the transverse momentum $q_{\rm T}$ of the outgoing proton:
+
+```{math}
+S^2(\xi,q_{\rm T}) = \left[1-\frac{\int_{b<R}\mathrm db~b\,J_1(q_{\rm T}b)\,A(\xi,b)}{\tilde A(\xi,q_{\rm T})}\right]^2,
+\quad\text{with}\quad
+\tilde A(\xi,q_{\rm T}) = \frac{q_{\rm T}\,F(q_{\rm T}^2+\xi^2)}{q_{\rm T}^2+\xi^2}.
+```
+
+Its flux-weighted average over $q_{\rm T}$ is equal to the $S^2(\xi)$ value given above: this option modifies the shape of the distributions, rather than the overall suppression.
+
+```{important}
+- This factor may locally exceed 1 at large $q_{\rm T}$, in which case the warning mentioned at the top of this page is displayed.
+- It requires the photons to carry a transverse momentum, i.e. the LPAIR process, or a [$\kt$-factorised](/processes-factorised.md) one. With a collinear parton emission, $q_{\rm T}=0$ and no suppression is applied.
+```
