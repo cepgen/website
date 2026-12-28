@@ -55,6 +55,8 @@ In this approximation, the incoming partons do not carry any primordial transver
 ```
 
 For the fluxes still differential in the photon virtuality (e.g. the equivalent photon approximation for a given form factors modelling), the parton sampler integrates over each virtuality $Q^2_{1,2}$, logarithmically within the `q2` cuts of the incoming kinematics.
+Other fluxes are already integrated over this virtuality (e.g. the PDF-based ones): it is then not part of the phase space, and the parton is considered as real, with $Q^2=0$.
+These are evaluated at a [fixed factorisation scale](#factorisation-scale).
 
 It can be requested for any factorised process by setting its `partonsGenerator` parameter to `coll` (instead of `kt`, its default value), or its `ktFactorised` boolean to `False` in the Python steering cards.
 The easiest is however to clone the template process provided in the `Config.collinearProcess_cfi` fragment:
@@ -148,6 +150,32 @@ Among [all collinear fluxes handled](/raw-modules.md#collflux), one may quote:
   ```
 
 The fluxes already integrated over the remnants' states (e.g. the PDF-based ones) do not require the remnant mass to be integrated by the process: the outgoing remnant then keeps the beam particle mass.
+
+(factorisation-scale)=
+
+#### Factorisation scale
+
+```{versionadded} 1.4.0
+```
+
+The fluxes extracted from parton densities are evaluated at a fixed factorisation scale $\mu_F$, steered (in GeV) through their `factorisationScale` parameter, with the $Z$ boson mass (91.1876 GeV) as a default value.
+This applies to the `lhapdf`, `apfel`, and `pythia8` collinear fluxes, along with the $\kt$-dependent `tmd` one.
+For instance, with the shortcut defined in the `Config.collinearProcess_cfi` fragment:
+
+```python
+partonFluxes = coll.ProtonFlux.LHAPDF(
+    pdfset = 'LUXqed17_plus_PDF4LHC15_nnlo_100',
+    factorisationScale = 50.,  # in GeV
+)
+```
+
+For `lhapdf` and `apfel`, this scale has to lie within the validity (or evolution) range of the parton densities, the run being aborted otherwise.
+A [full steering card](https://github.com/cepgen/cepgen/blob/main/Cards/pptoll_coll_lhapdf_cfg.py) is also provided.
+
+```{note}
+The `DreesZeppenfeld` and `KTIntegrated` fluxes are also integrated over the photon virtuality, but do not depend on any factorisation scale.
+Conversely, the `Proton2gammaDZ` flavour of the `pythia8` flux remains differential in $Q^2$, and ignores this parameter.
+```
 
 ### $\kt$-dependent fluxes
 
