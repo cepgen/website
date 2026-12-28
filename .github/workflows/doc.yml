@@ -12,7 +12,7 @@ jobs:
     permissions:
       contents: write  # to update the website-build branch
     container:
-      image: 'laufor/ci-images:cepgen-fedora40'
+      image: 'laufor/ci-images:cepgen-fedora45'
       options: -v ${{ github.workspace }}:/Documentation
     steps:
     - uses: actions/checkout@v4
