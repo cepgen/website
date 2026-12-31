@@ -42,6 +42,7 @@ author = u'Laurent Forthomme'
 # ones.
 extensions = [
     'breathe',
+    'cepgen_releases',
     'cepgen_validation',
     'myst_parser',
     'sphinx_git',

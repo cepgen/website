@@ -102,7 +102,7 @@ body.full-height, body > .row, #hepforge-content-nosidebar, #hepforge-content {
 .cg-validation-provenance {
   font-size: 0.85em;
 }
-details.cg-validation > summary, details.cg-validation-chi2 > summary, details.cg-validation-summary > summary {
+details.cg-validation > summary, details.cg-prereleases > summary, details.cg-validation-chi2 > summary, details.cg-validation-summary > summary {
   cursor: pointer;
   font-weight: 600;
   margin: 0.5rem 0;
