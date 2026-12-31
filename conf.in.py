@@ -244,6 +244,9 @@ doxylink = {
 
 # Changelog configuration
 sphinx_github_changelog_token = '@GH_API_TOKEN@'
+# without token, do not let git ask for credentials: the list of releases is public
+os.environ['GIT_TERMINAL_PROMPT'] = '0'
+os.environ['GIT_ASKPASS'] = 'true'
 
 # Latest CepGen release: features expected in a later version are flagged as part of the development branch
 import json, re, urllib.request
