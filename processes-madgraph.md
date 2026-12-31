@@ -45,4 +45,21 @@ Its path is then to be specified in the `lib` parameter.
 
 As for any factorised process (as `pptoff` and `pptoww`), both $\kt$-dependent, or collinear fluxes can be convoluted to the central matrix element to obtain the total beam-level cross section and event definition.
 
+```{versionchanged} 1.5.0
+The production of a single particle is now supported, along with the production of a pair of particles.
+```
+
+For instance, the two-photon production of a Higgs boson, not defined at tree level in the standard model, can be generated with the `heft` effective model:
+
+```python
+processParameters = cepgen.Parameters(
+    model = 'heft',
+    process = 'a a > h',
+    mode = cepgen.ProcessMode.ElasticElastic
+)
+```
+
+This model is not shipped with `MG5_aMC`, which attempts to download it at its first use.
+The same process is also natively provided by CepGen, as the [`pptos` process](/processes-central.md#ggs-process).
+
 A collection of example steering cards for both cases can be found [here](https://github.com/cepgen/cepgen/tree/main/Cards/mg5amcnlo).

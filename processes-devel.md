@@ -83,7 +83,7 @@ The second one, the {cepgen}`cepgen::CentralPhaseSpace`, builds the momenta of a
 Two [implementations of this mapping](/raw-modules.md#centralps) are currently provided, and automatically selected from the number of central particles declared by the process:
 
 - `2to2`, for the production of a pair of particles (such as `pptoff` and `pptoww`), possibly of different masses ;
-- `2to1`, for the production of one single resonance. By default, this latter is produced on its mass shell, but a `resonanceModel` (either `breitWigner`, `gaussian`, `crystalBall`, or `doubleCrystalBall`) can be specified to sample its mass from a given lineshape.
+- `2to1`, for the production of one single resonance (such as `pptos`). By default, this latter is produced on its mass shell, but a `resonanceModel` (either `breitWigner`, `gaussian`, `crystalBall`, or `doubleCrystalBall`) can be specified to sample its mass from a given lineshape.
 
 These mappers can be steered through the `centralPhaseSpace` parameters block of the process, for instance:
 

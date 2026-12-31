@@ -1,6 +1,6 @@
 # Factorised processes: catalogue
 
-This page lists the [factorised processes](/processes-factorised.md) natively provided by CepGen, mostly describing the production of a pair of particles from two colourless initiators: photons, and, for quark pairs, gluons or pomerons.
+This page lists the [factorised processes](/processes-factorised.md) natively provided by CepGen, describing the production of a pair of particles, or of a single resonance, from two colourless initiators: photons, and, for quark pairs, gluons or pomerons.
 As all of them are built on the same formalism, they can be run with either collinear or $\kt$-dependent incoming partons, and with any of the parton fluxes listed there: only their central matrix element and the content of their central system are described below.
 The processes built through the [MadGraph5_aMC@NLO interface](/processes-madgraph.md) are also factorised processes, sharing the same steering.
 
@@ -10,6 +10,7 @@ The processes built through the [MadGraph5_aMC@NLO interface](/processes-madgrap
 | [$\gg{S^+S^-}$](#ggss-process)         | [`pptoss`](/raw-modules.md#procpptoss)      | charged scalars                   | off-shell              |
 | [$\ggww$](#ggww-process)               | [`pptoww`](/raw-modules.md#procpptoww)      | $W^+W^-$                          | helicity amplitudes    |
 | [$\gg{ZZ}$](#ggzz-process)             | [`pptozz`](/raw-modules.md#procpptozz)      | $ZZ$ (anomalous couplings only)   | helicity amplitudes    |
+| [$\gg{S}$](#ggs-process)               | [`pptos`](/raw-modules.md#procpptos)        | single neutral (pseudo)scalar, e.g. a Higgs boson | off-shell |
 
 For the production of lepton pairs, the full $2\to4$ matrix element of the [LPAIR process](/processes-lpair.md), which does not rely on any factorisation, may also be used.
 Any other factorised process may also be defined by the user, either in C++, or directly [in Python](/processes-devel.md#python-interface) for a quick prototyping, as illustrated with the on-shell $\ggll$ example process provided along with CepGen.
@@ -181,3 +182,101 @@ Its matrix element is always computed from the [helicity amplitudes](/helicity-a
 
 - `model` ({cepgen}`cepgen::ParametersList`): [helicity amplitudes modelling](/helicity-amplitudes.md#available-models) to be used (default, and only model currently provided, is `dim6EFTzz`) ;
 - `polarisationStates`: as for the $\ggww$ process described above.
+
+(ggs-process)=
+
+## $\gg{S}$ process
+
+```{versionadded} 1.5.0
+```
+
+The two-photon production of a single neutral scalar, or pseudoscalar resonance $S$, such as the Higgs boson, is implemented as the [`pptos`](/raw-modules.md#procpptos) process, in the [`PhotonPhoton2S`](https://github.com/cepgen/cepgen/blob/main/CepGenProcesses/PhotonPhoton2S.cpp) object.
+Its matrix element is fully determined by the mass $M$ of this resonance, and by its partial width to two photons $\Gamma_{\gamma\gamma}$.
+Once averaged over the photons polarisations, it is defined as
+
+```{math}
+\overline{\left|\mathcal M\right|^2} = 8\pi~m~\Gamma_{\gamma\gamma}(m),
+\quad\text{with}\quad
+\Gamma_{\gamma\gamma}(m) = \Gamma_{\gamma\gamma}\left(\frac{m}{M}\right)^3,
+```
+
+for a resonance produced with a mass $m$, the latter scaling being expected from an effective dimension-5 coupling to the photons.
+
+Only photon-photon collisions are supported, with two definitions of the matrix element, selected through the `method` parameter:
+
+- `0`: **on-shell**, for unpolarised photons, as defined above ;
+- `1`: **off-shell**, for photons linearly polarised along their transverse momenta (default). The matrix element is then multiplied by $2\cos^2\Delta\phi$ for a scalar, or $2\sin^2\Delta\phi$ for a pseudoscalar, with $\Delta\phi$ the azimuthal angle between the two photons. As the average of these factors over $\Delta\phi$ is 1, this mostly affects the shape of the angular and transverse momentum distributions.
+
+For a collinear parton emission, the photons do not carry any transverse momentum, and the on-shell matrix element is always used.
+
+For instance, the elastic production of a standard model Higgs boson at 14 TeV can be generated with:
+
+```python
+import Config.Core as cepgen
+import Config.ktProcess_cfi as kt
+from Config.PDG_cfi import PDG
+
+process = kt.process.clone('pptos',
+    processParameters = cepgen.Parameters(
+        mode = cepgen.ProcessMode.ElasticElastic,
+        resonance = PDG.higgs,
+        partialWidth = 9.28e-6,  # in GeV
+    ),
+    inKinematics = cepgen.Parameters(
+        pdgIds = (PDG.proton, PDG.proton),
+        sqrtS = 14.e3,
+    ),
+    outKinematics = kt.process.outKinematics.clone(
+        qt = (0., 50.),
+    ),
+)
+```
+
+The full steering card is [also provided](https://github.com/cepgen/cepgen/blob/main/Cards/pptoh_cfg.py).
+
+Any other resonance can be produced, once [registered in the PDG library](/cards-python.md#pdg-block) as a neutral, massive, spin-0 particle.
+For a pseudoscalar with a coupling $g$ to the photons normalised as $\mathcal L = -\frac{g}{4}\,S F_{\mu\nu}\tilde F^{\mu\nu}$ (e.g. an axion-like particle), the partial width is $\Gamma_{\gamma\gamma}=g^2M^3/64\pi$:
+
+```python
+from math import pi
+from Config.PDG_cfi import PDG, registerParticle
+
+mass, coupling = 100., 1.e-4  # in GeV, and 1/GeV
+registerParticle(9000006, 'alp', mass=mass, charge=0., colour=0, spin=0.)
+
+processParameters = cepgen.Parameters(
+    mode = cepgen.ProcessMode.ElasticElastic,
+    resonance = PDG.alp,
+    partialWidth = coupling**2 * mass**3 / (64.*pi),
+    cpOdd = True,
+)
+```
+
+### Mass lineshape
+
+By default, the resonance is produced at its nominal mass.
+Its lineshape can be sampled instead, by specifying a `resonanceModel` in the `centralPhaseSpace` parameters block of the process:
+
+```python
+centralPhaseSpace = cepgen.Parameters(
+    resonanceModel = cepgen.Module('breitWigner'),
+    numWidths = 25.,  # half-size of the mass range to be sampled, in number of widths
+)
+```
+
+The `gaussian`, `crystalBall`, and `doubleCrystalBall` models are also available.
+Unless specified through the `width` parameter of the `breitWigner` model, the total width is the one registered in the PDG library.
+
+```{validation} comparison_higgs_
+:collapsed:
+:title: Validation: comparison with MadGraph5_aMC@NLO
+```
+
+### Process-specific options
+
+- `method` (integer): matrix element definition, as described above (default: `1`) ;
+- `resonance` (integer/PDG): PDG identifier of the resonance to be produced (default: `PDG.higgs := 25`) ;
+- `partialWidth` (float): partial width $\Gamma_{\gamma\gamma}$ of the resonance to two photons, in GeV (default: $9.28\times 10^{-6}$, for a standard model Higgs boson) ;
+- `branchingRatio` (float): branching ratio of the resonance to two photons (default: $2.27\times 10^{-3}$). It is only used if `partialWidth` is negative, to compute it from the total width registered in the PDG library ;
+- `cpOdd` (bool): is the resonance a pseudoscalar? (disabled by default) ;
+- `runningPartialWidth` (bool): scale the partial width with the generated mass, as defined above (enabled by default). If disabled, the squared matrix element is kept constant, at its nominal mass value $8\pi M\Gamma_{\gamma\gamma}$. This has no effect if the resonance is produced at its nominal mass.

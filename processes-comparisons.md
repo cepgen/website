@@ -54,6 +54,19 @@ The $\kt$-factorised [$\gg{S^+S^-}$ process](processes-central.md#ggss-process) 
 ```{validation} comparison_slepton_kt_
 ```
 
+## Single scalar resonance
+
+```{versionadded} 1.5.0
+```
+
+The $\kt$-factorised [$\gg{S}$ process](processes-central.md#ggs-process) is compared with the same process generated through the [MadGraph5_aMC@NLO interface](/processes-madgraph.md), with its `heft` effective model, for the elastic production of a 125 GeV Higgs boson in pp collisions at $\sqrt s$ = 14 TeV.
+
+As `MG5_aMC` averages over the photons polarisations, it is to be compared with the unpolarised matrix element (`method:0`), used as a reference.
+The matrix element for polarised photons (`method:1`) is expected to differ from both, in the distributions of the azimuthal angle between the photons, and of the resonance transverse momentum.
+
+```{validation} comparison_higgs_
+```
+
 ## TMDlib photon fluxes
 
 The $\kt$-dependent photon densities provided through [TMDlib](https://tmdlib.hepforge.org/) are compared with the Budnev elastic and inelastic fluxes, and, in the collinear limit, with a collinear photon PDF.
