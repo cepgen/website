@@ -116,11 +116,8 @@ It is designed to be used in combination with the `gammaUPC` single-beam [collin
 
 ## Lepton-proton collisions
 
-```{versionadded} 1.5.0
-```
-
 ```{note}
-This modelling is not part of the 1.4.0 release. It is still [under development](https://github.com/cepgen/cepgen/pull/173), and may change before its inclusion in CepGen.
+This modelling is neither part of a CepGen release, nor of its `main` development branch yet. It is still [under development](https://github.com/cepgen/cepgen/pull/173), and may change before its inclusion.
 ```
 
 The `leptonHadron` module, part of the core library, handles the two-photon processes with one lepton and one proton beam, in any order.
