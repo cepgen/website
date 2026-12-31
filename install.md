@@ -89,6 +89,17 @@ If no Fortran compiler is found, CepGen is built without its Fortran-based compo
 - the `CepGenGammaUPC` add-on, along with `CepGenPythia6` and `CepGenHerwig6` whenever these generators are to be built from their sources.
 ```
 
+````{warning}
+The PEGASUS algorithm being the default $\alpha_S$ modelling of all processes, a CepGen version built without Fortran compiler currently aborts at the start of any run, unless another one is specified in its steering card:
+
+```python
+processParameters = cepgen.Parameters(
+    alphaS = cepgen.Module('webber'),
+    # [...]
+)
+```
+````
+
 Depending on your system architecture and distribution, these dependencies may be installed the following way:
 
 ````{note}
