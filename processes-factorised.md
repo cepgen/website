@@ -132,6 +132,11 @@ Whenever unspecified, a default modelling is chosen according to the type of bea
 | proton, dissociative    | `BudnevInelastic`     | `EPAFlux` with inelastic nucleon form factors    |
 | heavy ion, elastic      | `ElasticHeavyIon`     | `EPAFlux` with heavy ion dipole form factors     |
 
+```{warning}
+The default collinear flux for heavy ions is currently computed for the proton mass, and is not scaled by the squared charge $Z^2$ of the ion: the cross sections obtained with it are not properly normalised.
+For heavy ion beams, we recommend the use of a $\kt$-factorised process instead.
+```
+
 A few shortcuts are also defined in the `ProtonFlux`, `HeavyIonFlux`, and `ElectronFlux` objects of the `Config.ktProcess_cfi` and `Config.collinearProcess_cfi` fragments (e.g. `ProtonFlux.PhotonElastic`, or `ProtonFlux.PhotonInelasticBudnev`).
 
 (collinear-fluxes)=

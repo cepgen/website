@@ -36,6 +36,10 @@ F_L(\xbj,Q^2) = \left(1+\frac{4m_p^2\xbj^2}{Q^2}\right)\frac{R}{1+R}F_2(\xbj,Q^2
 
 Where this \$R\$ ratio can be evaluated for any \$(\\xbj,Q^2)\$ range of interest {cite}`Abe:1998ym,Beringer:1900zz,Sibirtsev:2013cga,Whitlow:1990gk`.
 
+```{versionchanged} 1.5.0
+In earlier versions, this relation could return an incorrect $F_L$ value if $F_2$ was not evaluated beforehand for the same $(\xbj,Q^2)$ point.
+```
+
 
 ## Hybrid models
 
@@ -107,6 +111,11 @@ This model is designed for soft, low-$Q^2$ regimes under a broad range of $x_{\r
 ````
 
 Resonances are modelled through Breit-Wigner contributions from five states. For the DIS part, a higher twist correction is available from a global QCD fit.
+
+```{versionchanged} 1.5.0
+Both structure functions now vanish below the pion production threshold, $W<m_p+m_{\pi^0}$, and the suppression of the DIS part close to this threshold is corrected.
+The values obtained at low hadronic masses therefore differ from the ones of the earlier versions.
+```
 
 ```{image} _static/str-fun/kulaginbarinov_f2.png
 :width: 48%
