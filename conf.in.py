@@ -42,7 +42,6 @@ author = u'Laurent Forthomme'
 # ones.
 extensions = [
     'breathe',
-    'cepgen_releases',
     'cepgen_validation',
     'myst_parser',
     'sphinx_git',
@@ -246,9 +245,49 @@ doxylink = {
 # Changelog configuration
 sphinx_github_changelog_token = '@GH_API_TOKEN@'
 
+# Latest CepGen release: features expected in a later version are flagged as part of the development branch
+import json, re, urllib.request
+try:
+    request = urllib.request.Request('https://api.github.com/repos/cepgen/cepgen/releases/latest')
+    if sphinx_github_changelog_token:
+        request.add_unredirected_header('Authorization', f'Bearer {sphinx_github_changelog_token}')
+    with urllib.request.urlopen(request, timeout=30) as response:
+        latest_release = json.load(response)['tag_name']
+except (OSError, ValueError, KeyError) as err:
+    print(f'Failed to retrieve the latest CepGen release: {err}')
+    latest_release = ''
+
+def flagUnreleased(app, docname, source):
+    def number(version):
+        return [int(i) for i in re.findall(r'\d+', version)[:3]]
+    def banner(match):
+        if not latest_release or number(match[2]) <= number(latest_release):
+            return match[0]
+        return '{note}\n' + {'added': 'New', 'changed': 'Changed'}[match[1]] \
+            + ' in the `main` development branch, not yet released' + ('.\n' if match[3] else ': ')
+    source[0] = re.sub(r'\{version(added|changed)\} ([\d.]+)\n(?=(```)?)', banner, source[0])
+
+# Collapse the consecutive pre-releases of the changelog
+def collapsePrereleases(app, doctree):
+    from docutils import nodes
+    is_prerelease = lambda node: isinstance(node, nodes.section) and re.match(r'release-.*pre\d+$', node['ids'][0])
+    for first in list(doctree.findall(is_prerelease)):
+        parent = first.parent
+        if isinstance(parent, nodes.container):  # already part of a block
+            continue
+        begin = end = parent.index(first)
+        while end < len(parent) and is_prerelease(parent[end]):
+            end += 1
+        parent[begin:end] = [nodes.container('',
+            nodes.raw('', f'<details class="cg-prereleases"><summary>Pre-releases ({end - begin})</summary>', format='html'),
+            *parent[begin:end], nodes.raw('', '</details>', format='html'))]
+
 def setup(app):
     app.add_css_file('hacks.css')
     # load MathJax on all pages, e.g. for the formulas in bibliography entries' titles
     app.set_html_assets_policy('always')
     app.add_config_value('ultimate_replacements', {}, True)
     app.connect('source-read', ultimateReplace)
+    app.add_config_value('latest_release', '', 'env')  # rebuild all pages for a new release
+    app.connect('source-read', flagUnreleased)
+    app.connect('doctree-read', collapsePrereleases, priority=400)  # before the table of contents is built
