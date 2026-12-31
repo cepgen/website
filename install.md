@@ -85,12 +85,16 @@ A Fortran compiler (e.g. `gfortran`) is also recommended, although not required.
 If no Fortran compiler is found, CepGen is built without its Fortran-based components:
 
 - the [Fortran interface](/processes-devel.md#fortran-interface) for the development of new processes, and the `pptoff_f77` process ;
-- the Szczurek-Uleshchenko structure functions, and the PEGASUS $\alpha_S$ evolution algorithm ;
+- the Szczurek-Uleshchenko structure functions ;
 - the `CepGenGammaUPC` add-on, along with `CepGenPythia6` and `CepGenHerwig6` whenever these generators are to be built from their sources.
 ```
 
+```{versionchanged} 1.5.0
+The PEGASUS $\alpha_S$ evolution algorithm, used by default for all processes, is implemented in C++, and does not require a Fortran compiler anymore. It can also be used on multiple threads.
+```
+
 ````{warning}
-The PEGASUS algorithm being the default $\alpha_S$ modelling of all processes, a CepGen version built without Fortran compiler currently aborts at the start of any run, unless another one is specified in its steering card:
+In the 1.4.0 release, this default algorithm is not available without a Fortran compiler, and any run is aborted unless another one is specified in its steering card:
 
 ```python
 processParameters = cepgen.Parameters(
