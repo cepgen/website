@@ -451,6 +451,47 @@ F_2^{\rm tot}(\xbj,Q^2) = F_2^{\rm val}(\xbj,Q^2)+F_2^{\rm sea}(\xbj,Q^2)
 - [Module parameters](/raw-modules.md#strfunlhapdf)
 ````
 
+(lhapdf-grids)=
+
+#### LHAPDF structure functions grids
+
+```{versionadded} 1.5.0
+```
+
+````{note}
+- Legacy code: `406`
+- Structure functions modelled: \$F_2\$, \$F_L\$
+- Implementation: {cepgen}`cepgen::strfun::LHAPDFGrid`
+- [Module parameters](/raw-modules.md#strfunlhapdfGrid)
+````
+
+Unlike the interface described above, which computes \$F_2\$ from the parton densities, the `lhapdfGrid` module directly interpolates the $F_2$ and $F_L$ structure functions published as LHAPDF grids.
+It is part of the `CepGenLHAPDF` add-on, and requires a version 6 or above of LHAPDF.
+
+The following parameters are to be steered by the end user:
+
+- `gridSet`: name of the structure functions set (default: `CJ26_mHT-FpNC`) ;
+- `member`: member of this set (default: 0, i.e. its central value) ;
+- `f2Code`: index of $F_2$ in this set, usually 900 for the photon exchange only, or 908 for the full neutral current (default) ;
+- `flCode`: index of $F_L$ in this set, usually 901 for the photon exchange only, or 909 for the full neutral current (default). If set to 0, $F_L$ is computed from the $R$ ratio, as described at the top of this page.
+
+For instance:
+
+```python
+structureFunctions = cepgen.Module('lhapdfGrid',
+    gridSet = 'CJ26_mHT-FpNC',
+    f2Code = 908,
+    flCode = 909,
+)
+```
+
+The set has to be installed beforehand, in a directory listed in the `LHAPDF_DATA_PATH` environment variable.
+The run is aborted if one of the requested structure functions is not defined, or left empty in this set.
+
+```{important}
+Both structure functions are set to 0 outside the $(\xbj,Q^2)$ range covered by the grid, i.e. without any extrapolation to the low-$Q^2$ region.
+```
+
 #### APFEL++ interface
 
 ````{note}
