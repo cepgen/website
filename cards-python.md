@@ -203,7 +203,7 @@ The kinematics phase space to be used in the integration and events production c
 
 - `mx`: outgoing excited proton mass range definition,
 
-- `xi`: outgoing proton fractional longitudinal momentum loss $\xi = \Delta p/p$.
+- `xi`: fractional longitudinal momentum loss $\xi = \Delta p/p$ of the two outgoing beam particles (or dissociated systems), as described [below](#xi-cuts).
 
   ```{versionadded} 0.9.2
   ```
@@ -226,6 +226,25 @@ outKinematics = cepgen.Parameters(
 ```{versionchanged} 1.4.0
 The general cuts listed above are applied to the central particles as produced by the process, i.e. **before** any [event modification algorithm](/event-modifiers.md) (particles decay, final state radiation, mass smearing, ...).
 Only the particle-specific `cuts` are applied **after** these algorithms, and therefore also account for the decay products.
+```
+
+(xi-cuts)=
+
+#### Fractional momentum loss of the beam particles
+
+The `xi` range is useful for instance to reproduce the acceptance of forward proton spectrometers.
+It can be specified either as a single range, applied to both beams, or as one range for the positive-z, followed by one for the negative-z beam:
+
+```python
+xi = (0.02, 0.15)                 # same range for both beams
+xi = ((0.02, 0.15), (0.03, 0.2))  # positive-z, then negative-z beam
+xi = ((0.02, 0.15), (0., 1.))     # selection on the positive-z beam only
+```
+
+```{versionchanged} 1.5.0
+Separate ranges can be specified for the two beams.
+This selection is also applied to the beam particles scattered elastically, for which it was previously ignored: the cross sections obtained with this cut are therefore lower than in the earlier versions for elastic, and single-dissociative processes.
+For a dissociated beam, it is evaluated for the whole outgoing system, instead of each of its fragments.
 ```
 
 (process-parameters)=

@@ -47,7 +47,7 @@ All keys currently handled by this parser are listed below, along with their def
 
 - `HADR` (or `EVMD`): Comma-separated list of hadronisation/[event modification algorithms](/event-modifiers.md)
 - `MXMN` & `MXMX` (default: `1.07` $=m_p+m _ {\pi^{0}}$ → `320.0`): Invariant mass range of proton remnants, in GeV/c²
-- `XIMN` & `XIMX` (default: `0.0` → `1.0`): Fractional longitudinal momentum loss $\xi = \Delta p/p$
+- `XIMN` & `XIMX` (default: `0.0` → `1.0`): Fractional longitudinal momentum loss $\xi = \Delta p/p$, for both outgoing beams
     ```{versionadded} 0.9.2
     ```
 
