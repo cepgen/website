@@ -180,7 +180,7 @@ latex_documents = [
 
 mathjax3_config = {
   'tex': {
-    'inlineMath': [["\\(","\\)"]],
+    'inlineMath': [["\\(","\\)"], ["$","$"]],  # the latter is used in bibliography titles
     'displayMath': [["\\[","\\]"]],
     'processEscapes': True,
     'macros': {
