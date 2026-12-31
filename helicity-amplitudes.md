@@ -6,7 +6,7 @@
 ```
 
 The two-photon pair production [factorised processes](/processes-central.md) can compute their central $\gamma\gamma\to X\bar X$ matrix element from a set of helicity amplitudes $\mathcal M_{\lambda_1\lambda_2;\lambda_3\lambda_4}$, where $\lambda_{1,2}$ are the polarisation states of the two incoming photons, and $\lambda_{3,4}$ the helicities of the two outgoing particles.
-This is achieved by selecting `method = 2` in the `processParameters` block, and is the default for the $\ggww$ and $\gg{ZZ}$ processes.
+This is achieved by selecting `method = 2` in the `processParameters` block, and is the default for the $\ggww$, $\gg{ZZ}$, and $\gg{\gamma Z}$ processes.
 
 Separating the amplitudes from the processes kinematics allows to swap the underlying physics model (e.g. for the inclusion of anomalous couplings) without any change to the phase space or to the parton fluxes, and to select individual polarisation states of the outgoing particles.
 
@@ -18,7 +18,7 @@ The squared matrix element is obtained by summing the squared amplitudes over th
 - for collinear photons, no transverse direction is privileged, and the squared amplitudes are averaged over the photons polarisation states.
 
 The QED amplitudes are coupling-stripped, and multiplied by the $N_c\left(4\pi\alpha Q^2\right)^2$ factor of the produced particle, with the electromagnetic coupling evaluated at the same scale as for the on-shell matrix element.
-The $W$ and $Z$ boson amplitudes already include their couplings.
+The $W$, $Z$, and $\gamma Z$ amplitudes already include their couplings.
 
 (available-models)=
 
@@ -30,18 +30,35 @@ The following ones are currently handled:
 - `fermionQED`, and `scalarQED` for the QED production of a pair of charged fermions, or scalars ;
 - `standardModel` for the tree-level $\ggww$ production ;
 - `W`, `Wbar`, `PhiW`, `PhiWbar`, `PhiB`, `PhiBbar`, `WB`, and `WbarB` for the anomalous $\ggww$ couplings described in {cite}`Nachtmann:2005en,Nachtmann:2005ep` ;
-- `dim6EFTww`, and `dim6EFTzz` for the dimension-6 anomalous quartic gauge couplings.
+- `dim6EFTww`, and `dim6EFTzz` for the dimension-6 anomalous quartic gauge couplings ;
+- `dim8EFTaz` for the dimension-8 anomalous $\gamma\gamma\gamma Z$ coupling.
 
 (anomalous-quartic-gauge-couplings)=
 
 ### Anomalous quartic gauge couplings
 
-For the latter two, the couplings $a_0^{W/Z}/\Lambda^2$ and $a_C^{W/Z}/\Lambda^2$ (in GeV¯²) are respectively steered through the `a0w`/`a0z`, and `acw`/`acz` parameters.
+For the `dim6EFTww` and `dim6EFTzz` models, the couplings $a_0^{W/Z}/\Lambda^2$ and $a_C^{W/Z}/\Lambda^2$ (in GeV¯²) are respectively steered through the `a0w`/`a0z`, and `acw`/`acz` parameters.
 In the $W^+W^-$ case, the `includeSM` boolean allows to switch on or off the standard model contribution, and its interference with the anomalous one.
+
+(anomalous-aaaz-coupling)=
+
+### Anomalous $\gamma\gamma\gamma Z$ coupling
+
+```{versionadded} 1.5.0
+```
+
+The `dim8EFTaz` model, used by the [$\gg{\gamma Z}$ process](/processes-central.md#gggz-process), implements the two dimension-8 operators described in {cite}`Baldenegro:2017aqt`:
+
+```{math}
+\mathcal L = \zeta~F^{\mu\nu}F_{\mu\nu}F^{\rho\sigma}Z_{\rho\sigma}
++ \tilde\zeta~F^{\mu\nu}\tilde F_{\mu\nu}F^{\rho\sigma}\tilde Z_{\rho\sigma}.
+```
+
+The $\zeta$ and $\tilde\zeta$ couplings (in GeV¯⁴) are respectively steered through the `zeta` and `zetaTilde` parameters, both set to 0 by default.
 
 ### Form factors
 
-Additionally, a `formFactor` can be specified to tame the growth of the anomalous amplitudes with the two-photon mass $W$. Two modellings are provided:
+For all these anomalous couplings models, a `formFactor` can additionally be specified to tame the growth of the anomalous amplitudes with the two-photon mass $W$. Two modellings are provided:
 
 - `dipole`, for a $a\to a/(1+W^2/\Lambda_{\rm cutoff}^2)^n$ scaling, with $\Lambda_{\rm cutoff}$ and $n$ the `scale` (in GeV) and `exponent` parameters ;
 - `sharp`, for a simple cut-off at $W$ = `scale`.

@@ -10,6 +10,7 @@ The processes built through the [MadGraph5_aMC@NLO interface](/processes-madgrap
 | [$\gg{S^+S^-}$](#ggss-process)         | [`pptoss`](/raw-modules.md#procpptoss)      | charged scalars                   | off-shell              |
 | [$\ggww$](#ggww-process)               | [`pptoww`](/raw-modules.md#procpptoww)      | $W^+W^-$                          | helicity amplitudes    |
 | [$\gg{ZZ}$](#ggzz-process)             | [`pptozz`](/raw-modules.md#procpptozz)      | $ZZ$ (anomalous couplings only)   | helicity amplitudes    |
+| [$\gg{\gamma Z}$](#gggz-process)       | [`pptogz`](/raw-modules.md#procpptogz)      | $\gamma Z$ (anomalous couplings only) | helicity amplitudes |
 | [$\gg{S}$](#ggs-process)               | [`pptos`](/raw-modules.md#procpptos)        | single neutral (pseudo)scalar, e.g. a Higgs boson | off-shell |
 
 For the production of lepton pairs, the full $2\to4$ matrix element of the [LPAIR process](/processes-lpair.md), which does not rely on any factorisation, may also be used.
@@ -182,6 +183,56 @@ Its matrix element is always computed from the [helicity amplitudes](/helicity-a
 
 - `model` ({cepgen}`cepgen::ParametersList`): [helicity amplitudes modelling](/helicity-amplitudes.md#available-models) to be used (default, and only model currently provided, is `dim6EFTzz`) ;
 - `polarisationStates`: as for the $\ggww$ process described above.
+
+(gggz-process)=
+
+## $\gg{\gamma Z}$ process
+
+```{versionadded} 1.5.0
+```
+
+The [`pptogz`](/raw-modules.md#procpptogz) process, implemented in the [`PhotonPhoton2GammaZ`](https://github.com/cepgen/cepgen/blob/main/CepGenProcesses/PhotonPhoton2GammaZ.cpp) object, describes the production of a photon and a $Z$ boson through an anomalous $\gamma\gamma\gamma Z$ coupling {cite}`Baldenegro:2017aqt`.
+Only this anomalous contribution is accounted for, without the loop-induced standard model one.
+
+Its matrix element is always computed from the [helicity amplitudes](/helicity-amplitudes.md), for either $\kt$-dependent or collinear photons, using the [`dim8EFTaz` model](/helicity-amplitudes.md#anomalous-aaaz-coupling).
+As the two couplings of this model are set to 0 by default, **at least one of them has to be specified** to obtain a non-zero cross section.
+
+For instance, for its elastic production in pp collisions at 13.6 TeV:
+
+```python
+import Config.Core as cepgen
+import Config.ktProcess_cfi as kt
+from Config.PDG_cfi import PDG
+
+process = kt.process.clone('pptogz',
+    processParameters = cepgen.Parameters(
+        mode = cepgen.ProcessMode.ElasticElastic,
+        model = cepgen.Module('dim8EFTaz',
+            zeta = 1.e-13,  # in GeV^-4
+        ),
+    ),
+    inKinematics = cepgen.Parameters(
+        pdgIds = (PDG.proton, PDG.proton),
+        sqrtS = 13.6e3,
+    ),
+    outKinematics = kt.process.outKinematics.clone(
+        qt = (0., 2.),
+        pt = (50.,),
+        invmass = (300., 2000.),
+        ptdiff = (0., 4000.),
+    ),
+)
+```
+
+```{validation} comparison_gammaz_
+:collapsed:
+:title: Validation: kt-dependent and collinear photons, for various beams
+```
+
+### Process-specific options
+
+- `model` ({cepgen}`cepgen::ParametersList`): [helicity amplitudes modelling](/helicity-amplitudes.md#available-models) to be used (default, and only model currently provided, is `dim8EFTaz`) ;
+- `polarisationStates` ({cepgen}`cepgen::ParametersList`): list of polarisations (`-1`, `0`, and `1`) of the $Z$ boson to be accounted for, through its `W2` attribute (default: all of them). For instance, `cepgen.Parameters(W2 = [0])` only selects the longitudinal $Z$ bosons. The two transverse states of the photon are always included, and the integer modes of the $\ggww$ process are not supported.
 
 (ggs-process)=
 

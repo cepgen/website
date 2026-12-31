@@ -54,6 +54,18 @@ The $\kt$-factorised [$\gg{S^+S^-}$ process](processes-central.md#ggss-process) 
 ```{validation} comparison_slepton_kt_
 ```
 
+## Anomalous $\gamma Z$ production
+
+```{versionadded} 1.5.0
+```
+
+The elastic [$\gg{\gamma Z}$ process](processes-central.md#gggz-process) is compared for several beams configurations (pp, pPb, PbPb, ep) between its $\kt$-factorised version, used as a reference, and its collinear one (`pptogz:coll`), with a $\zeta=10^{-13}$ GeV¯⁴ coupling.
+The collinear fluxes are the $\kt$-integrated versions of the fluxes used for the reference.
+As collinear photons do not carry any transverse momentum, the transverse momentum and the acoplanarity of the $\gamma Z$ system are not expected to match.
+
+```{validation} comparison_gammaz_
+```
+
 ## Single scalar resonance
 
 ```{versionadded} 1.5.0
