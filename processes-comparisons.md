@@ -54,6 +54,17 @@ The $\kt$-factorised [$\gg{S^+S^-}$ process](processes-central.md#ggss-process) 
 ```{validation} comparison_slepton_kt_
 ```
 
+## Light-by-light scattering
+
+```{versionadded} 1.5.0
+```
+
+The elastic [$\gg{\gamma\gamma}$ process](processes-central.md#gggg-process) is compared for several beams configurations (pp, pPb, PbPb, ep) between its $\kt$-factorised version, used as a reference, and its collinear one (`pptopp:coll`), with the $\kt$-integrated versions of the same photon fluxes, and without any survival factor.
+As collinear photons do not carry any transverse momentum, the transverse momentum and the acoplanarity of the photon pair are not expected to match.
+
+```{validation} comparison_lightbylight_
+```
+
 ## Anomalous $\gamma Z$ production
 
 ```{versionadded} 1.5.0

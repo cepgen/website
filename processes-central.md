@@ -4,14 +4,15 @@ This page lists the [factorised processes](/processes-factorised.md) natively pr
 As all of them are built on the same formalism, they can be run with either collinear or $\kt$-dependent incoming partons, and with any of the parton fluxes listed there: only their central matrix element and the content of their central system are described below.
 The processes built through the [MadGraph5_aMC@NLO interface](/processes-madgraph.md) are also factorised processes, sharing the same steering.
 
-| Process                                | Name                                        | Central system                    | Default matrix element |
-| -------------------------------------- | ------------------------------------------- | --------------------------------- | ---------------------- |
+| Process                                | Name                                        | Central system                                    | Default matrix element |
+| -------------------------------------- | ------------------------------------------- | ------------------------------------------------- | ---------------------- |
 | [$\ggff$](#ggff-process)               | [`pptoff`](/raw-modules.md#procpptoff)      | charged leptons, quarks, or any charged fermion (quarks also from gluons or pomerons) | off-shell     |
-| [$\gg{S^+S^-}$](#ggss-process)         | [`pptoss`](/raw-modules.md#procpptoss)      | charged scalars                   | off-shell              |
-| [$\ggww$](#ggww-process)               | [`pptoww`](/raw-modules.md#procpptoww)      | $W^+W^-$                          | helicity amplitudes    |
-| [$\gg{ZZ}$](#ggzz-process)             | [`pptozz`](/raw-modules.md#procpptozz)      | $ZZ$ (anomalous couplings only)   | helicity amplitudes    |
-| [$\gg{\gamma Z}$](#gggz-process)       | [`pptogz`](/raw-modules.md#procpptogz)      | $\gamma Z$ (anomalous couplings only) | helicity amplitudes |
-| [$\gg{S}$](#ggs-process)               | [`pptos`](/raw-modules.md#procpptos)        | single neutral (pseudo)scalar, e.g. a Higgs boson | off-shell |
+| [$\gg{S^+S^-}$](#ggss-process)         | [`pptoss`](/raw-modules.md#procpptoss)      | charged scalars                                   | off-shell              |
+| [$\ggww$](#ggww-process)               | [`pptoww`](/raw-modules.md#procpptoww)      | $W^+W^-$                                          | helicity amplitudes    |
+| [$\gg{ZZ}$](#ggzz-process)             | [`pptozz`](/raw-modules.md#procpptozz)      | $ZZ$ (anomalous couplings only)                   | helicity amplitudes    |
+| [$\gg{\gamma Z}$](#gggz-process)       | [`pptogz`](/raw-modules.md#procpptogz)      | $\gamma Z$ (anomalous couplings only)             | helicity amplitudes    |
+| [$\gg{\gamma\gamma}$](#gggg-process)   | [`pptopp`](/raw-modules.md#procpptopp)      | $\gamma\gamma$ (light-by-light scattering)        | helicity amplitudes    |
+| [$\gg{S}$](#ggs-process)               | [`pptos`](/raw-modules.md#procpptos)        | single neutral (pseudo)scalar, e.g. a Higgs boson | off-shell              |
 
 For the production of lepton pairs, the full $2\to4$ matrix element of the [LPAIR process](/processes-lpair.md), which does not rely on any factorisation, may also be used.
 Any other factorised process may also be defined by the user, either in C++, or directly [in Python](/processes-devel.md#python-interface) for a quick prototyping, as illustrated with the on-shell $\ggll$ example process provided along with CepGen.
@@ -191,7 +192,7 @@ Its matrix element is always computed from the [helicity amplitudes](/helicity-a
 ```{versionadded} 1.5.0
 ```
 
-The [`pptogz`](/raw-modules.md#procpptogz) process, implemented in the [`PhotonPhoton2GammaZ`](https://github.com/cepgen/cepgen/blob/main/CepGenProcesses/PhotonPhoton2GammaZ.cpp) object, describes the production of a photon and a $Z$ boson through an anomalous $\gamma\gamma\gamma Z$ coupling {cite}`Baldenegro:2017aqt`.
+The [`pptogz`](/raw-modules.md#procpptogz) process, implemented in the [`PhotonPhoton2PhotonZ`](https://github.com/cepgen/cepgen/blob/main/CepGenProcesses/PhotonPhoton2PhotonZ.cpp) object, describes the production of a photon and a $Z$ boson through an anomalous $\gamma\gamma\gamma Z$ coupling {cite}`Baldenegro:2017aqt`.
 Only this anomalous contribution is accounted for, without the loop-induced standard model one.
 
 Its matrix element is always computed from the [helicity amplitudes](/helicity-amplitudes.md), for either $\kt$-dependent or collinear photons, using the [`dim8EFTaz` model](/helicity-amplitudes.md#anomalous-aaaz-coupling).
@@ -233,6 +234,77 @@ process = kt.process.clone('pptogz',
 
 - `model` ({cepgen}`cepgen::ParametersList`): [helicity amplitudes modelling](/helicity-amplitudes.md#available-models) to be used (default, and only model currently provided, is `dim8EFTaz`) ;
 - `polarisationStates` ({cepgen}`cepgen::ParametersList`): list of polarisations (`-1`, `0`, and `1`) of the $Z$ boson to be accounted for, through its `W2` attribute (default: all of them). For instance, `cepgen.Parameters(W2 = [0])` only selects the longitudinal $Z$ bosons. The two transverse states of the photon are always included, and the integer modes of the $\ggww$ process are not supported.
+
+(gggg-process)=
+
+## $\gg{\gamma\gamma}$ process (light-by-light scattering)
+
+```{versionadded} 1.5.0
+```
+
+The [`pptopp`](/raw-modules.md#procpptopp) process, implemented in the [`PhotonPhoton2PhotonPhoton`](https://github.com/cepgen/cepgen/blob/main/CepGenProcesses/PhotonPhoton2PhotonPhoton.cpp) object, describes the elastic scattering of two photons, as predicted at one loop in the standard model through the exchange of charged fermions, and $W$ bosons.
+
+Its matrix element is always computed from the [helicity amplitudes](/helicity-amplitudes.md), for either $\kt$-dependent or collinear photons, using the [`lightByLight` model](/helicity-amplitudes.md#light-by-light).
+The symmetry factor of 1/2 for the two identical outgoing photons is included.
+
+For instance, for its elastic production in pp collisions at 13.6 TeV:
+
+```python
+import Config.Core as cepgen
+import Config.ktProcess_cfi as kt
+from Config.PDG_cfi import PDG
+
+process = kt.process.clone('pptopp',
+    processParameters = cepgen.Parameters(
+        mode = cepgen.ProcessMode.ElasticElastic,
+    ),
+    inKinematics = cepgen.Parameters(
+        pdgIds = (PDG.proton, PDG.proton),
+        pz = (6800., 6800.),
+    ),
+    outKinematics = kt.process.outKinematics.clone(
+        qt = (0., 2.),
+        pt = (20.,),
+        rapidity = (-10., 10.),
+        invmass = (100., 2000.),
+        ptdiff = (0., 2000.),
+    ),
+)
+```
+
+A [full steering card](https://github.com/cepgen/cepgen/blob/main/Cards/pptopp_cfg.py) is also provided.
+
+For lead-lead collisions at 5.02 TeV per nucleon pair, the beams and phase space definitions become:
+
+```python
+inKinematics = cepgen.Parameters(
+    heavyIon1 = (208, 82),
+    heavyIon2 = (208, 82),
+    pz = (2510., 2510.),  # per nucleon
+    formFactors = [cepgen.Module('HeavyIonDipole'), cepgen.Module('HeavyIonDipole')],
+),
+outKinematics = kt.process.outKinematics.clone(
+    qt = (0., 0.5),
+    pt = (2.5,),
+    eta = (-2.37, 2.37),
+    invmass = (5., 200.),
+),
+```
+
+```{important}
+The ions form factors [have to be specified](/processes-factorised.md#heavy-ions-form-factors), as the proton ones are used otherwise.
+```
+
+```{validation} comparison_lightbylight_
+:collapsed:
+:title: Validation: kt-dependent and collinear photons, for various beams
+```
+
+### Process-specific options
+
+- `model` ({cepgen}`cepgen::ParametersList`): [helicity amplitudes modelling](/helicity-amplitudes.md#available-models) to be used (default, and only model currently provided, is `lightByLight`).
+
+All transverse polarisation states of the outgoing photons are accounted for, and cannot be selected individually.
 
 (ggs-process)=
 
