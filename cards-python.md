@@ -229,6 +229,11 @@ The general cuts listed above are applied to the central particles as produced b
 Only the particle-specific `cuts` are applied **after** these algorithms, and therefore also account for the decay products.
 ```
 
+```{versionchanged} 1.5.0
+If a process already handles the decay of a resonance, the latter is not accounted for in these cuts anymore: only its decay products are.
+Previously, the resonance was counted along with its decay products, e.g. in the invariant mass of the central system.
+```
+
 (xi-cuts)=
 
 #### Fractional momentum loss of the beam particles
