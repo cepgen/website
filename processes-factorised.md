@@ -132,6 +132,24 @@ Whenever unspecified, a default modelling is chosen according to the type of bea
 | proton, dissociative    | `BudnevInelastic`     | `EPAFlux` with inelastic nucleon form factors    |
 | heavy ion, elastic      | `ElasticHeavyIon`     | `EPAFlux` with heavy ion dipole form factors     |
 
+(heavy-ions-form-factors)=
+
+````{warning}
+For heavy ion beams, the form factors of the ions **have to be specified** in the incoming kinematics block:
+
+```python
+inKinematics = cepgen.Parameters(
+    heavyIon1 = (208, 82),
+    heavyIon2 = (208, 82),
+    pz = (2510., 2510.),  # per nucleon
+    formFactors = [cepgen.Module('HeavyIonDipole'), cepgen.Module('HeavyIonDipole')],
+)
+```
+
+The dipole form factors of the proton are otherwise used for both the beams, and their $\kt$-factorised fluxes (including the ones listed above, and in the `HeavyIonFlux` shortcuts).
+As they neglect the finite size of the ion, the cross sections are then largely overestimated, e.g. by a factor 4.5 for the production of muon pairs with $p_{\rm T}>4$ GeV and $m_{\mu\mu}>10$ GeV in 5.02 TeV PbPb collisions.
+````
+
 ```{warning}
 The default collinear flux for heavy ions is currently computed for the proton mass, and is not scaled by the squared charge $Z^2$ of the ion: the cross sections obtained with it are not properly normalised.
 For heavy ion beams, we recommend the use of a $\kt$-factorised process instead.

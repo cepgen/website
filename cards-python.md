@@ -187,6 +187,7 @@ Please update your scripts accordingly.
 ```
 
 Similarly, the `formFactors` attribute specifies the pair of [elastic form factors](/raw-modules.md#formfac) to use for the two beams, and `partonFluxes` the pair of [parton fluxes](/processes-factorised.md#parton-fluxes) for all factorised processes.
+For heavy ion beams, these form factors [have to be specified](/processes-factorised.md#heavy-ions-form-factors), as the proton ones are used by default.
 The `Config.ktFluxes_cff` and `Config.collinearFluxes_cff` fragments are collecting the most common definitions of the latter.
 
 ### `process.outKinematics` parameters block
