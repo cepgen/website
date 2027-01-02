@@ -1,0 +1,884 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="./" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Factorised processes: catalogue &#8212; CepGen  documentation</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=90905a2f556bf617f1a9" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=90905a2f556bf617f1a9" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=4418a689" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="_static/hacks.css?v=5fba7103" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="_static/scripts/fontawesome.js?digest=90905a2f556bf617f1a9"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=90905a2f556bf617f1a9" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=90905a2f556bf617f1a9" />
+
+    <script src="_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="_static/togglebutton.js?v=b8b12719"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>window.MathJax = {"tex": {"inlineMath": [["\\(", "\\)"], ["$", "$"]], "displayMath": [["\\[", "\\]"]], "processEscapes": true, "macros": {"Pom": "{\\rm I\\!P}", "Reg": "{\\rm I\\!R}", "gg": ["{\\gamma\\gamma\\rightarrow #1}", 1], "ggx": "{\\gg{X}}", "ggll": "{\\gg{\\ell^+\\ell^-}}", "ggff": "{\\gg{f\\bar f}}", "ggww": "{\\gg{W^+W^-}}", "kt": "{k_{\\rm T}}", "pt": "{p_{\\rm T}}", "tot": "{\\rm tot}", "vecqt": "{\\bf q_{\\rm T}}", "xbj": "{x_{\\rm Bj}}"}}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'processes-central';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="Validation" href="processes-comparisons.html" />
+    <link rel="prev" title="Factorised processes: formalism" href="processes-factorised.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="_static/searchtools.js"></script>
+    <script src="_static/language_data.js"></script>
+    <script src="searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search..."
+         aria-label="Search..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+<header id="pst-header" class="bd-header d-none" aria-hidden="true"></header>
+
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="index.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="_static/small-cepgen-logo.png" class="logo__image only-light" alt="CepGen  documentation - Home"/>
+    <img src="_static/small-cepgen-logo-dark.png" class="logo__image only-dark pst-js-only" alt="CepGen  documentation - Home"/>
+  
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Basics:</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference external" href="https://github.com/cepgen/cepgen/releases">Downloads</a></li>
+<li class="toctree-l1"><a class="reference internal" href="changelog.html">Changelog</a></li>
+<li class="toctree-l1"><a class="reference internal" href="install.html">Installation procedure</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usage.html">General usage</a></li>
+<li class="toctree-l1"><a class="reference internal" href="raw-modules.html">Modules parameters</a></li>
+<li class="toctree-l1"><a class="reference internal" href="zz-bibliography.html">Bibliography</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://cepgen.hepforge.org/docs">Reference</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Configuration:</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="cards-python.html">Python configurations</a></li>
+<li class="toctree-l1"><a class="reference internal" href="event.html">Event content definition</a></li>
+<li class="toctree-l1"><a class="reference internal" href="event-modifiers.html">Event modification algorithms</a></li>
+<li class="toctree-l1"><a class="reference internal" href="output-formats.html">Output formats</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Processes:</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="processes.html">General concepts</a></li>
+<li class="toctree-l1"><a class="reference internal" href="processes-lpair.html">LPAIR</a></li>
+<li class="toctree-l1"><a class="reference internal" href="processes-factorised.html">Factorised processes: formalism</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">Factorised processes: catalogue</a></li>
+<li class="toctree-l1"><a class="reference internal" href="processes-comparisons.html">Validation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="processes-devel.html">Development of new processes</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Advanced usage:</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="structure-functions.html">Structure functions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="survival-factors.html">Gap survival factors</a></li>
+<li class="toctree-l1"><a class="reference internal" href="helicity-amplitudes.html">Helicity amplitudes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="integrators.html">Monte Carlo numerical integrators</a></li>
+<li class="toctree-l1"><a class="reference internal" href="random-generators.html">Random number generators</a></li>
+<li class="toctree-l1"><a class="reference internal" href="processes-madgraph.html">MG5_aMC@NLO interface</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cards-lpair.html">LPAIR-like steering cards</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+<a href="https://github.com/cepgen/cepgen" target="_blank"
+   class="btn btn-sm btn-source-repository-button"
+   title="Source repository"
+   data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+
+</a>
+
+
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+  </ul>
+</div>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Factorised processes: catalogue</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#matrix-element-computation-methods">Matrix element computation methods</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ggff-process"><span class="math notranslate nohighlight">\(\ggff\)</span> process</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pomeron-induced-ff">Pomeron-induced quark pairs</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#process-specific-options">Process-specific options</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ggss-process"><span class="math notranslate nohighlight">\(\gg{S^+S^-}\)</span> process</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id4">Process-specific options</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ggww-process"><span class="math notranslate nohighlight">\(\ggww\)</span> process</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id7">Process-specific options</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ggzz-process"><span class="math notranslate nohighlight">\(\gg{ZZ}\)</span> process</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id10">Process-specific options</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#gggz-process"><span class="math notranslate nohighlight">\(\gg{\gamma Z}\)</span> process</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id12">Process-specific options</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#gggg-process"><span class="math notranslate nohighlight">\(\gg{\gamma\gamma}\)</span> process (light-by-light scattering)</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id13">Process-specific options</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ggs-process"><span class="math notranslate nohighlight">\(\gg{S}\)</span> process</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#mass-lineshape">Mass lineshape</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id14">Process-specific options</a></li>
+</ul>
+</li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section id="factorised-processes-catalogue">
+<h1>Factorised processes: catalogue<a class="headerlink" href="#factorised-processes-catalogue" title="Link to this heading">#</a></h1>
+<p>This page lists the <a class="reference internal" href="processes-factorised.html"><span class="std std-doc">factorised processes</span></a> natively provided by CepGen, describing the production of a pair of particles, or of a single resonance, from two colourless initiators: photons, and, for quark pairs, gluons or pomerons.
+As all of them are built on the same formalism, they can be run with either collinear or <span class="math notranslate nohighlight">\(\kt\)</span>-dependent incoming partons, and with any of the parton fluxes listed there: only their central matrix element and the content of their central system are described below.
+The processes built through the <a class="reference internal" href="processes-madgraph.html"><span class="std std-doc">MadGraph5_aMC&#64;NLO interface</span></a> are also factorised processes, sharing the same steering.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Process</p></th>
+<th class="head"><p>Name</p></th>
+<th class="head"><p>Central system</p></th>
+<th class="head"><p>Default matrix element</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><a class="reference internal" href="#ggff-process"><span class="math notranslate nohighlight">\(\ggff\)</span></a></p></td>
+<td><p><a class="reference internal" href="raw-modules.html#procpptoff"><span class="std std-ref"><code class="docutils literal notranslate"><span class="pre">pptoff</span></code></span></a></p></td>
+<td><p>charged leptons, quarks, or any charged fermion (quarks also from gluons or pomerons)</p></td>
+<td><p>off-shell</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#ggss-process"><span class="math notranslate nohighlight">\(\gg{S^+S^-}\)</span></a></p></td>
+<td><p><a class="reference internal" href="raw-modules.html#procpptoss"><span class="std std-ref"><code class="docutils literal notranslate"><span class="pre">pptoss</span></code></span></a></p></td>
+<td><p>charged scalars</p></td>
+<td><p>off-shell</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#ggww-process"><span class="math notranslate nohighlight">\(\ggww\)</span></a></p></td>
+<td><p><a class="reference internal" href="raw-modules.html#procpptoww"><span class="std std-ref"><code class="docutils literal notranslate"><span class="pre">pptoww</span></code></span></a></p></td>
+<td><p><span class="math notranslate nohighlight">\(W^+W^-\)</span></p></td>
+<td><p>helicity amplitudes</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#ggzz-process"><span class="math notranslate nohighlight">\(\gg{ZZ}\)</span></a></p></td>
+<td><p><a class="reference internal" href="raw-modules.html#procpptozz"><span class="std std-ref"><code class="docutils literal notranslate"><span class="pre">pptozz</span></code></span></a></p></td>
+<td><p><span class="math notranslate nohighlight">\(ZZ\)</span> (anomalous couplings only)</p></td>
+<td><p>helicity amplitudes</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#gggz-process"><span class="math notranslate nohighlight">\(\gg{\gamma Z}\)</span></a></p></td>
+<td><p><a class="reference internal" href="raw-modules.html#procpptogz"><span class="std std-ref"><code class="docutils literal notranslate"><span class="pre">pptogz</span></code></span></a></p></td>
+<td><p><span class="math notranslate nohighlight">\(\gamma Z\)</span> (anomalous couplings only)</p></td>
+<td><p>helicity amplitudes</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#gggg-process"><span class="math notranslate nohighlight">\(\gg{\gamma\gamma}\)</span></a></p></td>
+<td><p><a class="reference internal" href="raw-modules.html#procpptopp"><span class="std std-ref"><code class="docutils literal notranslate"><span class="pre">pptopp</span></code></span></a></p></td>
+<td><p><span class="math notranslate nohighlight">\(\gamma\gamma\)</span> (light-by-light scattering)</p></td>
+<td><p>helicity amplitudes</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#ggs-process"><span class="math notranslate nohighlight">\(\gg{S}\)</span></a></p></td>
+<td><p><a class="reference internal" href="raw-modules.html#procpptos"><span class="std std-ref"><code class="docutils literal notranslate"><span class="pre">pptos</span></code></span></a></p></td>
+<td><p>single neutral (pseudo)scalar, e.g. a Higgs boson</p></td>
+<td><p>off-shell</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>For the production of lepton pairs, the full <span class="math notranslate nohighlight">\(2\to4\)</span> matrix element of the <a class="reference internal" href="processes-lpair.html"><span class="std std-doc">LPAIR process</span></a>, which does not rely on any factorisation, may also be used.
+Any other factorised process may also be defined by the user, either in C++, or directly <a class="reference internal" href="processes-devel.html#python-interface"><span class="std std-ref">in Python</span></a> for a quick prototyping, as illustrated with the on-shell <span class="math notranslate nohighlight">\(\ggll\)</span> example process provided along with CepGen.</p>
+<section id="matrix-element-computation-methods">
+<h2>Matrix element computation methods<a class="headerlink" href="#matrix-element-computation-methods" title="Link to this heading">#</a></h2>
+<p>All the pair production processes share the same <code class="docutils literal notranslate"><span class="pre">method</span></code> (integer) parameter to select the definition of the central matrix element:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">0</span></code>: <strong>on-shell</strong> amplitude, evaluated for real incoming photons from the partonic Mandelstam variables <span class="math notranslate nohighlight">\(\hat s\)</span>, <span class="math notranslate nohighlight">\(\hat t\)</span>, and <span class="math notranslate nohighlight">\(\hat u\)</span>. It can be used in both factorisation schemes, the parton transverse momenta being only accounted for in the kinematics ;</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">1</span></code>: <strong>off-shell</strong> amplitude, accounting for the photons virtualities and transverse momenta in the matrix element itself. It is only defined for <span class="math notranslate nohighlight">\(\kt\)</span>-factorised partons ;</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">2</span></code>: <strong><a class="reference internal" href="helicity-amplitudes.html"><span class="std std-doc">helicity amplitudes</span></a></strong>, in which the squared matrix element is built from the amplitudes of all incoming photons and outgoing particles polarisation states, computed by an interchangeable physics model (e.g. standard model, or anomalous couplings). It is the only method supporting central systems made of two particles of different masses.</p></li>
+</ul>
+<p>The contributions of the various photon polarisation states in the off-shell matrix element can be weighted through the <code class="docutils literal notranslate"><span class="pre">offShellParameters</span></code> block, with its <code class="docutils literal notranslate"><span class="pre">termLL</span></code> (fully longitudinal), <code class="docutils literal notranslate"><span class="pre">termLT</span></code> (cross-polarisation), <code class="docutils literal notranslate"><span class="pre">termTT</span></code> (fully transverse), and <code class="docutils literal notranslate"><span class="pre">termtt</span></code> (transverse azimuthal correlation) relative weights, along with the <code class="docutils literal notranslate"><span class="pre">mat1</span></code> and <code class="docutils literal notranslate"><span class="pre">mat2</span></code> weights of the two diagrams in which the first or the second incoming parton splits into the pair.</p>
+</section>
+<section id="ggff-process">
+<span id="id1"></span><h2><span class="math notranslate nohighlight">\(\ggff\)</span> process<a class="headerlink" href="#ggff-process" title="Link to this heading">#</a></h2>
+<p>The photon transverse momentum-dependant description of this process was previously developed in <code class="docutils literal notranslate"><span class="pre">PPtoLL</span></code>, and described in <span class="bibtex-citation" id="id2">[<a class="reference internal" href="zz-bibliography.html#id13" title="Gustavo Gil da Silveira, Laurent Forthomme, Krzysztof Piotrzkowski, Wolfgang Schäfer, and Antoni Szczurek. Central $\mu ^+\mu ^-$ production via photon-photon fusion in proton-proton collisions with proton dissociation. JHEP, 1502:159, 2015. arXiv:1409.1541, doi:10.1007/JHEP02(2015)159.">GdSFP+15</a>]</span>.
+Since it now also supports the quark-antiquark production (thus all charged fermions), it is defined as the <a class="reference internal" href="raw-modules.html#procpptoff"><span class="std std-ref"><code class="docutils literal notranslate"><span class="pre">pptoff</span></code></span></a> process in CepGen, implemented in the <a class="reference external" href="https://github.com/cepgen/cepgen/blob/main/CepGenProcesses/ColourlessColourless2FF.cpp"><code class="docutils literal notranslate"><span class="pre">ColourlessColourless2FF</span></code></a> object.</p>
+<p>For quark pairs, a sum over the final state colours is applied on the photon-induced matrix element.
+The gluon-induced production of a quark pair is also handled when gluon fluxes are used (e.g. the <code class="docutils literal notranslate"><span class="pre">KMR</span></code> unintegrated gluon density, through the <code class="docutils literal notranslate"><span class="pre">ProtonFlux.GluonKMR</span></code> shortcut), the <span class="math notranslate nohighlight">\(4\pi\alpha_S/2\)</span> coupling of each gluon replacing the electromagnetic one.</p>
+<section id="pomeron-induced-ff">
+<span id="pomeron-induced-quark-pairs"></span><h3>Pomeron-induced quark pairs<a class="headerlink" href="#pomeron-induced-ff" title="Link to this heading">#</a></h3>
+<div class="versionadded">
+<p><span class="versionmodified added">Added in version 1.4.0.</span></p>
+</div>
+<p>Quark pairs may also be produced from the exchange of one or two pomerons, i.e. through the <span class="math notranslate nohighlight">\(\gamma\Pom\to q\bar q\)</span> and <span class="math notranslate nohighlight">\(\Pom\Pom\to q\bar q\)</span> subprocesses, by using the <a class="reference internal" href="processes-factorised.html#pomeron-flux"><span class="std std-ref"><span class="math notranslate nohighlight">\(\kt\)</span>-dependent pomeron flux</span></a> on one or both beams.
+Following the Donnachie-Landshoff picture <span class="bibtex-citation" id="id3">[<a class="reference internal" href="zz-bibliography.html#id44" title="A. Donnachie and P. V. Landshoff. Hard diffraction: production of high $p_\mathrm T$ jets, W or Z, and Drell-Yan pairs. Nucl. Phys., B303:634-652, 1988. doi:10.1016/0550-3213(88)90423-3.">DL88</a>]</span>, the pomeron is treated as a <span class="math notranslate nohighlight">\(C=+1\)</span>, isoscalar, photon-like object coupling to each quark through an effective squared coupling <span class="math notranslate nohighlight">\(\beta_{\Pom}^2\)</span>, provided by the flux itself:</p>
+<ul class="simple">
+<li><p>these modes are only defined for the off-shell matrix element (<code class="docutils literal notranslate"><span class="pre">method</span> <span class="pre">=</span> <span class="pre">1</span></code>), and for quark pairs. As for photon-photon collisions, the final state colours are summed over ;</p></li>
+<li><p>in the photon-pomeron case, only the diagram in which the photon splits into the quark pair is kept, the pomeron being exchanged between the other beam and one of the quarks. As a <span class="math notranslate nohighlight">\(C=+1\)</span> object, the pomeron couples with the same sign to the quark and to the antiquark, contrarily to a photon in the <span class="math notranslate nohighlight">\(\gamma\gamma\)</span> case. The <code class="docutils literal notranslate"><span class="pre">mat1</span></code> and <code class="docutils literal notranslate"><span class="pre">mat2</span></code> weights are summed into this single diagram ;</p></li>
+<li><p>a form factor <span class="math notranslate nohighlight">\(\left[\mu_0^2/(\mu_0^2+q^2)\right]^{p}\)</span> is applied to the squared pomeron-quark coupling, with <span class="math notranslate nohighlight">\(q^2\)</span> the virtuality of the least off-shell internal quark line, and <span class="math notranslate nohighlight">\(\mu_0\)</span> and <span class="math notranslate nohighlight">\(p\)</span> the <code class="docutils literal notranslate"><span class="pre">mu0</span></code> and <code class="docutils literal notranslate"><span class="pre">formFactorPower</span></code> parameters of the flux. It is applied once per incoming pomeron, as a global factor, preserving the cancellation between the two diagrams on which the <span class="math notranslate nohighlight">\(\kt\)</span>-factorised matrix element relies.</p></li>
+</ul>
+<p>For instance, the photon-pomeron production of a <span class="math notranslate nohighlight">\(c\bar c\)</span> pair at 13 TeV can be generated with:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">Config.Core</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">cepgen</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">Config.ktProcess_cfi</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">kt</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">Config.PDG_cfi</span><span class="w"> </span><span class="kn">import</span> <span class="n">PDG</span>
+
+<span class="n">process</span> <span class="o">=</span> <span class="n">kt</span><span class="o">.</span><span class="n">process</span><span class="o">.</span><span class="n">clone</span><span class="p">(</span><span class="s1">'pptoff'</span><span class="p">,</span>
+    <span class="n">processParameters</span> <span class="o">=</span> <span class="n">cepgen</span><span class="o">.</span><span class="n">Parameters</span><span class="p">(</span>
+        <span class="n">mode</span> <span class="o">=</span> <span class="n">cepgen</span><span class="o">.</span><span class="n">ProcessMode</span><span class="o">.</span><span class="n">ElasticElastic</span><span class="p">,</span>
+        <span class="n">pair</span> <span class="o">=</span> <span class="n">PDG</span><span class="o">.</span><span class="n">charm</span><span class="p">,</span>
+        <span class="n">method</span> <span class="o">=</span> <span class="mi">1</span><span class="p">,</span>  <span class="c1"># only the off-shell matrix element is defined for pomeron-initiated modes</span>
+    <span class="p">),</span>
+    <span class="n">inKinematics</span> <span class="o">=</span> <span class="n">cepgen</span><span class="o">.</span><span class="n">Parameters</span><span class="p">(</span>
+        <span class="n">pdgIds</span> <span class="o">=</span> <span class="p">(</span><span class="n">PDG</span><span class="o">.</span><span class="n">proton</span><span class="p">,</span> <span class="n">PDG</span><span class="o">.</span><span class="n">proton</span><span class="p">),</span>
+        <span class="n">pz</span> <span class="o">=</span> <span class="p">(</span><span class="mf">6500.</span><span class="p">,</span> <span class="mf">6500.</span><span class="p">),</span>
+        <span class="n">partonFluxes</span> <span class="o">=</span> <span class="p">(</span><span class="n">kt</span><span class="o">.</span><span class="n">ProtonFlux</span><span class="o">.</span><span class="n">PhotonElasticBudnev</span><span class="p">,</span> <span class="n">kt</span><span class="o">.</span><span class="n">ProtonFlux</span><span class="o">.</span><span class="n">PomeronElastic</span><span class="p">),</span>
+    <span class="p">),</span>
+    <span class="n">outKinematics</span> <span class="o">=</span> <span class="n">kt</span><span class="o">.</span><span class="n">process</span><span class="o">.</span><span class="n">outKinematics</span><span class="o">.</span><span class="n">clone</span><span class="p">(</span>
+        <span class="n">pt</span> <span class="o">=</span> <span class="p">(</span><span class="mf">3.</span><span class="p">,</span> <span class="mf">500.</span><span class="p">),</span>
+        <span class="n">qt</span> <span class="o">=</span> <span class="p">(</span><span class="mf">0.</span><span class="p">,</span> <span class="mf">50.</span><span class="p">),</span>
+        <span class="n">eta</span> <span class="o">=</span> <span class="p">(</span><span class="o">-</span><span class="mf">2.5</span><span class="p">,</span> <span class="mf">2.5</span><span class="p">),</span>
+    <span class="p">),</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+<p>With the <code class="docutils literal notranslate"><span class="pre">symmetrise</span></code> option of <a class="reference internal" href="processes-factorised.html#common-options"><span class="std std-ref">factorised processes</span></a> enabled, the two photon-pomeron and pomeron-photon orientations are both accounted for, and randomly mirrored at the event generation stage.
+The pomeron-pomeron production is obtained with a <code class="docutils literal notranslate"><span class="pre">(kt.ProtonFlux.PomeronElastic,</span> <span class="pre">kt.ProtonFlux.PomeronElastic)</span></code> pair of fluxes.
+The full steering card is <a class="reference external" href="https://github.com/cepgen/cepgen/blob/main/Cards/pptoqq_pomeron_cfg.py">also provided</a>.</p>
+<details class="cg-validation"><summary>Validation: photon-photon, photon-pomeron, and pomeron-pomeron quark pair productions</summary><p class="cg-validation-provenance">Produced by CepGen <a href="https://github.com/cepgen/cepgen/commit/92a5b4b7e3c86534056ad807010d6fecf3b29f3e"><code>92a5b4b7</code></a>, <a href="https://github.com/cepgen/cepgen/actions/runs/53305470776">CI run</a>, 2027-01-02 13:52 UTC.</p><div class="cg-validation-set mathjax_process"><p class="cg-validation-title">El. \(c\bar{c}\) prod. (13.6 TeV), \(p_{T}^{q} &gt; 3\) GeV, \(k_{T}\)</p><table class="cg-validation-samples"><thead><tr><th>Sample</th><th>Cross section (pb)</th></tr></thead><tbody><tr><td>\(\gamma\gamma\) (reference)</td><td>24.406 ± 0.17</td></tr><tr><td>\(\gamma IP\)</td><td>6993.9 ± 30</td></tr><tr><td>\(IPIP\)</td><td>16.98 ± 0.14</td></tr></tbody></table><div class="cg-validation-grid"><figure class="cg-validation-plot"><a href="_static/validation/comparison_qq_pomeron_kt_acop.pdf"><img src="_static/validation/comparison_qq_pomeron_kt_acop.png" loading="lazy" alt="\(1-|\Delta\phi(q\bar{q})/\pi|\)"></a><figcaption>\(1-|\Delta\phi(q\bar{q})/\pi|\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_qq_pomeron_kt_etalead.pdf"><img src="_static/validation/comparison_qq_pomeron_kt_etalead.png" loading="lazy" alt="\(\eta^{lead}\)"></a><figcaption>\(\eta^{lead}\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_qq_pomeron_kt_etasublead.pdf"><img src="_static/validation/comparison_qq_pomeron_kt_etasublead.png" loading="lazy" alt="\(\eta^{sublead}\)"></a><figcaption>\(\eta^{sublead}\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_qq_pomeron_kt_invmass.pdf"><img src="_static/validation/comparison_qq_pomeron_kt_invmass.png" loading="lazy" alt="\(m(q\bar{q})\) (GeV)"></a><figcaption>\(m(q\bar{q})\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_qq_pomeron_kt_ptlead.pdf"><img src="_static/validation/comparison_qq_pomeron_kt_ptlead.png" loading="lazy" alt="\(p_{T}^{lead}\) (GeV)"></a><figcaption>\(p_{T}^{lead}\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_qq_pomeron_kt_ptpair.pdf"><img src="_static/validation/comparison_qq_pomeron_kt_ptpair.png" loading="lazy" alt="\(p_{T}(q\bar{q})\) (GeV)"></a><figcaption>\(p_{T}(q\bar{q})\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_qq_pomeron_kt_ptsublead.pdf"><img src="_static/validation/comparison_qq_pomeron_kt_ptsublead.png" loading="lazy" alt="\(p_{T}^{sublead}\) (GeV)"></a><figcaption>\(p_{T}^{sublead}\) (GeV)</figcaption></figure></div></div></details></section>
+<section id="process-specific-options">
+<h3>Process-specific options<a class="headerlink" href="#process-specific-options" title="Link to this heading">#</a></h3>
+<ul>
+<li><p><code class="docutils literal notranslate"><span class="pre">method</span></code> (integer): one of the <a class="reference internal" href="#matrix-element-computation-methods"><span class="xref myst">matrix element computation methods</span></a> listed above (default: <code class="docutils literal notranslate"><span class="pre">1</span></code>) ;</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">pair</span></code> (integer/PDG): PDG identifier of the fermion pair to be produced in the final state. It can take the following values:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">PDG.electron</span> <span class="pre">:=</span> <span class="pre">11</span></code>: <span class="math notranslate nohighlight">\(e^+e^-\)</span> pair production</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">PDG.muon</span> <span class="pre">:=</span> <span class="pre">13</span></code>: <span class="math notranslate nohighlight">\(\mu^+\mu^-\)</span> pair production</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">PDG.tau</span> <span class="pre">:=</span> <span class="pre">15</span></code>: <span class="math notranslate nohighlight">\(\tau^+\tau^-\)</span> pair production</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">PDG.down</span></code>, <code class="docutils literal notranslate"><span class="pre">PDG.up</span></code>, <code class="docutils literal notranslate"><span class="pre">PDG.strange</span></code>, <code class="docutils literal notranslate"><span class="pre">PDG.charm</span></code>, <code class="docutils literal notranslate"><span class="pre">PDG.bottom</span></code>, <code class="docutils literal notranslate"><span class="pre">PDG.top</span></code> (or equivalently <code class="docutils literal notranslate"><span class="pre">1-6</span></code>): quark pair production.</p></li>
+</ul>
+<p>Any other charged fermion <a class="reference internal" href="cards-python.html#pdg-block"><span class="std std-ref">registered in the PDG library</span></a> may also be used, e.g. for the <a class="reference external" href="https://github.com/cepgen/cepgen/blob/main/Cards/pptocharginos_cfg.py">production of a chargino pair</a>.</p>
+</li>
+<li><p><code class="docutils literal notranslate"><span class="pre">model</span></code> (<a class="reference external" href="/docs/classcepgen_1_1ParametersList.html">cepgen::ParametersList</a>): <a class="reference internal" href="helicity-amplitudes.html#available-models"><span class="std std-ref">helicity amplitudes modelling</span></a>, only used for <code class="docutils literal notranslate"><span class="pre">method</span> <span class="pre">=</span> <span class="pre">2</span></code> (default: <code class="docutils literal notranslate"><span class="pre">fermionQED</span></code>).</p></li>
+</ul>
+</section>
+</section>
+<section id="ggss-process">
+<span id="gg-s-s-process"></span><h2><span class="math notranslate nohighlight">\(\gg{S^+S^-}\)</span> process<a class="headerlink" href="#ggss-process" title="Link to this heading">#</a></h2>
+<div class="versionadded">
+<p><span class="versionmodified added">Added in version 1.4.0.</span></p>
+</div>
+<p>The two-photon production of a pair of charged scalars, e.g. the sleptons expected in supersymmetric extensions of the standard model, is implemented as the <a class="reference internal" href="raw-modules.html#procpptoss"><span class="std std-ref"><code class="docutils literal notranslate"><span class="pre">pptoss</span></code></span></a> process, in the <a class="reference external" href="https://github.com/cepgen/cepgen/blob/main/CepGenProcesses/PhotonPhoton2SS.cpp"><code class="docutils literal notranslate"><span class="pre">PhotonPhoton2SS</span></code></a> object.</p>
+<p>The scalar particle has to be charged, massive, and <a class="reference internal" href="cards-python.html#pdg-block"><span class="std std-ref">registered in the PDG library</span></a>, for instance:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">Config.Core</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">cepgen</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">Config.ktProcess_cfi</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">kt</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">Config.PDG_cfi</span><span class="w"> </span><span class="kn">import</span> <span class="n">PDG</span><span class="p">,</span> <span class="n">registerParticle</span>
+
+<span class="n">registerParticle</span><span class="p">(</span><span class="mi">2000013</span><span class="p">,</span> <span class="s1">'smuon_R'</span><span class="p">,</span> <span class="n">mass</span><span class="o">=</span><span class="mf">100.</span><span class="p">,</span> <span class="n">charge</span><span class="o">=</span><span class="mf">1.</span><span class="p">,</span> <span class="n">colour</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">spin</span><span class="o">=</span><span class="mf">0.</span><span class="p">)</span>
+
+<span class="n">process</span> <span class="o">=</span> <span class="n">kt</span><span class="o">.</span><span class="n">process</span><span class="o">.</span><span class="n">clone</span><span class="p">(</span><span class="s1">'pptoss'</span><span class="p">,</span>
+    <span class="n">processParameters</span> <span class="o">=</span> <span class="n">cepgen</span><span class="o">.</span><span class="n">Parameters</span><span class="p">(</span>
+        <span class="n">mode</span> <span class="o">=</span> <span class="n">cepgen</span><span class="o">.</span><span class="n">ProcessMode</span><span class="o">.</span><span class="n">ElasticElastic</span><span class="p">,</span>
+        <span class="n">pair</span> <span class="o">=</span> <span class="n">PDG</span><span class="o">.</span><span class="n">smuon_R</span><span class="p">,</span>
+    <span class="p">),</span>
+    <span class="n">inKinematics</span> <span class="o">=</span> <span class="n">cepgen</span><span class="o">.</span><span class="n">Parameters</span><span class="p">(</span>
+        <span class="n">pdgIds</span> <span class="o">=</span> <span class="p">(</span><span class="n">PDG</span><span class="o">.</span><span class="n">proton</span><span class="p">,</span> <span class="n">PDG</span><span class="o">.</span><span class="n">proton</span><span class="p">),</span>
+        <span class="n">sqrtS</span> <span class="o">=</span> <span class="mf">14.e3</span><span class="p">,</span>
+    <span class="p">),</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+<p>Its distributions are <a class="reference internal" href="processes-comparisons.html#validation-scalar-pairs"><span class="std std-ref">validated</span></a> against the same process generated through the MadGraph5_aMC&#64;NLO interface.</p>
+<details class="cg-validation"><summary>Validation: comparison with MadGraph5_aMC@NLO</summary><p class="cg-validation-provenance">Produced by CepGen <a href="https://github.com/cepgen/cepgen/commit/92a5b4b7e3c86534056ad807010d6fecf3b29f3e"><code>92a5b4b7</code></a>, <a href="https://github.com/cepgen/cepgen/actions/runs/53305470776">CI run</a>, 2027-01-02 13:52 UTC.</p><div class="cg-validation-set mathjax_process"><p class="cg-validation-title">\(\mathrm{SD}^{+}\) \(\gamma\gamma \rightarrow \tilde{l}^{+}\tilde{l}^{-}\) (13.6 TeV), \(p_{T}^{\tilde{l}} &gt;\) 10 GeV, \(k_{T}\)</p><table class="cg-validation-samples"><thead><tr><th>Sample</th><th>Cross section (pb)</th></tr></thead><tbody><tr><td>pptoss (reference)</td><td>0.00098279 ± 1.2e-05</td></tr><tr><td>mg5_aMC</td><td>0.001144 ± 8.1e-06</td></tr></tbody></table><div class="cg-validation-grid"><figure class="cg-validation-plot"><a href="_static/validation/comparison_slepton_kt_acop.pdf"><img src="_static/validation/comparison_slepton_kt_acop.png" loading="lazy" alt="\(1-|\Delta\phi(\tilde{l}^{+}\tilde{l}^{-})/\pi|\)"></a><figcaption>\(1-|\Delta\phi(\tilde{l}^{+}\tilde{l}^{-})/\pi|\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_slepton_kt_etalead.pdf"><img src="_static/validation/comparison_slepton_kt_etalead.png" loading="lazy" alt="\(\eta^{lead}\)"></a><figcaption>\(\eta^{lead}\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_slepton_kt_etasublead.pdf"><img src="_static/validation/comparison_slepton_kt_etasublead.png" loading="lazy" alt="\(\eta^{sublead}\)"></a><figcaption>\(\eta^{sublead}\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_slepton_kt_invmass.pdf"><img src="_static/validation/comparison_slepton_kt_invmass.png" loading="lazy" alt="\(m(\tilde{l}^{+}\tilde{l}^{-})\) (GeV)"></a><figcaption>\(m(\tilde{l}^{+}\tilde{l}^{-})\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_slepton_kt_mx.pdf"><img src="_static/validation/comparison_slepton_kt_mx.png" loading="lazy" alt="\(M_{X}\) (GeV)"></a><figcaption>\(M_{X}\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_slepton_kt_ptlead.pdf"><img src="_static/validation/comparison_slepton_kt_ptlead.png" loading="lazy" alt="\(p_{T}^{lead}\) (GeV)"></a><figcaption>\(p_{T}^{lead}\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_slepton_kt_ptpair.pdf"><img src="_static/validation/comparison_slepton_kt_ptpair.png" loading="lazy" alt="\(p_{T}(\tilde{l}^{+}\tilde{l}^{-})\) (GeV)"></a><figcaption>\(p_{T}(\tilde{l}^{+}\tilde{l}^{-})\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_slepton_kt_ptsublead.pdf"><img src="_static/validation/comparison_slepton_kt_ptsublead.png" loading="lazy" alt="\(p_{T}^{sublead}\) (GeV)"></a><figcaption>\(p_{T}^{sublead}\) (GeV)</figcaption></figure></div><details class="cg-validation-chi2"><summary>\(\chi^2\) tests with respect to <em>pptoss</em> (values above 3 per degree of freedom highlighted)</summary><table><thead><tr><th>Distribution</th><th>Sample</th><th>\(\chi^2\)/ndf</th></tr></thead><tbody><tr><td>\(1-|\Delta\phi(\tilde{l}^{+}\tilde{l}^{-})/\pi|\)</td><td>mg5_aMC</td><td>97.3/50 = 1.95</td></tr><tr><td>\(\eta^{lead}\)</td><td>mg5_aMC</td><td>37.1/50 = 0.74</td></tr><tr><td>\(\eta^{sublead}\)</td><td>mg5_aMC</td><td>63.9/50 = 1.28</td></tr><tr><td>\(m(\tilde{l}^{+}\tilde{l}^{-})\) (GeV)</td><td>mg5_aMC</td><td>62.1/66 = 0.94</td></tr><tr><td>\(M_{X}\) (GeV)</td><td>mg5_aMC</td><td>55.2/49 = 1.13</td></tr><tr><td>\(p_{T}^{lead}\) (GeV)</td><td>mg5_aMC</td><td>47.9/48 = 1.00</td></tr><tr><td>\(p_{T}(\tilde{l}^{+}\tilde{l}^{-})\) (GeV)</td><td>mg5_aMC</td><td>42.6/50 = 0.85</td></tr><tr><td>\(p_{T}^{sublead}\) (GeV)</td><td>mg5_aMC</td><td>50.3/48 = 1.05</td></tr></tbody></table></details></div></details><section id="id4">
+<h3>Process-specific options<a class="headerlink" href="#id4" title="Link to this heading">#</a></h3>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">method</span></code> (integer): as for the <span class="math notranslate nohighlight">\(\ggff\)</span> process described above ;</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">pair</span></code> (integer/PDG): PDG identifier of the scalar pair to be produced in the final state ;</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">model</span></code> (<a class="reference external" href="/docs/classcepgen_1_1ParametersList.html">cepgen::ParametersList</a>): <a class="reference internal" href="helicity-amplitudes.html#available-models"><span class="std std-ref">helicity amplitudes modelling</span></a>, only used for <code class="docutils literal notranslate"><span class="pre">method</span> <span class="pre">=</span> <span class="pre">2</span></code> (default: <code class="docutils literal notranslate"><span class="pre">scalarQED</span></code>).</p></li>
+</ul>
+</section>
+</section>
+<section id="ggww-process">
+<span id="id5"></span><h2><span class="math notranslate nohighlight">\(\ggww\)</span> process<a class="headerlink" href="#ggww-process" title="Link to this heading">#</a></h2>
+<p>The two-photon production of gauge boson pairs process, i.e. <span class="math notranslate nohighlight">\(pp \rightarrow p^{(\ast)}(\ggww)p^{(\ast)}\)</span>, is implemented as the <a class="reference internal" href="raw-modules.html#procpptoww"><span class="std std-ref"><code class="docutils literal notranslate"><span class="pre">pptoww</span></code></span></a> process, in the <a class="reference external" href="https://github.com/cepgen/cepgen/blob/main/CepGenProcesses/PhotonPhoton2WW.cpp"><code class="docutils literal notranslate"><span class="pre">PhotonPhoton2WW</span></code></a> object, featuring the on-shell and off-shell matrix elements reviewed in <span class="bibtex-citation" id="id6">[<a class="reference internal" href="zz-bibliography.html#id14" title="Marta Łuszczak, Wolfgang Schäfer, and Antoni Szczurek. Production of $W^+ W^-$ pairs via $\gamma ^*\gamma ^* \to W^+ W^-$ subprocess with photon transverse momenta. JHEP, 05:064, 2018. arXiv:1802.03244, doi:10.1007/JHEP05(2018)064.">LuszczakSchaferS18</a>]</span>.</p>
+<section id="id7">
+<h3>Process-specific options<a class="headerlink" href="#id7" title="Link to this heading">#</a></h3>
+<ul>
+<li><p><code class="docutils literal notranslate"><span class="pre">method</span></code> (integer): switch between the two matrix element definitions:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">0</span></code>: on-shell amplitude <span class="bibtex-citation" id="id8">[<a class="reference internal" href="zz-bibliography.html#id12" title="Ansgar Denner, S. Dittmaier, and R. Schuster. Radiative corrections to $\gamma \gamma \to W^+ W^-$ in the electroweak standard model. Nucl. Phys., B452:80-108, 1995. arXiv:hep-ph/9503442, doi:10.1016/0550-3213(95)00344-R.">DDS95</a>]</span>,</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">2</span></code>: off-shell amplitude <span class="bibtex-citation" id="id9">[<a class="reference internal" href="zz-bibliography.html#id16" title="O. Nachtmann, F. Nagel, M. Pospischil, and A. Utermann. Effective-Lagrangian approach to $\gamma \gamma \to W^+W^-$. II. Results and comparison with $e^+e^-\to W^+W^-$. Eur. Phys. J., C46:93-105, 2006. arXiv:hep-ph/0508133, doi:10.1140/epjc/s2006-02474-1.">NNPU06a</a>, <a class="reference internal" href="zz-bibliography.html#id15" title="O. Nachtmann, F. Nagel, M. Pospischil, and A. Utermann. Effective-Lagrangian approach to $\gamma \gamma \to W^+W^-$. I. Couplings and amplitudes. Eur. Phys. J., C45:679-691, 2006. arXiv:hep-ph/0508132, doi:10.1140/epjc/s2005-02450-3.">NNPU06b</a>]</span>, computed from the <a class="reference internal" href="helicity-amplitudes.html"><span class="std std-doc">helicity amplitudes</span></a> (default value).</p></li>
+</ul>
+</li>
+<li><p><code class="docutils literal notranslate"><span class="pre">model</span></code> (<a class="reference external" href="/docs/classcepgen_1_1ParametersList.html">cepgen::ParametersList</a>): <a class="reference internal" href="helicity-amplitudes.html#available-models"><span class="std std-ref">helicity amplitudes modelling</span></a> to be used, only for the latter method (default is <code class="docutils literal notranslate"><span class="pre">standardModel</span></code>, other models allowing to study anomalous couplings) ;</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">polarisationStates</span></code> (int): switch between all combinations of polarisation states to be included in the matrix element. It can take the following values:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">0</span></code>: all contributions,</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">1</span></code>: longitudinal-longitudinal,</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">2</span></code>: longitudinal-transverse,</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">3</span></code>: transverse-longitudinal,</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">4</span></code>: transverse-transverse.</p></li>
+</ul>
+<p>Alternatively, a parameters block may be used to specify the list of polarisations (<code class="docutils literal notranslate"><span class="pre">-1</span></code>, <code class="docutils literal notranslate"><span class="pre">0</span></code>, and <code class="docutils literal notranslate"><span class="pre">1</span></code>) for each of the two bosons, through its <code class="docutils literal notranslate"><span class="pre">W1</span></code> and <code class="docutils literal notranslate"><span class="pre">W2</span></code> attributes (see <a class="reference internal" href="helicity-amplitudes.html#polarisation-states"><span class="std std-ref">this example</span></a>).</p>
+</li>
+</ul>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Prior to version 1.4.0, the off-shell amplitude was selected with <code class="docutils literal notranslate"><span class="pre">method</span> <span class="pre">=</span> <span class="pre">1</span></code>.
+This value is still properly parsed for legacy configurations, but we encourage you to update your scripts accordingly.</p>
+</div>
+<p>Example steering cards are provided for the <a class="reference external" href="https://github.com/cepgen/cepgen/blob/main/Cards/pptoww_cfg.py"><span class="math notranslate nohighlight">\(\kt\)</span>-factorised</a>, and <a class="reference external" href="https://github.com/cepgen/cepgen/blob/main/Cards/pptoww_coll_cfg.py">collinear</a> cases.</p>
+</section>
+</section>
+<section id="ggzz-process">
+<span id="gg-zz-process"></span><h2><span class="math notranslate nohighlight">\(\gg{ZZ}\)</span> process<a class="headerlink" href="#ggzz-process" title="Link to this heading">#</a></h2>
+<div class="versionadded">
+<p><span class="versionmodified added">Added in version 1.4.0.</span></p>
+</div>
+<p>As this process is forbidden at tree level in the standard model, the <a class="reference internal" href="raw-modules.html#procpptozz"><span class="std std-ref"><code class="docutils literal notranslate"><span class="pre">pptozz</span></code></span></a> process, implemented in the <a class="reference external" href="https://github.com/cepgen/cepgen/blob/main/CepGenProcesses/PhotonPhoton2ZZ.cpp"><code class="docutils literal notranslate"><span class="pre">PhotonPhoton2ZZ</span></code></a> object, only accounts for the contribution of anomalous quartic gauge couplings.
+Its matrix element is always computed from the <a class="reference internal" href="helicity-amplitudes.html"><span class="std std-doc">helicity amplitudes</span></a>, and full steering cards are provided for the study of <a class="reference internal" href="helicity-amplitudes.html#anomalous-quartic-gauge-couplings"><span class="std std-ref">anomalous couplings</span></a>.</p>
+<section id="id10">
+<h3>Process-specific options<a class="headerlink" href="#id10" title="Link to this heading">#</a></h3>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">model</span></code> (<a class="reference external" href="/docs/classcepgen_1_1ParametersList.html">cepgen::ParametersList</a>): <a class="reference internal" href="helicity-amplitudes.html#available-models"><span class="std std-ref">helicity amplitudes modelling</span></a> to be used (default, and only model currently provided, is <code class="docutils literal notranslate"><span class="pre">dim6EFTzz</span></code>) ;</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">polarisationStates</span></code>: as for the <span class="math notranslate nohighlight">\(\ggww\)</span> process described above.</p></li>
+</ul>
+</section>
+</section>
+<section id="gggz-process">
+<span id="gg-gamma-z-process"></span><h2><span class="math notranslate nohighlight">\(\gg{\gamma Z}\)</span> process<a class="headerlink" href="#gggz-process" title="Link to this heading">#</a></h2>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>New in the <code class="docutils literal notranslate"><span class="pre">main</span></code> development branch, not yet released.</p>
+</div>
+<p>The <a class="reference internal" href="raw-modules.html#procpptogz"><span class="std std-ref"><code class="docutils literal notranslate"><span class="pre">pptogz</span></code></span></a> process, implemented in the <a class="reference external" href="https://github.com/cepgen/cepgen/blob/main/CepGenProcesses/PhotonPhoton2PhotonZ.cpp"><code class="docutils literal notranslate"><span class="pre">PhotonPhoton2PhotonZ</span></code></a> object, describes the production of a photon and a <span class="math notranslate nohighlight">\(Z\)</span> boson through an anomalous <span class="math notranslate nohighlight">\(\gamma\gamma\gamma Z\)</span> coupling <span class="bibtex-citation" id="id11">[<a class="reference internal" href="zz-bibliography.html#id47" title="C. Baldenegro, S. Fichet, G. von Gersdorff, and C. Royon. Probing the anomalous $\gamma \gamma \gamma Z$ coupling at the LHC with proton tagging. JHEP, 06:142, 2017. arXiv:1703.10600, doi:10.1007/JHEP06(2017)142.">BFvGR17</a>]</span>.
+Only this anomalous contribution is accounted for, without the loop-induced standard model one.</p>
+<p>Its matrix element is always computed from the <a class="reference internal" href="helicity-amplitudes.html"><span class="std std-doc">helicity amplitudes</span></a>, for either <span class="math notranslate nohighlight">\(\kt\)</span>-dependent or collinear photons, using the <a class="reference internal" href="helicity-amplitudes.html#anomalous-aaaz-coupling"><span class="std std-ref"><code class="docutils literal notranslate"><span class="pre">dim8EFTaz</span></code> model</span></a>.
+As the two couplings of this model are set to 0 by default, <strong>at least one of them has to be specified</strong> to obtain a non-zero cross section.</p>
+<p>For instance, for its elastic production in pp collisions at 13.6 TeV:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">Config.Core</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">cepgen</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">Config.ktProcess_cfi</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">kt</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">Config.PDG_cfi</span><span class="w"> </span><span class="kn">import</span> <span class="n">PDG</span>
+
+<span class="n">process</span> <span class="o">=</span> <span class="n">kt</span><span class="o">.</span><span class="n">process</span><span class="o">.</span><span class="n">clone</span><span class="p">(</span><span class="s1">'pptogz'</span><span class="p">,</span>
+    <span class="n">processParameters</span> <span class="o">=</span> <span class="n">cepgen</span><span class="o">.</span><span class="n">Parameters</span><span class="p">(</span>
+        <span class="n">mode</span> <span class="o">=</span> <span class="n">cepgen</span><span class="o">.</span><span class="n">ProcessMode</span><span class="o">.</span><span class="n">ElasticElastic</span><span class="p">,</span>
+        <span class="n">model</span> <span class="o">=</span> <span class="n">cepgen</span><span class="o">.</span><span class="n">Module</span><span class="p">(</span><span class="s1">'dim8EFTaz'</span><span class="p">,</span>
+            <span class="n">zeta</span> <span class="o">=</span> <span class="mf">1.e-13</span><span class="p">,</span>  <span class="c1"># in GeV^-4</span>
+        <span class="p">),</span>
+    <span class="p">),</span>
+    <span class="n">inKinematics</span> <span class="o">=</span> <span class="n">cepgen</span><span class="o">.</span><span class="n">Parameters</span><span class="p">(</span>
+        <span class="n">pdgIds</span> <span class="o">=</span> <span class="p">(</span><span class="n">PDG</span><span class="o">.</span><span class="n">proton</span><span class="p">,</span> <span class="n">PDG</span><span class="o">.</span><span class="n">proton</span><span class="p">),</span>
+        <span class="n">sqrtS</span> <span class="o">=</span> <span class="mf">13.6e3</span><span class="p">,</span>
+    <span class="p">),</span>
+    <span class="n">outKinematics</span> <span class="o">=</span> <span class="n">kt</span><span class="o">.</span><span class="n">process</span><span class="o">.</span><span class="n">outKinematics</span><span class="o">.</span><span class="n">clone</span><span class="p">(</span>
+        <span class="n">qt</span> <span class="o">=</span> <span class="p">(</span><span class="mf">0.</span><span class="p">,</span> <span class="mf">2.</span><span class="p">),</span>
+        <span class="n">pt</span> <span class="o">=</span> <span class="p">(</span><span class="mf">50.</span><span class="p">,),</span>
+        <span class="n">invmass</span> <span class="o">=</span> <span class="p">(</span><span class="mf">300.</span><span class="p">,</span> <span class="mf">2000.</span><span class="p">),</span>
+        <span class="n">ptdiff</span> <span class="o">=</span> <span class="p">(</span><span class="mf">0.</span><span class="p">,</span> <span class="mf">4000.</span><span class="p">),</span>
+    <span class="p">),</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+<details class="cg-validation"><summary>Validation: kt-dependent and collinear photons, for various beams</summary><p class="cg-validation-provenance">Produced by CepGen <a href="https://github.com/cepgen/cepgen/commit/92a5b4b7e3c86534056ad807010d6fecf3b29f3e"><code>92a5b4b7</code></a>, <a href="https://github.com/cepgen/cepgen/actions/runs/53305470776">CI run</a>, 2027-01-02 13:52 UTC.</p><div class="cg-validation-set mathjax_process"><p class="cg-validation-title">PbPb, 5.36 TeV, elastic \(\gamma\gamma \rightarrow \gamma Z\), \(\zeta\) = 1e-13, \(\tilde{\zeta}\) = 0 GeV\(^{-4}\)</p><table class="cg-validation-samples"><thead><tr><th>Sample</th><th>Cross section (pb)</th></tr></thead><tbody><tr><td>pptogz (reference)</td><td>0.0010236 ± 5.4e-06</td></tr><tr><td>pptogz:coll</td><td>0.0010261 ± 2.4e-06</td></tr></tbody></table><div class="cg-validation-grid"><figure class="cg-validation-plot"><a href="_static/validation/comparison_gammaz_PbPb_acop.pdf"><img src="_static/validation/comparison_gammaz_PbPb_acop.png" loading="lazy" alt="\(1-|\Delta\phi(\gamma,Z)/\pi|\)"></a><figcaption>\(1-|\Delta\phi(\gamma,Z)/\pi|\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_gammaz_PbPb_costhstar.pdf"><img src="_static/validation/comparison_gammaz_PbPb_costhstar.png" loading="lazy" alt="\(cos(\theta^{*}_{\gamma})\)"></a><figcaption>\(cos(\theta^{*}_{\gamma})\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_gammaz_PbPb_etagamma.pdf"><img src="_static/validation/comparison_gammaz_PbPb_etagamma.png" loading="lazy" alt="\(\eta(\gamma)\)"></a><figcaption>\(\eta(\gamma)\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_gammaz_PbPb_invmass.pdf"><img src="_static/validation/comparison_gammaz_PbPb_invmass.png" loading="lazy" alt="\(m(\gamma Z)\) (GeV)"></a><figcaption>\(m(\gamma Z)\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_gammaz_PbPb_ptgamma.pdf"><img src="_static/validation/comparison_gammaz_PbPb_ptgamma.png" loading="lazy" alt="\(p_{T}(\gamma)\) (GeV)"></a><figcaption>\(p_{T}(\gamma)\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_gammaz_PbPb_ptpair.pdf"><img src="_static/validation/comparison_gammaz_PbPb_ptpair.png" loading="lazy" alt="\(p_{T}(\gamma Z)\) (GeV)"></a><figcaption>\(p_{T}(\gamma Z)\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_gammaz_PbPb_ypair.pdf"><img src="_static/validation/comparison_gammaz_PbPb_ypair.png" loading="lazy" alt="\(y(\gamma Z)\)"></a><figcaption>\(y(\gamma Z)\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_gammaz_PbPb_yz.pdf"><img src="_static/validation/comparison_gammaz_PbPb_yz.png" loading="lazy" alt="\(y(Z)\)"></a><figcaption>\(y(Z)\)</figcaption></figure></div><details class="cg-validation-chi2"><summary>\(\chi^2\) tests with respect to <em>pptogz</em> (values above 3 per degree of freedom highlighted)</summary><table><thead><tr><th>Distribution</th><th>Sample</th><th>\(\chi^2\)/ndf</th></tr></thead><tbody><tr class="cg-validation-warning"><td>\(1-|\Delta\phi(\gamma,Z)/\pi|\)</td><td>pptogz:coll</td><td>5.61e+03/23 = 243.76</td></tr><tr><td>\(cos(\theta^{*}_{\gamma})\)</td><td>pptogz:coll</td><td>63.2/40 = 1.58</td></tr><tr><td>\(\eta(\gamma)\)</td><td>pptogz:coll</td><td>36.8/36 = 1.02</td></tr><tr><td>\(m(\gamma Z)\) (GeV)</td><td>pptogz:coll</td><td>40.3/49 = 0.82</td></tr><tr><td>\(p_{T}(\gamma)\) (GeV)</td><td>pptogz:coll</td><td>47.7/43 = 1.11</td></tr><tr class="cg-validation-warning"><td>\(p_{T}(\gamma Z)\) (GeV)</td><td>pptogz:coll</td><td>1.96e+04/50 = 392.52</td></tr><tr><td>\(y(\gamma Z)\)</td><td>pptogz:coll</td><td>17.3/22 = 0.78</td></tr><tr><td>\(y(Z)\)</td><td>pptogz:coll</td><td>21.9/25 = 0.88</td></tr></tbody></table></details></div><div class="cg-validation-set mathjax_process"><p class="cg-validation-title">ep, 50 GeV \(\times\) 7 TeV, elastic \(\gamma\gamma \rightarrow \gamma Z\), \(\zeta\) = 1e-13, \(\tilde{\zeta}\) = 0 GeV\(^{-4}\)</p><table class="cg-validation-samples"><thead><tr><th>Sample</th><th>Cross section (pb)</th></tr></thead><tbody><tr><td>pptogz (reference)</td><td>5.5435e-07 ± 3.9e-09</td></tr><tr><td>pptogz:coll</td><td>5.5363e-07 ± 2.7e-09</td></tr></tbody></table><div class="cg-validation-grid"><figure class="cg-validation-plot"><a href="_static/validation/comparison_gammaz_ep_acop.pdf"><img src="_static/validation/comparison_gammaz_ep_acop.png" loading="lazy" alt="\(1-|\Delta\phi(\gamma,Z)/\pi|\)"></a><figcaption>\(1-|\Delta\phi(\gamma,Z)/\pi|\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_gammaz_ep_costhstar.pdf"><img src="_static/validation/comparison_gammaz_ep_costhstar.png" loading="lazy" alt="\(cos(\theta^{*}_{\gamma})\)"></a><figcaption>\(cos(\theta^{*}_{\gamma})\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_gammaz_ep_etagamma.pdf"><img src="_static/validation/comparison_gammaz_ep_etagamma.png" loading="lazy" alt="\(\eta(\gamma)\)"></a><figcaption>\(\eta(\gamma)\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_gammaz_ep_invmass.pdf"><img src="_static/validation/comparison_gammaz_ep_invmass.png" loading="lazy" alt="\(m(\gamma Z)\) (GeV)"></a><figcaption>\(m(\gamma Z)\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_gammaz_ep_ptgamma.pdf"><img src="_static/validation/comparison_gammaz_ep_ptgamma.png" loading="lazy" alt="\(p_{T}(\gamma)\) (GeV)"></a><figcaption>\(p_{T}(\gamma)\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_gammaz_ep_ptpair.pdf"><img src="_static/validation/comparison_gammaz_ep_ptpair.png" loading="lazy" alt="\(p_{T}(\gamma Z)\) (GeV)"></a><figcaption>\(p_{T}(\gamma Z)\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_gammaz_ep_ypair.pdf"><img src="_static/validation/comparison_gammaz_ep_ypair.png" loading="lazy" alt="\(y(\gamma Z)\)"></a><figcaption>\(y(\gamma Z)\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_gammaz_ep_yz.pdf"><img src="_static/validation/comparison_gammaz_ep_yz.png" loading="lazy" alt="\(y(Z)\)"></a><figcaption>\(y(Z)\)</figcaption></figure></div><details class="cg-validation-chi2"><summary>\(\chi^2\) tests with respect to <em>pptogz</em> (values above 3 per degree of freedom highlighted)</summary><table><thead><tr><th>Distribution</th><th>Sample</th><th>\(\chi^2\)/ndf</th></tr></thead><tbody><tr class="cg-validation-warning"><td>\(1-|\Delta\phi(\gamma,Z)/\pi|\)</td><td>pptogz:coll</td><td>1.14e+04/50 = 227.56</td></tr><tr><td>\(cos(\theta^{*}_{\gamma})\)</td><td>pptogz:coll</td><td>34.4/40 = 0.86</td></tr><tr><td>\(\eta(\gamma)\)</td><td>pptogz:coll</td><td>30.6/36 = 0.85</td></tr><tr><td>\(m(\gamma Z)\) (GeV)</td><td>pptogz:coll</td><td>57.9/49 = 1.18</td></tr><tr><td>\(p_{T}(\gamma)\) (GeV)</td><td>pptogz:coll</td><td>37.4/48 = 0.78</td></tr><tr class="cg-validation-warning"><td>\(p_{T}(\gamma Z)\) (GeV)</td><td>pptogz:coll</td><td>1.41e+04/50 = 282.92</td></tr><tr><td>\(y(\gamma Z)\)</td><td>pptogz:coll</td><td>18.2/18 = 1.01</td></tr><tr><td>\(y(Z)\)</td><td>pptogz:coll</td><td>17.4/25 = 0.70</td></tr></tbody></table></details></div><div class="cg-validation-set mathjax_process"><p class="cg-validation-title">pPb, 8.16 TeV, elastic \(\gamma\gamma \rightarrow \gamma Z\), \(\zeta\) = 1e-13, \(\tilde{\zeta}\) = 0 GeV\(^{-4}\)</p><table class="cg-validation-samples"><thead><tr><th>Sample</th><th>Cross section (pb)</th></tr></thead><tbody><tr><td>pptogz (reference)</td><td>0.0003078 ± 1.8e-06</td></tr><tr><td>pptogz:coll</td><td>0.00030822 ± 9.2e-07</td></tr></tbody></table><div class="cg-validation-grid"><figure class="cg-validation-plot"><a href="_static/validation/comparison_gammaz_pPb_acop.pdf"><img src="_static/validation/comparison_gammaz_pPb_acop.png" loading="lazy" alt="\(1-|\Delta\phi(\gamma,Z)/\pi|\)"></a><figcaption>\(1-|\Delta\phi(\gamma,Z)/\pi|\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_gammaz_pPb_costhstar.pdf"><img src="_static/validation/comparison_gammaz_pPb_costhstar.png" loading="lazy" alt="\(cos(\theta^{*}_{\gamma})\)"></a><figcaption>\(cos(\theta^{*}_{\gamma})\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_gammaz_pPb_etagamma.pdf"><img src="_static/validation/comparison_gammaz_pPb_etagamma.png" loading="lazy" alt="\(\eta(\gamma)\)"></a><figcaption>\(\eta(\gamma)\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_gammaz_pPb_invmass.pdf"><img src="_static/validation/comparison_gammaz_pPb_invmass.png" loading="lazy" alt="\(m(\gamma Z)\) (GeV)"></a><figcaption>\(m(\gamma Z)\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_gammaz_pPb_ptgamma.pdf"><img src="_static/validation/comparison_gammaz_pPb_ptgamma.png" loading="lazy" alt="\(p_{T}(\gamma)\) (GeV)"></a><figcaption>\(p_{T}(\gamma)\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_gammaz_pPb_ptpair.pdf"><img src="_static/validation/comparison_gammaz_pPb_ptpair.png" loading="lazy" alt="\(p_{T}(\gamma Z)\) (GeV)"></a><figcaption>\(p_{T}(\gamma Z)\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_gammaz_pPb_ypair.pdf"><img src="_static/validation/comparison_gammaz_pPb_ypair.png" loading="lazy" alt="\(y(\gamma Z)\)"></a><figcaption>\(y(\gamma Z)\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_gammaz_pPb_yz.pdf"><img src="_static/validation/comparison_gammaz_pPb_yz.png" loading="lazy" alt="\(y(Z)\)"></a><figcaption>\(y(Z)\)</figcaption></figure></div><details class="cg-validation-chi2"><summary>\(\chi^2\) tests with respect to <em>pptogz</em> (values above 3 per degree of freedom highlighted)</summary><table><thead><tr><th>Distribution</th><th>Sample</th><th>\(\chi^2\)/ndf</th></tr></thead><tbody><tr class="cg-validation-warning"><td>\(1-|\Delta\phi(\gamma,Z)/\pi|\)</td><td>pptogz:coll</td><td>1.07e+04/43 = 248.18</td></tr><tr><td>\(cos(\theta^{*}_{\gamma})\)</td><td>pptogz:coll</td><td>49/40 = 1.22</td></tr><tr><td>\(\eta(\gamma)\)</td><td>pptogz:coll</td><td>40.9/39 = 1.05</td></tr><tr><td>\(m(\gamma Z)\) (GeV)</td><td>pptogz:coll</td><td>64.9/48 = 1.35</td></tr><tr><td>\(p_{T}(\gamma)\) (GeV)</td><td>pptogz:coll</td><td>69/47 = 1.47</td></tr><tr class="cg-validation-warning"><td>\(p_{T}(\gamma Z)\) (GeV)</td><td>pptogz:coll</td><td>1.91e+04/45 = 424.63</td></tr><tr><td>\(y(\gamma Z)\)</td><td>pptogz:coll</td><td>17.3/23 = 0.75</td></tr><tr><td>\(y(Z)\)</td><td>pptogz:coll</td><td>32.1/32 = 1.00</td></tr></tbody></table></details></div><div class="cg-validation-set mathjax_process"><p class="cg-validation-title">pp, 13.6 TeV, elastic \(\gamma\gamma \rightarrow \gamma Z\), \(\zeta\) = 1e-13, \(\tilde{\zeta}\) = 0 GeV\(^{-4}\)</p><table class="cg-validation-samples"><thead><tr><th>Sample</th><th>Cross section (pb)</th></tr></thead><tbody><tr><td>pptogz (reference)</td><td>0.00038001 ± 2.4e-06</td></tr><tr><td>pptogz:coll</td><td>0.00037934 ± 1.2e-06</td></tr></tbody></table><div class="cg-validation-grid"><figure class="cg-validation-plot"><a href="_static/validation/comparison_gammaz_pp_acop.pdf"><img src="_static/validation/comparison_gammaz_pp_acop.png" loading="lazy" alt="\(1-|\Delta\phi(\gamma,Z)/\pi|\)"></a><figcaption>\(1-|\Delta\phi(\gamma,Z)/\pi|\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_gammaz_pp_costhstar.pdf"><img src="_static/validation/comparison_gammaz_pp_costhstar.png" loading="lazy" alt="\(cos(\theta^{*}_{\gamma})\)"></a><figcaption>\(cos(\theta^{*}_{\gamma})\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_gammaz_pp_etagamma.pdf"><img src="_static/validation/comparison_gammaz_pp_etagamma.png" loading="lazy" alt="\(\eta(\gamma)\)"></a><figcaption>\(\eta(\gamma)\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_gammaz_pp_invmass.pdf"><img src="_static/validation/comparison_gammaz_pp_invmass.png" loading="lazy" alt="\(m(\gamma Z)\) (GeV)"></a><figcaption>\(m(\gamma Z)\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_gammaz_pp_ptgamma.pdf"><img src="_static/validation/comparison_gammaz_pp_ptgamma.png" loading="lazy" alt="\(p_{T}(\gamma)\) (GeV)"></a><figcaption>\(p_{T}(\gamma)\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_gammaz_pp_ptpair.pdf"><img src="_static/validation/comparison_gammaz_pp_ptpair.png" loading="lazy" alt="\(p_{T}(\gamma Z)\) (GeV)"></a><figcaption>\(p_{T}(\gamma Z)\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_gammaz_pp_ypair.pdf"><img src="_static/validation/comparison_gammaz_pp_ypair.png" loading="lazy" alt="\(y(\gamma Z)\)"></a><figcaption>\(y(\gamma Z)\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_gammaz_pp_yz.pdf"><img src="_static/validation/comparison_gammaz_pp_yz.png" loading="lazy" alt="\(y(Z)\)"></a><figcaption>\(y(Z)\)</figcaption></figure></div><details class="cg-validation-chi2"><summary>\(\chi^2\) tests with respect to <em>pptogz</em> (values above 3 per degree of freedom highlighted)</summary><table><thead><tr><th>Distribution</th><th>Sample</th><th>\(\chi^2\)/ndf</th></tr></thead><tbody><tr class="cg-validation-warning"><td>\(1-|\Delta\phi(\gamma,Z)/\pi|\)</td><td>pptogz:coll</td><td>3.67e+03/17 = 215.72</td></tr><tr><td>\(cos(\theta^{*}_{\gamma})\)</td><td>pptogz:coll</td><td>34.8/40 = 0.87</td></tr><tr><td>\(\eta(\gamma)\)</td><td>pptogz:coll</td><td>60.2/46 = 1.31</td></tr><tr><td>\(m(\gamma Z)\) (GeV)</td><td>pptogz:coll</td><td>51.9/50 = 1.04</td></tr><tr><td>\(p_{T}(\gamma)\) (GeV)</td><td>pptogz:coll</td><td>81.7/48 = 1.70</td></tr><tr class="cg-validation-warning"><td>\(p_{T}(\gamma Z)\) (GeV)</td><td>pptogz:coll</td><td>1.95e+04/50 = 389.63</td></tr><tr><td>\(y(\gamma Z)\)</td><td>pptogz:coll</td><td>24.7/27 = 0.92</td></tr><tr><td>\(y(Z)\)</td><td>pptogz:coll</td><td>59.8/41 = 1.46</td></tr></tbody></table></details></div></details><section id="id12">
+<h3>Process-specific options<a class="headerlink" href="#id12" title="Link to this heading">#</a></h3>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">model</span></code> (<a class="reference external" href="/docs/classcepgen_1_1ParametersList.html">cepgen::ParametersList</a>): <a class="reference internal" href="helicity-amplitudes.html#available-models"><span class="std std-ref">helicity amplitudes modelling</span></a> to be used (default, and only model currently provided, is <code class="docutils literal notranslate"><span class="pre">dim8EFTaz</span></code>) ;</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">polarisationStates</span></code> (<a class="reference external" href="/docs/classcepgen_1_1ParametersList.html">cepgen::ParametersList</a>): list of polarisations (<code class="docutils literal notranslate"><span class="pre">-1</span></code>, <code class="docutils literal notranslate"><span class="pre">0</span></code>, and <code class="docutils literal notranslate"><span class="pre">1</span></code>) of the <span class="math notranslate nohighlight">\(Z\)</span> boson to be accounted for, through its <code class="docutils literal notranslate"><span class="pre">W2</span></code> attribute (default: all of them). For instance, <code class="docutils literal notranslate"><span class="pre">cepgen.Parameters(W2</span> <span class="pre">=</span> <span class="pre">[0])</span></code> only selects the longitudinal <span class="math notranslate nohighlight">\(Z\)</span> bosons. The two transverse states of the photon are always included, and the integer modes of the <span class="math notranslate nohighlight">\(\ggww\)</span> process are not supported.</p></li>
+</ul>
+</section>
+</section>
+<section id="gggg-process">
+<span id="gg-gamma-gamma-process-light-by-light-scattering"></span><h2><span class="math notranslate nohighlight">\(\gg{\gamma\gamma}\)</span> process (light-by-light scattering)<a class="headerlink" href="#gggg-process" title="Link to this heading">#</a></h2>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>New in the <code class="docutils literal notranslate"><span class="pre">main</span></code> development branch, not yet released.</p>
+</div>
+<p>The <a class="reference internal" href="raw-modules.html#procpptopp"><span class="std std-ref"><code class="docutils literal notranslate"><span class="pre">pptopp</span></code></span></a> process, implemented in the <a class="reference external" href="https://github.com/cepgen/cepgen/blob/main/CepGenProcesses/PhotonPhoton2PhotonPhoton.cpp"><code class="docutils literal notranslate"><span class="pre">PhotonPhoton2PhotonPhoton</span></code></a> object, describes the elastic scattering of two photons, as predicted at one loop in the standard model through the exchange of charged fermions, and <span class="math notranslate nohighlight">\(W\)</span> bosons.</p>
+<p>Its matrix element is always computed from the <a class="reference internal" href="helicity-amplitudes.html"><span class="std std-doc">helicity amplitudes</span></a>, for either <span class="math notranslate nohighlight">\(\kt\)</span>-dependent or collinear photons, using the <a class="reference internal" href="helicity-amplitudes.html#light-by-light"><span class="std std-ref"><code class="docutils literal notranslate"><span class="pre">lightByLight</span></code> model</span></a>.
+The symmetry factor of 1/2 for the two identical outgoing photons is included.</p>
+<p>For instance, for its elastic production in pp collisions at 13.6 TeV:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">Config.Core</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">cepgen</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">Config.ktProcess_cfi</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">kt</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">Config.PDG_cfi</span><span class="w"> </span><span class="kn">import</span> <span class="n">PDG</span>
+
+<span class="n">process</span> <span class="o">=</span> <span class="n">kt</span><span class="o">.</span><span class="n">process</span><span class="o">.</span><span class="n">clone</span><span class="p">(</span><span class="s1">'pptopp'</span><span class="p">,</span>
+    <span class="n">processParameters</span> <span class="o">=</span> <span class="n">cepgen</span><span class="o">.</span><span class="n">Parameters</span><span class="p">(</span>
+        <span class="n">mode</span> <span class="o">=</span> <span class="n">cepgen</span><span class="o">.</span><span class="n">ProcessMode</span><span class="o">.</span><span class="n">ElasticElastic</span><span class="p">,</span>
+    <span class="p">),</span>
+    <span class="n">inKinematics</span> <span class="o">=</span> <span class="n">cepgen</span><span class="o">.</span><span class="n">Parameters</span><span class="p">(</span>
+        <span class="n">pdgIds</span> <span class="o">=</span> <span class="p">(</span><span class="n">PDG</span><span class="o">.</span><span class="n">proton</span><span class="p">,</span> <span class="n">PDG</span><span class="o">.</span><span class="n">proton</span><span class="p">),</span>
+        <span class="n">pz</span> <span class="o">=</span> <span class="p">(</span><span class="mf">6800.</span><span class="p">,</span> <span class="mf">6800.</span><span class="p">),</span>
+    <span class="p">),</span>
+    <span class="n">outKinematics</span> <span class="o">=</span> <span class="n">kt</span><span class="o">.</span><span class="n">process</span><span class="o">.</span><span class="n">outKinematics</span><span class="o">.</span><span class="n">clone</span><span class="p">(</span>
+        <span class="n">qt</span> <span class="o">=</span> <span class="p">(</span><span class="mf">0.</span><span class="p">,</span> <span class="mf">2.</span><span class="p">),</span>
+        <span class="n">pt</span> <span class="o">=</span> <span class="p">(</span><span class="mf">20.</span><span class="p">,),</span>
+        <span class="n">rapidity</span> <span class="o">=</span> <span class="p">(</span><span class="o">-</span><span class="mf">10.</span><span class="p">,</span> <span class="mf">10.</span><span class="p">),</span>
+        <span class="n">invmass</span> <span class="o">=</span> <span class="p">(</span><span class="mf">100.</span><span class="p">,</span> <span class="mf">2000.</span><span class="p">),</span>
+        <span class="n">ptdiff</span> <span class="o">=</span> <span class="p">(</span><span class="mf">0.</span><span class="p">,</span> <span class="mf">2000.</span><span class="p">),</span>
+    <span class="p">),</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+<p>A <a class="reference external" href="https://github.com/cepgen/cepgen/blob/main/Cards/pptopp_cfg.py">full steering card</a> is also provided.</p>
+<p>For lead-lead collisions at 5.02 TeV per nucleon pair, the beams and phase space definitions become:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">inKinematics</span> <span class="o">=</span> <span class="n">cepgen</span><span class="o">.</span><span class="n">Parameters</span><span class="p">(</span>
+    <span class="n">heavyIon1</span> <span class="o">=</span> <span class="p">(</span><span class="mi">208</span><span class="p">,</span> <span class="mi">82</span><span class="p">),</span>
+    <span class="n">heavyIon2</span> <span class="o">=</span> <span class="p">(</span><span class="mi">208</span><span class="p">,</span> <span class="mi">82</span><span class="p">),</span>
+    <span class="n">pz</span> <span class="o">=</span> <span class="p">(</span><span class="mf">2510.</span><span class="p">,</span> <span class="mf">2510.</span><span class="p">),</span>  <span class="c1"># per nucleon</span>
+    <span class="n">formFactors</span> <span class="o">=</span> <span class="p">[</span><span class="n">cepgen</span><span class="o">.</span><span class="n">Module</span><span class="p">(</span><span class="s1">'HeavyIonDipole'</span><span class="p">),</span> <span class="n">cepgen</span><span class="o">.</span><span class="n">Module</span><span class="p">(</span><span class="s1">'HeavyIonDipole'</span><span class="p">)],</span>
+<span class="p">),</span>
+<span class="n">outKinematics</span> <span class="o">=</span> <span class="n">kt</span><span class="o">.</span><span class="n">process</span><span class="o">.</span><span class="n">outKinematics</span><span class="o">.</span><span class="n">clone</span><span class="p">(</span>
+    <span class="n">qt</span> <span class="o">=</span> <span class="p">(</span><span class="mf">0.</span><span class="p">,</span> <span class="mf">0.5</span><span class="p">),</span>
+    <span class="n">pt</span> <span class="o">=</span> <span class="p">(</span><span class="mf">2.5</span><span class="p">,),</span>
+    <span class="n">eta</span> <span class="o">=</span> <span class="p">(</span><span class="o">-</span><span class="mf">2.37</span><span class="p">,</span> <span class="mf">2.37</span><span class="p">),</span>
+    <span class="n">invmass</span> <span class="o">=</span> <span class="p">(</span><span class="mf">5.</span><span class="p">,</span> <span class="mf">200.</span><span class="p">),</span>
+<span class="p">),</span>
+</pre></div>
+</div>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>The ions form factors <a class="reference internal" href="processes-factorised.html#heavy-ions-form-factors"><span class="std std-ref">have to be specified</span></a>, as the proton ones are used otherwise.</p>
+</div>
+<details class="cg-validation"><summary>Validation: kt-dependent and collinear photons, for various beams</summary><p class="cg-validation-provenance">Produced by CepGen <a href="https://github.com/cepgen/cepgen/commit/92a5b4b7e3c86534056ad807010d6fecf3b29f3e"><code>92a5b4b7</code></a>, <a href="https://github.com/cepgen/cepgen/actions/runs/53305470776">CI run</a>, 2027-01-02 13:52 UTC.</p><div class="cg-validation-set mathjax_process"><p class="cg-validation-title">PbPb, 5.36 TeV, elastic \(\gamma\gamma \rightarrow \gamma\gamma\)</p><table class="cg-validation-samples"><thead><tr><th>Sample</th><th>Cross section (pb)</th></tr></thead><tbody><tr><td>pptopp (reference)</td><td>1.8238e+05 ± 9.4e+02</td></tr><tr><td>pptopp:coll</td><td>1.838e+05 ± 3.7e+02</td></tr></tbody></table><div class="cg-validation-grid"><figure class="cg-validation-plot"><a href="_static/validation/comparison_lightbylight_PbPb_acop.pdf"><img src="_static/validation/comparison_lightbylight_PbPb_acop.png" loading="lazy" alt="\(1-|\Delta\phi(\gamma,\gamma)/\pi|\)"></a><figcaption>\(1-|\Delta\phi(\gamma,\gamma)/\pi|\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_lightbylight_PbPb_costhstar.pdf"><img src="_static/validation/comparison_lightbylight_PbPb_costhstar.png" loading="lazy" alt="\(|cos(\theta^{*})|\)"></a><figcaption>\(|cos(\theta^{*})|\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_lightbylight_PbPb_etagamma.pdf"><img src="_static/validation/comparison_lightbylight_PbPb_etagamma.png" loading="lazy" alt="\(\eta(\gamma_{lead})\)"></a><figcaption>\(\eta(\gamma_{lead})\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_lightbylight_PbPb_invmass.pdf"><img src="_static/validation/comparison_lightbylight_PbPb_invmass.png" loading="lazy" alt="\(m(\gamma\gamma)\) (GeV)"></a><figcaption>\(m(\gamma\gamma)\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_lightbylight_PbPb_ptgamma.pdf"><img src="_static/validation/comparison_lightbylight_PbPb_ptgamma.png" loading="lazy" alt="\(p_{T}(\gamma_{lead})\) (GeV)"></a><figcaption>\(p_{T}(\gamma_{lead})\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_lightbylight_PbPb_ptpair.pdf"><img src="_static/validation/comparison_lightbylight_PbPb_ptpair.png" loading="lazy" alt="\(p_{T}(\gamma\gamma)\) (GeV)"></a><figcaption>\(p_{T}(\gamma\gamma)\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_lightbylight_PbPb_ypair.pdf"><img src="_static/validation/comparison_lightbylight_PbPb_ypair.png" loading="lazy" alt="\(y(\gamma\gamma)\)"></a><figcaption>\(y(\gamma\gamma)\)</figcaption></figure></div><details class="cg-validation-chi2"><summary>\(\chi^2\) tests with respect to <em>pptopp</em> (values above 3 per degree of freedom highlighted)</summary><table><thead><tr><th>Distribution</th><th>Sample</th><th>\(\chi^2\)/ndf</th></tr></thead><tbody><tr class="cg-validation-warning"><td>\(1-|\Delta\phi(\gamma,\gamma)/\pi|\)</td><td>pptopp:coll</td><td>1.66e+04/50 = 331.96</td></tr><tr><td>\(|cos(\theta^{*})|\)</td><td>pptopp:coll</td><td>30.9/40 = 0.77</td></tr><tr><td>\(\eta(\gamma_{lead})\)</td><td>pptopp:coll</td><td>47.4/50 = 0.95</td></tr><tr><td>\(m(\gamma\gamma)\) (GeV)</td><td>pptopp:coll</td><td>51.2/49 = 1.04</td></tr><tr><td>\(p_{T}(\gamma_{lead})\) (GeV)</td><td>pptopp:coll</td><td>82.6/44 = 1.88</td></tr><tr class="cg-validation-warning"><td>\(p_{T}(\gamma\gamma)\) (GeV)</td><td>pptopp:coll</td><td>1.83e+04/38 = 480.48</td></tr><tr><td>\(y(\gamma\gamma)\)</td><td>pptopp:coll</td><td>59.2/45 = 1.31</td></tr></tbody></table></details></div><div class="cg-validation-set mathjax_process"><p class="cg-validation-title">ep, 50 GeV \(\times\) 7 TeV, elastic \(\gamma\gamma \rightarrow \gamma\gamma\)</p><table class="cg-validation-samples"><thead><tr><th>Sample</th><th>Cross section (pb)</th></tr></thead><tbody><tr><td>pptopp (reference)</td><td>0.0084967 ± 3.8e-05</td></tr><tr><td>pptopp:coll</td><td>0.009204 ± 1.7e-05</td></tr></tbody></table><div class="cg-validation-grid"><figure class="cg-validation-plot"><a href="_static/validation/comparison_lightbylight_ep_acop.pdf"><img src="_static/validation/comparison_lightbylight_ep_acop.png" loading="lazy" alt="\(1-|\Delta\phi(\gamma,\gamma)/\pi|\)"></a><figcaption>\(1-|\Delta\phi(\gamma,\gamma)/\pi|\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_lightbylight_ep_costhstar.pdf"><img src="_static/validation/comparison_lightbylight_ep_costhstar.png" loading="lazy" alt="\(|cos(\theta^{*})|\)"></a><figcaption>\(|cos(\theta^{*})|\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_lightbylight_ep_etagamma.pdf"><img src="_static/validation/comparison_lightbylight_ep_etagamma.png" loading="lazy" alt="\(\eta(\gamma_{lead})\)"></a><figcaption>\(\eta(\gamma_{lead})\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_lightbylight_ep_invmass.pdf"><img src="_static/validation/comparison_lightbylight_ep_invmass.png" loading="lazy" alt="\(m(\gamma\gamma)\) (GeV)"></a><figcaption>\(m(\gamma\gamma)\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_lightbylight_ep_ptgamma.pdf"><img src="_static/validation/comparison_lightbylight_ep_ptgamma.png" loading="lazy" alt="\(p_{T}(\gamma_{lead})\) (GeV)"></a><figcaption>\(p_{T}(\gamma_{lead})\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_lightbylight_ep_ptpair.pdf"><img src="_static/validation/comparison_lightbylight_ep_ptpair.png" loading="lazy" alt="\(p_{T}(\gamma\gamma)\) (GeV)"></a><figcaption>\(p_{T}(\gamma\gamma)\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_lightbylight_ep_ypair.pdf"><img src="_static/validation/comparison_lightbylight_ep_ypair.png" loading="lazy" alt="\(y(\gamma\gamma)\)"></a><figcaption>\(y(\gamma\gamma)\)</figcaption></figure></div><details class="cg-validation-chi2"><summary>\(\chi^2\) tests with respect to <em>pptopp</em> (values above 3 per degree of freedom highlighted)</summary><table><thead><tr><th>Distribution</th><th>Sample</th><th>\(\chi^2\)/ndf</th></tr></thead><tbody><tr class="cg-validation-warning"><td>\(1-|\Delta\phi(\gamma,\gamma)/\pi|\)</td><td>pptopp:coll</td><td>1.35e+04/50 = 269.55</td></tr><tr><td>\(|cos(\theta^{*})|\)</td><td>pptopp:coll</td><td>23/40 = 0.57</td></tr><tr><td>\(\eta(\gamma_{lead})\)</td><td>pptopp:coll</td><td>39.8/41 = 0.97</td></tr><tr><td>\(m(\gamma\gamma)\) (GeV)</td><td>pptopp:coll</td><td>63.7/47 = 1.35</td></tr><tr class="cg-validation-warning"><td>\(p_{T}(\gamma_{lead})\) (GeV)</td><td>pptopp:coll</td><td>198/45 = 4.39</td></tr><tr class="cg-validation-warning"><td>\(p_{T}(\gamma\gamma)\) (GeV)</td><td>pptopp:coll</td><td>5.82e+03/50 = 116.32</td></tr><tr><td>\(y(\gamma\gamma)\)</td><td>pptopp:coll</td><td>38.6/37 = 1.04</td></tr></tbody></table></details></div><div class="cg-validation-set mathjax_process"><p class="cg-validation-title">pPb, 8.16 TeV, elastic \(\gamma\gamma \rightarrow \gamma\gamma\)</p><table class="cg-validation-samples"><thead><tr><th>Sample</th><th>Cross section (pb)</th></tr></thead><tbody><tr><td>pptopp (reference)</td><td>17.327 ± 0.094</td></tr><tr><td>pptopp:coll</td><td>17.635 ± 0.035</td></tr></tbody></table><div class="cg-validation-grid"><figure class="cg-validation-plot"><a href="_static/validation/comparison_lightbylight_pPb_acop.pdf"><img src="_static/validation/comparison_lightbylight_pPb_acop.png" loading="lazy" alt="\(1-|\Delta\phi(\gamma,\gamma)/\pi|\)"></a><figcaption>\(1-|\Delta\phi(\gamma,\gamma)/\pi|\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_lightbylight_pPb_costhstar.pdf"><img src="_static/validation/comparison_lightbylight_pPb_costhstar.png" loading="lazy" alt="\(|cos(\theta^{*})|\)"></a><figcaption>\(|cos(\theta^{*})|\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_lightbylight_pPb_etagamma.pdf"><img src="_static/validation/comparison_lightbylight_pPb_etagamma.png" loading="lazy" alt="\(\eta(\gamma_{lead})\)"></a><figcaption>\(\eta(\gamma_{lead})\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_lightbylight_pPb_invmass.pdf"><img src="_static/validation/comparison_lightbylight_pPb_invmass.png" loading="lazy" alt="\(m(\gamma\gamma)\) (GeV)"></a><figcaption>\(m(\gamma\gamma)\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_lightbylight_pPb_ptgamma.pdf"><img src="_static/validation/comparison_lightbylight_pPb_ptgamma.png" loading="lazy" alt="\(p_{T}(\gamma_{lead})\) (GeV)"></a><figcaption>\(p_{T}(\gamma_{lead})\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_lightbylight_pPb_ptpair.pdf"><img src="_static/validation/comparison_lightbylight_pPb_ptpair.png" loading="lazy" alt="\(p_{T}(\gamma\gamma)\) (GeV)"></a><figcaption>\(p_{T}(\gamma\gamma)\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_lightbylight_pPb_ypair.pdf"><img src="_static/validation/comparison_lightbylight_pPb_ypair.png" loading="lazy" alt="\(y(\gamma\gamma)\)"></a><figcaption>\(y(\gamma\gamma)\)</figcaption></figure></div><details class="cg-validation-chi2"><summary>\(\chi^2\) tests with respect to <em>pptopp</em> (values above 3 per degree of freedom highlighted)</summary><table><thead><tr><th>Distribution</th><th>Sample</th><th>\(\chi^2\)/ndf</th></tr></thead><tbody><tr class="cg-validation-warning"><td>\(1-|\Delta\phi(\gamma,\gamma)/\pi|\)</td><td>pptopp:coll</td><td>1.57e+04/50 = 313.25</td></tr><tr><td>\(|cos(\theta^{*})|\)</td><td>pptopp:coll</td><td>31.8/40 = 0.79</td></tr><tr><td>\(\eta(\gamma_{lead})\)</td><td>pptopp:coll</td><td>46.3/47 = 0.99</td></tr><tr><td>\(m(\gamma\gamma)\) (GeV)</td><td>pptopp:coll</td><td>44.9/38 = 1.18</td></tr><tr><td>\(p_{T}(\gamma_{lead})\) (GeV)</td><td>pptopp:coll</td><td>78.5/42 = 1.87</td></tr><tr class="cg-validation-warning"><td>\(p_{T}(\gamma\gamma)\) (GeV)</td><td>pptopp:coll</td><td>1.08e+04/42 = 257.71</td></tr><tr><td>\(y(\gamma\gamma)\)</td><td>pptopp:coll</td><td>43.9/42 = 1.05</td></tr></tbody></table></details></div><div class="cg-validation-set mathjax_process"><p class="cg-validation-title">pp, 13.6 TeV, elastic \(\gamma\gamma \rightarrow \gamma\gamma\)</p><table class="cg-validation-samples"><thead><tr><th>Sample</th><th>Cross section (pb)</th></tr></thead><tbody><tr><td>pptopp (reference)</td><td>3.2731e-05 ± 1.8e-07</td></tr><tr><td>pptopp:coll</td><td>3.3077e-05 ± 7.2e-08</td></tr></tbody></table><div class="cg-validation-grid"><figure class="cg-validation-plot"><a href="_static/validation/comparison_lightbylight_pp_acop.pdf"><img src="_static/validation/comparison_lightbylight_pp_acop.png" loading="lazy" alt="\(1-|\Delta\phi(\gamma,\gamma)/\pi|\)"></a><figcaption>\(1-|\Delta\phi(\gamma,\gamma)/\pi|\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_lightbylight_pp_costhstar.pdf"><img src="_static/validation/comparison_lightbylight_pp_costhstar.png" loading="lazy" alt="\(|cos(\theta^{*})|\)"></a><figcaption>\(|cos(\theta^{*})|\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_lightbylight_pp_etagamma.pdf"><img src="_static/validation/comparison_lightbylight_pp_etagamma.png" loading="lazy" alt="\(\eta(\gamma_{lead})\)"></a><figcaption>\(\eta(\gamma_{lead})\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_lightbylight_pp_invmass.pdf"><img src="_static/validation/comparison_lightbylight_pp_invmass.png" loading="lazy" alt="\(m(\gamma\gamma)\) (GeV)"></a><figcaption>\(m(\gamma\gamma)\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_lightbylight_pp_ptgamma.pdf"><img src="_static/validation/comparison_lightbylight_pp_ptgamma.png" loading="lazy" alt="\(p_{T}(\gamma_{lead})\) (GeV)"></a><figcaption>\(p_{T}(\gamma_{lead})\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_lightbylight_pp_ptpair.pdf"><img src="_static/validation/comparison_lightbylight_pp_ptpair.png" loading="lazy" alt="\(p_{T}(\gamma\gamma)\) (GeV)"></a><figcaption>\(p_{T}(\gamma\gamma)\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_lightbylight_pp_ypair.pdf"><img src="_static/validation/comparison_lightbylight_pp_ypair.png" loading="lazy" alt="\(y(\gamma\gamma)\)"></a><figcaption>\(y(\gamma\gamma)\)</figcaption></figure></div><details class="cg-validation-chi2"><summary>\(\chi^2\) tests with respect to <em>pptopp</em> (values above 3 per degree of freedom highlighted)</summary><table><thead><tr><th>Distribution</th><th>Sample</th><th>\(\chi^2\)/ndf</th></tr></thead><tbody><tr class="cg-validation-warning"><td>\(1-|\Delta\phi(\gamma,\gamma)/\pi|\)</td><td>pptopp:coll</td><td>1.29e+04/50 = 258.72</td></tr><tr><td>\(|cos(\theta^{*})|\)</td><td>pptopp:coll</td><td>52.1/40 = 1.30</td></tr><tr><td>\(\eta(\gamma_{lead})\)</td><td>pptopp:coll</td><td>63.5/50 = 1.27</td></tr><tr><td>\(m(\gamma\gamma)\) (GeV)</td><td>pptopp:coll</td><td>48.9/50 = 0.98</td></tr><tr><td>\(p_{T}(\gamma_{lead})\) (GeV)</td><td>pptopp:coll</td><td>60/48 = 1.25</td></tr><tr class="cg-validation-warning"><td>\(p_{T}(\gamma\gamma)\) (GeV)</td><td>pptopp:coll</td><td>1.85e+04/46 = 402.93</td></tr><tr><td>\(y(\gamma\gamma)\)</td><td>pptopp:coll</td><td>50.9/46 = 1.11</td></tr></tbody></table></details></div></details><section id="id13">
+<h3>Process-specific options<a class="headerlink" href="#id13" title="Link to this heading">#</a></h3>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">model</span></code> (<a class="reference external" href="/docs/classcepgen_1_1ParametersList.html">cepgen::ParametersList</a>): <a class="reference internal" href="helicity-amplitudes.html#available-models"><span class="std std-ref">helicity amplitudes modelling</span></a> to be used (default, and only model currently provided, is <code class="docutils literal notranslate"><span class="pre">lightByLight</span></code>).</p></li>
+</ul>
+<p>All transverse polarisation states of the outgoing photons are accounted for, and cannot be selected individually.</p>
+</section>
+</section>
+<section id="ggs-process">
+<span id="gg-s-process"></span><h2><span class="math notranslate nohighlight">\(\gg{S}\)</span> process<a class="headerlink" href="#ggs-process" title="Link to this heading">#</a></h2>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>New in the <code class="docutils literal notranslate"><span class="pre">main</span></code> development branch, not yet released.</p>
+</div>
+<p>The two-photon production of a single neutral scalar, or pseudoscalar resonance <span class="math notranslate nohighlight">\(S\)</span>, such as the Higgs boson, is implemented as the <a class="reference internal" href="raw-modules.html#procpptos"><span class="std std-ref"><code class="docutils literal notranslate"><span class="pre">pptos</span></code></span></a> process, in the <a class="reference external" href="https://github.com/cepgen/cepgen/blob/main/CepGenProcesses/PhotonPhoton2S.cpp"><code class="docutils literal notranslate"><span class="pre">PhotonPhoton2S</span></code></a> object.
+Its matrix element is fully determined by the mass <span class="math notranslate nohighlight">\(M\)</span> of this resonance, and by its partial width to two photons <span class="math notranslate nohighlight">\(\Gamma_{\gamma\gamma}\)</span>.
+Once averaged over the photons polarisations, it is defined as</p>
+<div class="math notranslate nohighlight">
+\[\overline{\left|\mathcal M\right|^2} = 8\pi~m~\Gamma_{\gamma\gamma}(m),
+\quad\text{with}\quad
+\Gamma_{\gamma\gamma}(m) = \Gamma_{\gamma\gamma}\left(\frac{m}{M}\right)^3,\]</div>
+<p>for a resonance produced with a mass <span class="math notranslate nohighlight">\(m\)</span>, the latter scaling being expected from an effective dimension-5 coupling to the photons.</p>
+<p>Only photon-photon collisions are supported, with two definitions of the matrix element, selected through the <code class="docutils literal notranslate"><span class="pre">method</span></code> parameter:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">0</span></code>: <strong>on-shell</strong>, for unpolarised photons, as defined above ;</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">1</span></code>: <strong>off-shell</strong>, for photons linearly polarised along their transverse momenta (default). The matrix element is then multiplied by <span class="math notranslate nohighlight">\(2\cos^2\Delta\phi\)</span> for a scalar, or <span class="math notranslate nohighlight">\(2\sin^2\Delta\phi\)</span> for a pseudoscalar, with <span class="math notranslate nohighlight">\(\Delta\phi\)</span> the azimuthal angle between the two photons. As the average of these factors over <span class="math notranslate nohighlight">\(\Delta\phi\)</span> is 1, this mostly affects the shape of the angular and transverse momentum distributions.</p></li>
+</ul>
+<p>For a collinear parton emission, the photons do not carry any transverse momentum, and the on-shell matrix element is always used.</p>
+<p>For instance, the elastic production of a standard model Higgs boson at 14 TeV can be generated with:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">Config.Core</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">cepgen</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">Config.ktProcess_cfi</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">kt</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">Config.PDG_cfi</span><span class="w"> </span><span class="kn">import</span> <span class="n">PDG</span>
+
+<span class="n">process</span> <span class="o">=</span> <span class="n">kt</span><span class="o">.</span><span class="n">process</span><span class="o">.</span><span class="n">clone</span><span class="p">(</span><span class="s1">'pptos'</span><span class="p">,</span>
+    <span class="n">processParameters</span> <span class="o">=</span> <span class="n">cepgen</span><span class="o">.</span><span class="n">Parameters</span><span class="p">(</span>
+        <span class="n">mode</span> <span class="o">=</span> <span class="n">cepgen</span><span class="o">.</span><span class="n">ProcessMode</span><span class="o">.</span><span class="n">ElasticElastic</span><span class="p">,</span>
+        <span class="n">resonance</span> <span class="o">=</span> <span class="n">PDG</span><span class="o">.</span><span class="n">higgs</span><span class="p">,</span>
+        <span class="n">partialWidth</span> <span class="o">=</span> <span class="mf">9.28e-6</span><span class="p">,</span>  <span class="c1"># in GeV</span>
+    <span class="p">),</span>
+    <span class="n">inKinematics</span> <span class="o">=</span> <span class="n">cepgen</span><span class="o">.</span><span class="n">Parameters</span><span class="p">(</span>
+        <span class="n">pdgIds</span> <span class="o">=</span> <span class="p">(</span><span class="n">PDG</span><span class="o">.</span><span class="n">proton</span><span class="p">,</span> <span class="n">PDG</span><span class="o">.</span><span class="n">proton</span><span class="p">),</span>
+        <span class="n">sqrtS</span> <span class="o">=</span> <span class="mf">14.e3</span><span class="p">,</span>
+    <span class="p">),</span>
+    <span class="n">outKinematics</span> <span class="o">=</span> <span class="n">kt</span><span class="o">.</span><span class="n">process</span><span class="o">.</span><span class="n">outKinematics</span><span class="o">.</span><span class="n">clone</span><span class="p">(</span>
+        <span class="n">qt</span> <span class="o">=</span> <span class="p">(</span><span class="mf">0.</span><span class="p">,</span> <span class="mf">50.</span><span class="p">),</span>
+    <span class="p">),</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+<p>The full steering card is <a class="reference external" href="https://github.com/cepgen/cepgen/blob/main/Cards/pptoh_cfg.py">also provided</a>.</p>
+<p>Any other resonance can be produced, once <a class="reference internal" href="cards-python.html#pdg-block"><span class="std std-ref">registered in the PDG library</span></a> as a neutral, massive, spin-0 particle.
+For a pseudoscalar with a coupling <span class="math notranslate nohighlight">\(g\)</span> to the photons normalised as <span class="math notranslate nohighlight">\(\mathcal L = -\frac{g}{4},S F_{\mu\nu}\tilde F^{\mu\nu}\)</span> (e.g. an axion-like particle), the partial width is <span class="math notranslate nohighlight">\(\Gamma_{\gamma\gamma}=g^2M^3/64\pi\)</span>:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">math</span><span class="w"> </span><span class="kn">import</span> <span class="n">pi</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">Config.PDG_cfi</span><span class="w"> </span><span class="kn">import</span> <span class="n">PDG</span><span class="p">,</span> <span class="n">registerParticle</span>
+
+<span class="n">mass</span><span class="p">,</span> <span class="n">coupling</span> <span class="o">=</span> <span class="mf">100.</span><span class="p">,</span> <span class="mf">1.e-4</span>  <span class="c1"># in GeV, and 1/GeV</span>
+<span class="n">registerParticle</span><span class="p">(</span><span class="mi">9000006</span><span class="p">,</span> <span class="s1">'alp'</span><span class="p">,</span> <span class="n">mass</span><span class="o">=</span><span class="n">mass</span><span class="p">,</span> <span class="n">charge</span><span class="o">=</span><span class="mf">0.</span><span class="p">,</span> <span class="n">colour</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">spin</span><span class="o">=</span><span class="mf">0.</span><span class="p">)</span>
+
+<span class="n">processParameters</span> <span class="o">=</span> <span class="n">cepgen</span><span class="o">.</span><span class="n">Parameters</span><span class="p">(</span>
+    <span class="n">mode</span> <span class="o">=</span> <span class="n">cepgen</span><span class="o">.</span><span class="n">ProcessMode</span><span class="o">.</span><span class="n">ElasticElastic</span><span class="p">,</span>
+    <span class="n">resonance</span> <span class="o">=</span> <span class="n">PDG</span><span class="o">.</span><span class="n">alp</span><span class="p">,</span>
+    <span class="n">partialWidth</span> <span class="o">=</span> <span class="n">coupling</span><span class="o">**</span><span class="mi">2</span> <span class="o">*</span> <span class="n">mass</span><span class="o">**</span><span class="mi">3</span> <span class="o">/</span> <span class="p">(</span><span class="mf">64.</span><span class="o">*</span><span class="n">pi</span><span class="p">),</span>
+    <span class="n">cpOdd</span> <span class="o">=</span> <span class="kc">True</span><span class="p">,</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+<section id="mass-lineshape">
+<h3>Mass lineshape<a class="headerlink" href="#mass-lineshape" title="Link to this heading">#</a></h3>
+<p>By default, the resonance is produced at its nominal mass.
+Its lineshape can be sampled instead, by specifying a <code class="docutils literal notranslate"><span class="pre">resonanceModel</span></code> in the <code class="docutils literal notranslate"><span class="pre">centralPhaseSpace</span></code> parameters block of the process:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">centralPhaseSpace</span> <span class="o">=</span> <span class="n">cepgen</span><span class="o">.</span><span class="n">Parameters</span><span class="p">(</span>
+    <span class="n">resonanceModel</span> <span class="o">=</span> <span class="n">cepgen</span><span class="o">.</span><span class="n">Module</span><span class="p">(</span><span class="s1">'breitWigner'</span><span class="p">),</span>
+    <span class="n">numWidths</span> <span class="o">=</span> <span class="mf">25.</span><span class="p">,</span>  <span class="c1"># half-size of the mass range to be sampled, in number of widths</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+<p>The <code class="docutils literal notranslate"><span class="pre">gaussian</span></code>, <code class="docutils literal notranslate"><span class="pre">crystalBall</span></code>, and <code class="docutils literal notranslate"><span class="pre">doubleCrystalBall</span></code> models are also available.
+Unless specified through the <code class="docutils literal notranslate"><span class="pre">width</span></code> parameter of the <code class="docutils literal notranslate"><span class="pre">breitWigner</span></code> model, the total width is the one registered in the PDG library.</p>
+<details class="cg-validation"><summary>Validation: comparison with MadGraph5_aMC@NLO</summary><p class="cg-validation-provenance">Produced by CepGen <a href="https://github.com/cepgen/cepgen/commit/92a5b4b7e3c86534056ad807010d6fecf3b29f3e"><code>92a5b4b7</code></a>, <a href="https://github.com/cepgen/cepgen/actions/runs/53305470776">CI run</a>, 2027-01-02 13:52 UTC.</p><div class="cg-validation-set mathjax_process"><p class="cg-validation-title">Elastic \(\gamma\gamma \rightarrow S\) (14 TeV), \(m_{S}\) = 125 GeV, \(k_{T}\)</p><table class="cg-validation-samples"><thead><tr><th>Sample</th><th>Cross section (pb)</th></tr></thead><tbody><tr><td>pptos&lt;method:0 (reference)</td><td>0.00017782 ± 3.3e-07</td></tr><tr><td>mg5_aMC</td><td>0.00017782 ± 3.3e-07</td></tr><tr><td>pptos&lt;method:1</td><td>0.0001781 ± 5.2e-07</td></tr></tbody></table><div class="cg-validation-grid"><figure class="cg-validation-plot"><a href="_static/validation/comparison_higgs_dphi.pdf"><img src="_static/validation/comparison_higgs_dphi.png" loading="lazy" alt="\(|\Delta\phi(\gamma,\gamma)/\pi|\)"></a><figcaption>\(|\Delta\phi(\gamma,\gamma)/\pi|\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_higgs_logxi1.pdf"><img src="_static/validation/comparison_higgs_logxi1.png" loading="lazy" alt="\(log_{10}(\xi_{1})\)"></a><figcaption>\(log_{10}(\xi_{1})\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_higgs_logxi2.pdf"><img src="_static/validation/comparison_higgs_logxi2.png" loading="lazy" alt="\(log_{10}(\xi_{2})\)"></a><figcaption>\(log_{10}(\xi_{2})\)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_higgs_pt.pdf"><img src="_static/validation/comparison_higgs_pt.png" loading="lazy" alt="\(p_{T}(S)\) (GeV)"></a><figcaption>\(p_{T}(S)\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_higgs_qtlead.pdf"><img src="_static/validation/comparison_higgs_qtlead.png" loading="lazy" alt="\(q_{T}^{lead}(\gamma)\) (GeV)"></a><figcaption>\(q_{T}^{lead}(\gamma)\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_higgs_qtsublead.pdf"><img src="_static/validation/comparison_higgs_qtsublead.png" loading="lazy" alt="\(q_{T}^{sublead}(\gamma)\) (GeV)"></a><figcaption>\(q_{T}^{sublead}(\gamma)\) (GeV)</figcaption></figure><figure class="cg-validation-plot"><a href="_static/validation/comparison_higgs_y.pdf"><img src="_static/validation/comparison_higgs_y.png" loading="lazy" alt="\(y(S)\)"></a><figcaption>\(y(S)\)</figcaption></figure></div><details class="cg-validation-chi2"><summary>\(\chi^2\) tests with respect to <em>pptos&lt;method:0</em> (values above 3 per degree of freedom highlighted)</summary><table><thead><tr><th>Distribution</th><th>Sample</th><th>\(\chi^2\)/ndf</th></tr></thead><tbody><tr><td>\(|\Delta\phi(\gamma,\gamma)/\pi|\)</td><td>mg5_aMC</td><td>39.6/50 = 0.79</td></tr><tr class="cg-validation-warning"><td>\(|\Delta\phi(\gamma,\gamma)/\pi|\)</td><td>pptos&lt;method:1</td><td>1.54e+04/50 = 307.13</td></tr><tr><td>\(log_{10}(\xi_{1})\)</td><td>mg5_aMC</td><td>27.9/39 = 0.72</td></tr><tr><td>\(log_{10}(\xi_{1})\)</td><td>pptos&lt;method:1</td><td>31.4/40 = 0.78</td></tr><tr><td>\(log_{10}(\xi_{2})\)</td><td>mg5_aMC</td><td>26.3/39 = 0.67</td></tr><tr><td>\(log_{10}(\xi_{2})\)</td><td>pptos&lt;method:1</td><td>26.8/40 = 0.67</td></tr><tr><td>\(p_{T}(S)\) (GeV)</td><td>mg5_aMC</td><td>42.9/50 = 0.86</td></tr><tr><td>\(p_{T}(S)\) (GeV)</td><td>pptos&lt;method:1</td><td>122/50 = 2.43</td></tr><tr><td>\(q_{T}^{lead}(\gamma)\) (GeV)</td><td>mg5_aMC</td><td>24.9/50 = 0.50</td></tr><tr><td>\(q_{T}^{lead}(\gamma)\) (GeV)</td><td>pptos&lt;method:1</td><td>42.9/50 = 0.86</td></tr><tr><td>\(q_{T}^{sublead}(\gamma)\) (GeV)</td><td>mg5_aMC</td><td>39/46 = 0.85</td></tr><tr><td>\(q_{T}^{sublead}(\gamma)\) (GeV)</td><td>pptos&lt;method:1</td><td>61.3/48 = 1.28</td></tr><tr><td>\(y(S)\)</td><td>mg5_aMC</td><td>28.2/38 = 0.74</td></tr><tr><td>\(y(S)\)</td><td>pptos&lt;method:1</td><td>27.4/38 = 0.72</td></tr></tbody></table></details></div></details></section>
+<section id="id14">
+<h3>Process-specific options<a class="headerlink" href="#id14" title="Link to this heading">#</a></h3>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">method</span></code> (integer): matrix element definition, as described above (default: <code class="docutils literal notranslate"><span class="pre">1</span></code>) ;</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">resonance</span></code> (integer/PDG): PDG identifier of the resonance to be produced (default: <code class="docutils literal notranslate"><span class="pre">PDG.higgs</span> <span class="pre">:=</span> <span class="pre">25</span></code>) ;</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">partialWidth</span></code> (float): partial width <span class="math notranslate nohighlight">\(\Gamma_{\gamma\gamma}\)</span> of the resonance to two photons, in GeV (default: <span class="math notranslate nohighlight">\(9.28\times 10^{-6}\)</span>, for a standard model Higgs boson) ;</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">branchingRatio</span></code> (float): branching ratio of the resonance to two photons (default: <span class="math notranslate nohighlight">\(2.27\times 10^{-3}\)</span>). It is only used if <code class="docutils literal notranslate"><span class="pre">partialWidth</span></code> is negative, to compute it from the total width registered in the PDG library ;</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">cpOdd</span></code> (bool): is the resonance a pseudoscalar? (disabled by default) ;</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">runningPartialWidth</span></code> (bool): scale the partial width with the generated mass, as defined above (enabled by default). If disabled, the squared matrix element is kept constant, at its nominal mass value <span class="math notranslate nohighlight">\(8\pi M\Gamma_{\gamma\gamma}\)</span>. This has no effect if the resonance is produced at its nominal mass.</p></li>
+</ul>
+</section>
+</section>
+</section>
+
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="processes-factorised.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Factorised processes: formalism</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="processes-comparisons.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Validation</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#matrix-element-computation-methods">Matrix element computation methods</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ggff-process"><span class="math notranslate nohighlight">\(\ggff\)</span> process</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pomeron-induced-ff">Pomeron-induced quark pairs</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#process-specific-options">Process-specific options</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ggss-process"><span class="math notranslate nohighlight">\(\gg{S^+S^-}\)</span> process</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id4">Process-specific options</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ggww-process"><span class="math notranslate nohighlight">\(\ggww\)</span> process</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id7">Process-specific options</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ggzz-process"><span class="math notranslate nohighlight">\(\gg{ZZ}\)</span> process</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id10">Process-specific options</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#gggz-process"><span class="math notranslate nohighlight">\(\gg{\gamma Z}\)</span> process</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id12">Process-specific options</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#gggg-process"><span class="math notranslate nohighlight">\(\gg{\gamma\gamma}\)</span> process (light-by-light scattering)</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id13">Process-specific options</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ggs-process"><span class="math notranslate nohighlight">\(\gg{S}\)</span> process</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#mass-lineshape">Mass lineshape</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id14">Process-specific options</a></li>
+</ul>
+</li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By Laurent Forthomme
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2013-2027, the CepGen Collaboration.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="_static/scripts/bootstrap.js?digest=90905a2f556bf617f1a9"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=90905a2f556bf617f1a9"></script>
+
+<!-- Matomo -->
+<script>
+  var _paq = window._paq = window._paq || [];
+  /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+  _paq.push(['trackPageView']);
+  _paq.push(['enableLinkTracking']);
+  (function() {
+    var u="https://track.laufor.cloud/";
+    _paq.push(['setTrackerUrl', u+'matomo.php']);
+    _paq.push(['setSiteId', '1']);
+    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+    g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+  })();
+</script>
+<!-- End Matomo Code -->
+
+  </body>
+</html>

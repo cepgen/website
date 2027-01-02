@@ -1,0 +1,10 @@
+<map id="ResonanceObject" name="ResonanceObject">
+<area shape="rect" id="Node000001" title="General definition for a resonance." alt="" coords="35,287,164,317"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1SteeredObject.html" title=" " alt="" coords="5,189,194,238"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="101,251,102,287,97,285,98,255"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="54,5,134,35"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="97,49,102,189,96,188,93,52"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="115,84,254,114"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="122,42,171,83,166,85,122,48"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="167,124,119,190,115,187,163,128"/>
+</map>

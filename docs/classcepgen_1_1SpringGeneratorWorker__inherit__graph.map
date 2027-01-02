@@ -1,0 +1,12 @@
+<map id="SpringGeneratorWorker" name="SpringGeneratorWorker">
+<area shape="rect" id="Node000001" title=" " alt="" coords="12,366,185,396"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1GeneratorWorker.html" title="Event generator worker instance." alt="" coords="32,287,165,317"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="100,330,101,367,96,365,97,334"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1SteeredObject.html" title=" " alt="" coords="5,189,192,238"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="100,251,101,287,96,286,97,256"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="53,5,133,35"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="95,48,101,189,95,188,93,53"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="114,84,254,114"/>
+<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="121,42,170,83,165,85,121,48"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="163,129,119,190,114,187,165,124"/>
+</map>

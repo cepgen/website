@@ -1,0 +1,18 @@
+<map id="GeneratorWorker" name="GeneratorWorker">
+<area shape="rect" id="Node000001" title="Event generator worker instance." alt="" coords="700,85,833,115"/>
+<area shape="rect" id="Node000005" href="$classFoamGeneratorWorker.html" title="Foam generator worker algorithm as developed by S. Jadach (Institute of Nuclear Physics,..." alt="" coords="911,5,1078,35"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="809,76,882,44,917,36,923,35,884,49,811,81"/>
+<area shape="rect" id="Node000006" href="$classGridOptimisedGeneratorWorker.html" title="A Vegas grid&#45;aware optimised event generator." alt="" coords="883,59,1106,88"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="848,88,885,86,880,87,849,93"/>
+<area shape="rect" id="Node000007" href="$classWeightedGeneratorWorker.html" title="A worker producing weighted events, without any accept/reject step." alt="" coords="898,112,1091,142"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="849,107,900,115,894,115,848,112"/>
+<area shape="rect" id="Node000008" href="$classcepgen_1_1SpringGeneratorWorker.html" title=" " alt="" coords="908,165,1081,195"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="811,120,884,151,923,165,917,164,882,156,810,125"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1SteeredObject.html" title=" " alt="" coords="464,76,651,124"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="666,98,702,100,697,100,666,103"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="5,87,86,116"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="100,92,110,91,275,86,440,91,467,94,461,95,440,96,275,91,110,96,102,97"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="135,112,274,142"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="101,108,137,115,132,117,102,113"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="290,125,363,123,440,118,467,117,461,118,441,123,364,128,290,130"/>
+</map>

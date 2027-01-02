@@ -1,0 +1,21 @@
+<map id="TauolaFilter" name="TauolaFilter">
+<area shape="rect" id="Node000001" title="Interface to the Tauola decay routine." alt="" coords="169,531,262,560"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1EventModifier.html" title="Class template to interface (external/internal) events modification algorithms." alt="" coords="161,452,270,481"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="217,495,218,532,213,529,213,499"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1EventHandler.html" title="Class template for modules interacting with events." alt="" coords="162,373,268,402"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="217,416,218,452,213,450,214,420"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="105,294,326,323"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="217,336,218,373,213,371,214,341"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1SteeredObject.html" title=" " alt="" coords="5,189,223,219"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="139,227,204,293,199,294,138,232"/>
+<area shape="rect" id="Node000006" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="114,5,194,35"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="110,46,91,63,75,86,71,99,70,112,77,141,90,166,105,188,100,189,85,169,72,142,65,113,65,98,70,83,87,60,112,41"/>
+<area shape="rect" id="Node000007" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="84,84,224,114"/>
+<area shape="poly" id="edge7_Node000007_Node000006" title=" " alt="" coords="154,48,157,84,151,84,154,53"/>
+<area shape="rect" id="Node000009" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="248,84,388,114"/>
+<area shape="poly" id="edge10_Node000009_Node000006" title=" " alt="" coords="197,39,290,83,286,85,198,44"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="142,131,122,190,117,188,144,126"/>
+<area shape="rect" id="Node000008" href="$classcepgen_1_1NamedModule.html" title="Base runtime module object." alt="" coords="247,189,389,219"/>
+<area shape="poly" id="edge8_Node000004_Node000008" title=" " alt="" coords="292,232,231,295,227,292,295,228"/>
+<area shape="poly" id="edge9_Node000008_Node000009" title=" " alt="" coords="319,127,321,190,315,188,317,132"/>
+</map>

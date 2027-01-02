@@ -1,0 +1,11 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" title=" " alt="" coords="5,85,59,115"/>
+<area shape="rect" id="Node000001" href="$structcepgen_1_1ComplexTensor.html" title="contravariant antisymmetric tensor" alt="" coords="107,5,255,35"/>
+<area shape="poly" id="edge1_Node000000_Node000001" title=" " alt="" coords="61,74,105,44,134,34,130,37,108,49,65,78"/>
+<area shape="rect" id="Node000002" href="$structcepgen_1_1ComplexVector.html" title="contravariant four&#45;vector, metric (+,&#45;,&#45;,&#45;)" alt="" coords="107,59,254,88"/>
+<area shape="poly" id="edge2_Node000000_Node000002" title=" " alt="" coords="73,90,109,85,105,88,75,95"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1Momentum.html" title="Container for a particle&#39;s 4&#45;momentum, along with useful methods to ease the development of any matri..." alt="" coords="134,112,228,142"/>
+<area shape="poly" id="edge3_Node000000_Node000003" title=" " alt="" coords="73,105,135,117,131,120,74,110"/>
+<area shape="rect" id="Node000004" href="$structcepgen_1_1utils_1_1Hist2D_1_1contents__t.html" title=" " alt="" coords="113,165,249,195"/>
+<area shape="poly" id="edge4_Node000000_Node000004" title=" " alt="" coords="64,122,108,151,134,165,129,165,105,156,62,127"/>
+</map>

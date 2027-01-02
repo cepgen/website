@@ -1,0 +1,41 @@
+<map id="include/CepGen/Physics/Beam.h" name="include/CepGen/Physics/Beam.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="296,5,465,54"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="203,112,278,141"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="344,57,276,104,272,101,347,52"/>
+<area shape="rect" id="Node000003" href="$PartonFlux_8h.html" title=" " alt="" coords="302,102,459,151"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="381,52,383,87,378,86,380,57"/>
+<area shape="rect" id="Node000018" href="$Momentum_8h.html" title=" " alt="" coords="483,112,694,141"/>
+<area shape="poly" id="edge18_Node000001_Node000018" title=" " alt="" coords="432,52,546,104,541,106,433,57"/>
+<area shape="rect" id="Node000004" href="$NamedModule_8h.html" title=" " alt="" coords="5,199,244,228"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="307,153,183,195,180,191,311,149"/>
+<area shape="rect" id="Node000017" href="$ParticleProperties_8h.html" title=" " alt="" coords="268,199,517,228"/>
+<area shape="poly" id="edge16_Node000003_Node000017" title=" " alt="" coords="385,149,391,184,386,182,383,154"/>
+<area shape="rect" id="Node000005" href="$SteeredObject_8h.html" title=" " alt="" coords="242,276,453,306"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="166,226,293,270,289,272,167,232"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="385,354,466,384"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="362,304,403,343,398,343,362,309"/>
+<area shape="rect" id="Node000007" href="$Steerable_8h.html" title=" " alt="" coords="179,354,360,384"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="331,309,297,345,293,341,334,305"/>
+<area shape="rect" id="Node000008" href="$ParametersDescription_8h.html" title=" " alt="" coords="137,432,402,461"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="271,382,272,417,267,415,269,387"/>
+<area shape="rect" id="Node000009" href="$ParametersList_8h.html" title=" " alt="" coords="162,509,378,539"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="271,460,272,495,267,493,269,464"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="310,587,358,617"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="283,537,315,575,309,575,281,542"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="84,587,141,617"/>
+<area shape="poly" id="edge10_Node000009_Node000011" title=" " alt="" coords="238,541,156,583,154,578,242,538"/>
+<area shape="rect" id="Node000012" title=" " alt="" coords="166,587,286,617"/>
+<area shape="poly" id="edge11_Node000009_Node000012" title=" " alt="" coords="264,538,244,575,240,572,260,541"/>
+<area shape="rect" id="Node000013" href="$Limits_8h.html" title=" " alt="" coords="382,587,539,617"/>
+<area shape="poly" id="edge12_Node000009_Node000013" title=" " alt="" coords="306,537,413,580,408,582,305,542"/>
+<area shape="rect" id="Node000014" title=" " alt="" coords="538,665,599,694"/>
+<area shape="poly" id="edge13_Node000013_Node000014" title=" " alt="" coords="482,615,539,656,533,655,480,620"/>
+<area shape="rect" id="Node000015" title=" " alt="" coords="358,665,414,694"/>
+<area shape="poly" id="edge14_Node000013_Node000015" title=" " alt="" coords="449,616,412,656,409,651,444,618"/>
+<area shape="rect" id="Node000016" title=" " alt="" coords="438,665,499,694"/>
+<area shape="poly" id="edge15_Node000013_Node000016" title=" " alt="" coords="464,615,468,650,463,647,460,619"/>
+<area shape="poly" id="edge17_Node000017_Node000005" title=" " alt="" coords="386,227,366,264,361,261,382,231"/>
+<area shape="poly" id="edge20_Node000018_Node000014" title=" " alt="" coords="588,139,583,206,579,290,579,526,573,651,569,648,574,525,574,290,578,205,585,144"/>
+<area shape="rect" id="Node000019" title=" " alt="" coords="614,199,667,228"/>
+<area shape="poly" id="edge19_Node000018_Node000019" title=" " alt="" coords="598,139,627,186,622,185,597,144"/>
+</map>

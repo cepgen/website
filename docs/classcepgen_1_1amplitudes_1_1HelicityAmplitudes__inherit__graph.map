@@ -1,0 +1,49 @@
+<map id="HelicityAmplitudes" name="HelicityAmplitudes">
+<area shape="rect" id="Node000001" title="Amplitudes computational tool, as developed by Nachtmann et al. nachtmann:2005en." alt="" coords="1207,299,1344,328"/>
+<area shape="rect" id="Node000008" href="$classDim6EFTModel.html" title="Common contact terms for the dimension&#45;6 anomalous quartic gauge couplings ( &#160;and &#160;operators)." alt="" coords="1420,32,1535,62"/>
+<area shape="poly" id="edge9_Node000001_Node000008" title=" " alt="" coords="1281,282,1294,237,1316,180,1348,122,1368,95,1391,71,1418,59,1423,57,1395,76,1372,99,1352,125,1321,182,1299,238,1285,285"/>
+<area shape="rect" id="Node000011" href="$classDim8AAAZModel.html" title="through the dimension&#45;8 operators &#160;baldenegro:2017aqt" alt="" coords="1414,85,1542,115"/>
+<area shape="poly" id="edge12_Node000001_Node000011" title=" " alt="" coords="1286,282,1301,247,1324,205,1354,162,1391,125,1411,116,1415,114,1395,129,1358,165,1328,207,1306,250,1289,286"/>
+<area shape="rect" id="Node000012" href="$structFermionQED.html" title="in QED, with" alt="" coords="1428,139,1528,168"/>
+<area shape="poly" id="edge13_Node000001_Node000012" title=" " alt="" coords="1293,284,1333,230,1361,202,1392,178,1425,165,1430,163,1394,182,1364,206,1337,234,1296,288"/>
+<area shape="rect" id="Node000013" href="$classLightByLightAmplitudes.html" title="in the standard model, at one loop (charged fermions and W boson loops)." alt="" coords="1393,192,1562,222"/>
+<area shape="poly" id="edge14_Node000001_Node000013" title=" " alt="" coords="1306,287,1345,258,1392,231,1418,223,1423,221,1394,236,1348,263,1308,291"/>
+<area shape="rect" id="Node000014" href="$classPhiWModel.html" title=" " alt="" coords="1432,245,1523,275"/>
+<area shape="poly" id="edge15_Node000001_Node000014" title=" " alt="" coords="1348,292,1429,273,1434,272,1350,297"/>
+<area shape="rect" id="Node000018" href="$structScalarQED.html" title="in scalar QED" alt="" coords="1436,299,1520,328"/>
+<area shape="poly" id="edge19_Node000001_Node000018" title=" " alt="" coords="1359,311,1438,313,1433,314,1359,316"/>
+<area shape="rect" id="Node000019" href="$structStandardModel.html" title=" " alt="" coords="1420,352,1535,382"/>
+<area shape="poly" id="edge20_Node000001_Node000019" title=" " alt="" coords="1349,330,1422,352,1417,352,1349,336"/>
+<area shape="rect" id="Node000020" href="$classWBModel.html" title=" " alt="" coords="1437,405,1518,435"/>
+<area shape="poly" id="edge21_Node000001_Node000020" title=" " alt="" coords="1308,335,1348,364,1394,391,1439,410,1434,410,1392,396,1345,369,1306,341"/>
+<area shape="rect" id="Node000021" href="$classWModel.html" title=" " alt="" coords="1442,459,1514,488"/>
+<area shape="poly" id="edge22_Node000001_Node000021" title=" " alt="" coords="1295,339,1337,393,1364,421,1394,445,1418,456,1444,467,1439,466,1416,461,1392,449,1361,425,1333,397,1293,344"/>
+<area shape="rect" id="Node000022" href="$classWbarBModel.html" title=" " alt="" coords="1426,512,1529,542"/>
+<area shape="poly" id="edge23_Node000001_Node000022" title=" " alt="" coords="1289,340,1306,377,1328,420,1358,462,1395,498,1429,517,1423,516,1391,502,1354,465,1324,422,1301,380,1286,345"/>
+<area shape="rect" id="Node000023" href="$classWbarModel.html" title=" " alt="" coords="1431,565,1524,595"/>
+<area shape="poly" id="edge24_Node000001_Node000023" title=" " alt="" coords="1285,341,1299,389,1321,445,1352,502,1372,528,1395,551,1412,563,1433,573,1428,572,1410,567,1391,556,1368,532,1348,505,1316,447,1294,390,1282,346"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="908,299,1158,328"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1173,311,1210,313,1204,314,1174,316"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1SteeredObject.html" title=" " alt="" coords="467,272,715,302"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="730,293,910,305,904,307,730,298"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="5,272,86,302"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="99,266,135,258,221,245,289,241,357,244,444,252,535,271,530,272,443,257,357,249,289,246,221,251,135,263,102,270"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="135,272,274,302"/>
+<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="100,285,137,285,133,289,103,289"/>
+<area shape="rect" id="Node000007" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="135,325,274,355"/>
+<area shape="poly" id="edge8_Node000007_Node000004" title=" " alt="" coords="100,303,161,323,156,326,102,308"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="289,284,469,285,465,288,290,289"/>
+<area shape="rect" id="Node000006" href="$classcepgen_1_1NamedModule.html" title="Base runtime module object." alt="" coords="520,325,662,355"/>
+<area shape="poly" id="edge6_Node000002_Node000006" title=" " alt="" coords="677,340,776,339,883,334,948,328,943,330,884,339,777,344,678,345"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="289,338,522,338,518,342,290,343"/>
+<area shape="rect" id="Node000009" href="$classWdim6EFTModel.html" title="with &#160;quartic couplings (+ SM if requested)" alt="" coords="1612,5,1736,35"/>
+<area shape="poly" id="edge10_Node000008_Node000009" title=" " alt="" coords="1550,34,1614,28,1609,29,1551,40"/>
+<area shape="rect" id="Node000010" href="$classZdim6EFTModel.html" title="with &#160;quartic couplings (no tree&#45;level SM contribution)" alt="" coords="1614,59,1734,88"/>
+<area shape="poly" id="edge11_Node000008_Node000010" title=" " alt="" coords="1550,54,1616,65,1611,66,1550,59"/>
+<area shape="rect" id="Node000015" href="$structPhiBModel.html" title=" " alt="" coords="1630,192,1718,222"/>
+<area shape="poly" id="edge16_Node000014_Node000015" title=" " alt="" coords="1538,241,1627,219,1632,218,1539,246"/>
+<area shape="rect" id="Node000016" href="$structPhiBbarModel.html" title=" " alt="" coords="1619,245,1728,275"/>
+<area shape="poly" id="edge17_Node000014_Node000016" title=" " alt="" coords="1539,258,1621,260,1616,260,1539,263"/>
+<area shape="rect" id="Node000017" href="$structPhiWbarModel.html" title=" " alt="" coords="1618,299,1730,328"/>
+<area shape="poly" id="edge18_Node000014_Node000017" title=" " alt="" coords="1539,274,1620,298,1614,298,1538,279"/>
+</map>

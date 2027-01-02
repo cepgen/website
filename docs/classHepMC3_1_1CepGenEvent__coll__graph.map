@@ -1,0 +1,6 @@
+<map id="CepGenEvent" name="CepGenEvent">
+<area shape="rect" id="Node000001" title="Interfacing between CepGen and HepMC event definitions." alt="" coords="5,83,112,113"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="17,5,100,35"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="52,49,54,83,49,82,48,53"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="69,49,68,83,63,82,65,53"/>
+</map>

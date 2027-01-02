@@ -1,0 +1,19 @@
+<map id="BrashEtAl" name="BrashEtAl">
+<area shape="rect" id="Node000001" title="brash:2001qq" alt="" coords="191,452,271,481"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1formfac_1_1Parameterisation.html" title="Nucleon electromagnetic form factors parameterisation." alt="" coords="168,373,295,402"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="233,416,233,453,229,450,229,420"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="110,294,352,323"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="233,337,234,373,229,371,230,341"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1SteeredObject.html" title=" " alt="" coords="5,189,244,219"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="150,226,219,293,214,294,149,232"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="135,5,215,35"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="131,46,112,63,96,85,90,112,95,140,105,166,117,188,112,189,101,169,90,142,85,112,91,83,109,60,134,41"/>
+<area shape="rect" id="Node000006" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="106,84,245,114"/>
+<area shape="poly" id="edge6_Node000006_Node000005" title=" " alt="" coords="176,48,178,84,173,83,175,53"/>
+<area shape="rect" id="Node000008" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="270,84,409,114"/>
+<area shape="poly" id="edge9_Node000008_Node000005" title=" " alt="" coords="219,39,312,83,307,85,219,45"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="160,130,134,190,129,188,163,125"/>
+<area shape="rect" id="Node000007" href="$classcepgen_1_1NamedModule.html" title="Base runtime module object." alt="" coords="268,189,410,219"/>
+<area shape="poly" id="edge7_Node000003_Node000007" title=" " alt="" coords="316,227,248,295,244,291,312,231"/>
+<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="340,127,342,190,337,188,338,131"/>
+</map>

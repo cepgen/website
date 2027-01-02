@@ -1,0 +1,10 @@
+<map id="Initial" name="Initial">
+<area shape="rect" id="Node000001" title="Initial parton&#45;like particles phase space cuts." alt="" coords="61,268,116,298"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1SteeredObject.html" title=" " alt="" coords="5,189,172,219"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="90,232,91,269,86,267,87,236"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="43,5,123,35"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="86,48,91,189,85,189,82,52"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="104,84,244,114"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="111,42,160,83,155,85,111,48"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="155,124,102,191,98,187,151,128"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="TestFormFactors" name="TestFormFactors">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,83,130,113"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="30,5,105,35"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="69,49,70,83,65,82,66,53"/>
+</map>

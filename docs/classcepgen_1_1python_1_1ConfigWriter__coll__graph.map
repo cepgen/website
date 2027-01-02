@@ -1,0 +1,13 @@
+<map id="ConfigWriter" name="ConfigWriter">
+<area shape="rect" id="Node000001" title="Toolbox to dump user&#45;steered configuration into Python scripts." alt="" coords="61,373,162,402"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1SteeredObject.html" title=" " alt="" coords="5,294,218,323"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="105,337,107,373,102,371,101,341"/>
+<area shape="poly" id="edge6_Node000001_Node000002" title=" " alt="" coords="122,337,121,373,116,371,118,341"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="66,110,146,140"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="109,153,114,294,108,293,105,156"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="127,189,266,219"/>
+<area shape="poly" id="edge5_Node000005_Node000003" title=" " alt="" coords="134,147,183,188,178,189,134,152"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1ParametersList.html" title=" " alt="" coords="49,5,163,35"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="107,47,109,110,104,110,106,53"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="178,228,125,295,121,292,174,232"/>
+</map>

@@ -1,0 +1,18 @@
+<map id="ResonanceObject" name="ResonanceObject">
+<area shape="rect" id="Node000001" title="General definition for a resonance." alt="" coords="113,496,241,526"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1SteeredObject.html" title=" " alt="" coords="5,294,194,342"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="117,355,174,496,169,496,113,358"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="195,110,276,140"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="192,150,142,188,118,214,101,244,96,268,97,293,92,293,90,268,96,242,114,211,138,184,195,145"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="166,189,305,219"/>
+<area shape="poly" id="edge5_Node000005_Node000003" title=" " alt="" coords="236,153,238,189,233,188,235,158"/>
+<area shape="rect" id="Node000007" href="$classcepgen_1_1SteeredObject.html" title=" " alt="" coords="217,294,400,342"/>
+<area shape="poly" id="edge8_Node000007_Node000003" title=" " alt="" coords="290,143,324,159,358,181,390,208,414,241,419,256,414,271,402,285,388,295,385,291,399,281,409,268,413,256,409,244,386,212,355,185,322,164,290,148"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1ParametersList.html" title=" " alt="" coords="178,5,293,35"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="236,48,238,110,233,109,235,53"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="149,223,135,232,121,244,107,268,102,294,97,292,102,266,116,241,132,228,153,219"/>
+<area shape="poly" id="edge9_Node000007_Node000005" title=" " alt="" coords="254,229,296,293,291,293,252,234"/>
+<area shape="rect" id="Node000006" href="$structcepgen_1_1ResonanceObject_1_1BranchingRatios.html" title="Branching ratios container for resonance decay into single, double pion or eta states." alt="" coords="221,392,341,421"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="258,432,193,498,189,494,253,433"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="298,355,288,393,283,390,295,359"/>
+</map>

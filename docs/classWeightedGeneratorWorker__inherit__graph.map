@@ -1,0 +1,12 @@
+<map id="WeightedGeneratorWorker" name="WeightedGeneratorWorker">
+<area shape="rect" id="Node000001" title="A worker producing weighted events, without any accept/reject step." alt="" coords="5,366,199,396"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1GeneratorWorker.html" title="Event generator worker instance." alt="" coords="35,287,169,317"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="104,330,104,367,100,365,100,334"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1SteeredObject.html" title=" " alt="" coords="9,189,195,238"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="103,251,105,287,99,286,101,256"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="56,5,137,35"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="99,48,104,189,99,188,96,53"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="118,84,257,114"/>
+<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="124,42,173,83,168,85,125,48"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="166,129,122,190,118,187,169,124"/>
+</map>

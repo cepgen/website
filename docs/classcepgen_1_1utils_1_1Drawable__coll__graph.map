@@ -1,0 +1,5 @@
+<map id="Drawable" name="Drawable">
+<area shape="rect" id="Node000001" title="A generic object which can be drawn in the standard output." alt="" coords="5,159,85,188"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1utils_1_1Drawable_1_1AxisInfo.html" title="Metadata for an axis." alt="" coords="9,5,81,35"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="48,50,48,159,42,158,42,51"/>
+</map>

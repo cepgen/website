@@ -1,0 +1,11 @@
+<map id="include/CepGen/Physics/DiffractiveState.h" name="include/CepGen/Physics/DiffractiveState.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="31,5,201,54"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,102,67,132"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="92,57,62,92,58,89,95,52"/>
+<area shape="rect" id="Node000003" href="$Momentum_8h.html" title=" " alt="" coords="91,102,301,132"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="139,52,175,90,170,91,138,57"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="128,180,181,209"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="190,131,172,168,168,164,186,134"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="205,180,267,209"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="205,130,224,166,219,165,202,135"/>
+</map>

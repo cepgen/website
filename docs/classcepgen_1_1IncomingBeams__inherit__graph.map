@@ -1,0 +1,10 @@
+<map id="IncomingBeams" name="IncomingBeams">
+<area shape="rect" id="Node000001" title="Beam/primary particle&#39;s kinematics." alt="" coords="61,268,182,298"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1SteeredObject.html" title=" " alt="" coords="5,189,238,219"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="123,232,124,269,119,266,120,236"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="76,5,156,35"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="119,48,124,189,118,188,115,52"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="137,84,276,114"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="144,42,193,83,188,85,144,48"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="188,124,135,191,131,187,184,127"/>
+</map>

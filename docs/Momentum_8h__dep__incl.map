@@ -1,0 +1,120 @@
+<map id="include/CepGen/Physics/Momentum.h" name="include/CepGen/Physics/Momentum.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="3195,5,3364,54"/>
+<area shape="rect" id="Node000002" href="$DummyProcess_8cpp.html" title=" " alt="" coords="480,112,705,160"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="3176,31,2689,34,1976,43,1602,51,1249,64,946,82,717,105,673,113,671,108,716,99,945,76,1249,59,1601,46,1976,37,2689,29,3182,30"/>
+<area shape="rect" id="Node000003" href="$addons_2MadGraphWrapper_2src_2Process_8cpp.html" title=" " alt="" coords="729,112,926,160"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="3177,31,2727,34,2078,42,1739,51,1420,64,1145,81,938,105,898,113,897,108,937,99,1145,76,1420,58,1739,46,2078,37,2727,29,3182,30"/>
+<area shape="rect" id="Node000004" href="$MadGraphProcessImpl_8cpp.html" title=" " alt="" coords="950,102,1203,170"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="3177,32,2776,40,2208,52,1635,72,1396,87,1216,105,1204,106,1203,101,1215,99,1396,82,1635,67,2208,46,2776,34,3182,32"/>
+<area shape="rect" id="Node000005" href="$PythonWrapper_8cpp.html" title=" " alt="" coords="1227,112,1457,160"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="3176,33,2821,41,2329,54,1836,75,1631,88,1476,105,1428,113,1427,108,1475,99,1630,83,1836,69,2329,49,2821,36,3182,32"/>
+<area shape="rect" id="Node000006" href="$ResonanceMassSmearing_8cpp.html" title=" " alt="" coords="1149,314,1359,363"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="3177,33,2778,43,2241,58,1759,78,1597,91,1547,98,1520,104,1504,119,1496,137,1488,156,1470,172,1430,184,1370,191,1197,195,976,190,731,181,488,174,271,174,180,179,106,188,51,201,32,210,18,220,11,231,8,242,11,253,18,264,33,271,65,278,169,291,488,311,855,325,1152,335,1146,336,854,330,488,316,169,296,64,283,32,276,15,268,6,255,3,242,6,229,15,216,29,205,49,196,105,183,180,174,271,169,488,169,731,175,976,184,1197,190,1369,186,1429,179,1467,167,1484,153,1491,135,1500,116,1518,100,1546,92,1597,85,1759,73,2241,52,2777,38,3182,32"/>
+<area shape="rect" id="Node000007" href="$Dim8EFTAmplitudes_8cpp.html" title=" " alt="" coords="5314,112,5533,160"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="3379,29,3775,34,4329,45,4887,66,5120,81,5296,99,5344,111,5338,111,5295,105,5119,86,4887,71,4329,50,3775,39,3380,34"/>
+<area shape="rect" id="Node000008" href="$IncomingBeams_8cpp.html" title=" " alt="" coords="5579,411,5731,460"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="3379,29,3625,34,3970,45,4367,66,4571,81,4770,99,4927,116,5127,142,5326,175,5411,194,5477,215,5525,233,5562,250,5594,274,5627,313,5640,337,5649,363,5656,412,5652,409,5644,364,5635,339,5622,316,5591,278,5559,255,5523,238,5476,220,5409,199,5325,180,5127,147,4926,122,4770,105,4570,86,4366,71,3969,50,3625,39,3380,34"/>
+<area shape="rect" id="Node000009" href="$Momentum_8cpp.html" title=" " alt="" coords="5557,112,5705,160"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="3380,30,3861,37,4536,51,5174,71,5407,84,5545,99,5579,111,5574,111,5544,105,5407,90,5174,77,4536,56,3861,42,3380,35"/>
+<area shape="rect" id="Node000010" href="$Algebra_8cpp.html" title=" " alt="" coords="5730,112,5861,160"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="3379,29,3894,34,4623,47,4990,56,5316,68,5569,82,5659,90,5718,99,5749,111,5744,111,5717,105,5658,96,5569,87,5315,73,4990,61,4623,52,3894,40,3379,34"/>
+<area shape="rect" id="Node000011" href="$Particle_8h.html" title=" " alt="" coords="3278,112,3438,160"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="3307,64,3343,112,3338,110,3305,69"/>
+<area shape="rect" id="Node000102" href="$CentralPhaseSpace_8h.html" title=" " alt="" coords="4101,314,4273,363"/>
+<area shape="poly" id="edge65_Node000001_Node000102" title=" " alt="" coords="3256,66,3231,113,3211,166,3206,193,3207,219,3214,243,3228,264,3244,275,3272,285,3356,301,3469,314,3601,323,3877,332,4103,337,4098,338,3877,338,3601,328,3469,319,3355,307,3270,290,3242,280,3224,268,3209,245,3202,220,3201,192,3206,165,3226,111,3252,69"/>
+<area shape="rect" id="Node000128" href="$Beam_8h.html" title=" " alt="" coords="5295,218,5464,266"/>
+<area shape="poly" id="edge40_Node000001_Node000128" title=" " alt="" coords="3379,31,3859,52,4173,72,4491,99,4715,123,4889,146,5062,174,5284,215,5297,220,5291,220,5283,220,5061,179,4889,151,4715,129,4491,105,4173,77,3859,57,3379,37"/>
+<area shape="rect" id="Node000132" href="$install_2include_2CepGen_2Physics_2DiffractiveState_8h.html" title=" " alt="" coords="1532,112,1701,160"/>
+<area shape="poly" id="edge50_Node000001_Node000132" title=" " alt="" coords="3176,39,1702,132,1701,127,3181,36"/>
+<area shape="rect" id="Node000105" href="$PartonSampler_8h.html" title=" " alt="" coords="5098,218,5271,266"/>
+<area shape="poly" id="edge66_Node000001_Node000105" title=" " alt="" coords="3379,34,3672,54,4094,90,4587,143,4840,177,5088,215,5101,220,5096,219,5087,220,4839,182,4586,148,4094,95,3671,59,3380,39"/>
+<area shape="rect" id="Node000012" href="$addons_2Herwig6Wrapper_2src_2DiffractiveState_8cpp.html" title=" " alt="" coords="3238,218,3478,266"/>
+<area shape="poly" id="edge11_Node000011_Node000012" title=" " alt="" coords="3360,174,3360,219,3356,216,3356,178"/>
+<area shape="rect" id="Node000013" href="$addons_2Pythia6Wrapper_2CepGenPythia6_2EventInterface_8h.html" title=" " alt="" coords="2058,218,2290,266"/>
+<area shape="poly" id="edge12_Node000011_Node000013" title=" " alt="" coords="3259,142,2845,169,2576,191,2304,220,2291,222,2290,217,2303,215,2575,185,2845,163,3265,141"/>
+<area shape="rect" id="Node000014" href="$addons_2Pythia6Wrapper_2src_2DiffractiveState_8cpp.html" title=" " alt="" coords="3502,218,3734,266"/>
+<area shape="poly" id="edge13_Node000011_Node000014" title=" " alt="" coords="3431,164,3561,217,3556,217,3430,169"/>
+<area shape="rect" id="Node000015" href="$Pythia6Interface_8cpp.html" title=" " alt="" coords="3758,218,3990,266"/>
+<area shape="poly" id="edge14_Node000011_Node000015" title=" " alt="" coords="3454,154,3760,217,3755,217,3453,159"/>
+<area shape="rect" id="Node000016" href="$addons_2Pythia8Wrapper_2CepGenPythia8_2EventInterface_8h.html" title=" " alt="" coords="2696,218,2929,266"/>
+<area shape="poly" id="edge15_Node000011_Node000016" title=" " alt="" coords="3265,155,2930,221,2929,216,3260,156"/>
+<area shape="rect" id="Node000017" href="$Pythia8Wrapper_2src_2CepGenEvent_8cpp.html" title=" " alt="" coords="2900,314,3133,363"/>
+<area shape="poly" id="edge16_Node000011_Node000017" title=" " alt="" coords="3259,145,3184,157,3103,172,3035,193,3010,205,2993,219,2984,241,2985,266,2993,291,3004,315,2999,313,2988,293,2980,267,2979,240,2989,216,3007,201,3033,188,3102,167,3183,152,3265,145"/>
+<area shape="rect" id="Node000018" href="$addons_2Pythia8Wrapper_2src_2DiffractiveState_8cpp.html" title=" " alt="" coords="4014,218,4246,266"/>
+<area shape="poly" id="edge17_Node000011_Node000018" title=" " alt="" coords="3454,145,3703,174,4002,215,4016,220,4010,219,4002,220,3702,179,3454,150"/>
+<area shape="rect" id="Node000019" href="$addons_2SherpaWrapper_2src_2DiffractiveState_8cpp.html" title=" " alt="" coords="4271,218,4501,266"/>
+<area shape="poly" id="edge18_Node000011_Node000019" title=" " alt="" coords="3453,140,3808,167,4032,188,4258,215,4273,219,4267,219,4258,220,4032,194,3807,172,3453,146"/>
+<area shape="rect" id="Node000020" href="$Particle_8cpp.html" title=" " alt="" coords="4526,218,4665,266"/>
+<area shape="poly" id="edge19_Node000011_Node000020" title=" " alt="" coords="3454,135,3648,139,3912,150,4211,174,4364,192,4513,215,4528,220,4522,220,4512,220,4363,198,4211,180,3912,156,3648,144,3454,140"/>
+<area shape="rect" id="Node000021" href="$Event_8h.html" title=" " alt="" coords="3003,218,3163,266"/>
+<area shape="poly" id="edge20_Node000011_Node000021" title=" " alt="" coords="3284,165,3146,220,3145,215,3279,167"/>
+<area shape="rect" id="Node000109" href="$EventBrowser_8h.html" title=" " alt="" coords="4688,218,4881,266"/>
+<area shape="poly" id="edge27_Node000011_Node000109" title=" " alt="" coords="3454,135,3673,141,3976,153,4324,177,4503,194,4677,215,4691,219,4685,219,4676,220,4502,199,4324,182,3976,159,3673,146,3454,141"/>
+<area shape="rect" id="Node000112" href="$Cuts_8h.html" title=" " alt="" coords="4905,218,5075,266"/>
+<area shape="poly" id="edge28_Node000011_Node000112" title=" " alt="" coords="3454,137,4177,164,4591,187,4763,201,4893,215,4907,220,4902,219,4892,220,4762,206,4590,193,4177,170,3454,143"/>
+<area shape="rect" id="Node000126" href="$install_2include_2CepGenPythia6_2EventInterface_8h.html" title=" " alt="" coords="2315,218,2481,266"/>
+<area shape="poly" id="edge38_Node000011_Node000126" title=" " alt="" coords="3260,142,2923,168,2709,190,2494,220,2482,223,2481,217,2493,215,2708,185,2922,163,3265,141"/>
+<area shape="rect" id="Node000127" href="$install_2include_2CepGenPythia8_2EventInterface_8h.html" title=" " alt="" coords="2505,218,2672,266"/>
+<area shape="poly" id="edge39_Node000011_Node000127" title=" " alt="" coords="3259,145,3001,175,2843,195,2685,220,2673,223,2672,217,2684,215,2842,190,3000,169,3265,145"/>
+<area shape="poly" id="edge24_Node000021_Node000006" title=" " alt="" coords="2990,260,2941,269,2746,286,2581,296,2299,304,2018,306,1657,317,1359,333,1359,328,1656,312,2018,301,2299,299,2580,291,2745,281,2940,264,2985,261"/>
+<area shape="poly" id="edge22_Node000021_Node000017" title=" " alt="" coords="3060,278,3035,316,3032,311,3056,280"/>
+<area shape="rect" id="Node000027" href="$gammaupc__fluxes_8cc.html" title=" " alt="" coords="4425,314,4685,363"/>
+<area shape="poly" id="edge21_Node000021_Node000027" title=" " alt="" coords="3179,258,3226,264,3387,278,3523,287,3755,294,3988,298,4286,312,4427,325,4422,325,4286,317,3988,303,3755,300,3523,293,3387,284,3226,269,3179,263"/>
+<area shape="rect" id="Node000044" href="$Pythia8Wrapper_2src_2EventInterface_8cpp.html" title=" " alt="" coords="1668,314,1901,363"/>
+<area shape="poly" id="edge23_Node000021_Node000044" title=" " alt="" coords="2990,260,2941,269,2648,296,2357,316,1902,337,1901,331,2357,311,2648,291,2940,264,2985,260"/>
+<area shape="rect" id="Node000072" href="$src_2Process_2FactorisedProcess_8cpp.html" title=" " alt="" coords="4315,508,4478,556"/>
+<area shape="poly" id="edge25_Node000021_Node000072" title=" " alt="" coords="3130,272,3204,318,3300,370,3410,420,3467,441,3525,457,3594,470,3685,481,3905,501,4317,527,4312,527,3905,506,3684,486,3593,475,3524,462,3466,446,3408,425,3297,375,3201,322,3129,278"/>
+<area shape="rect" id="Node000084" href="$ModuleFactoryImpl_8h.html" title=" " alt="" coords="3537,411,3715,460"/>
+<area shape="poly" id="edge26_Node000021_Node000084" title=" " alt="" coords="3165,269,3561,411,3556,410,3164,274"/>
+<area shape="rect" id="Node000104" href="$CentralPhaseSpace2to2_8cpp.html" title=" " alt="" coords="4088,411,4286,460"/>
+<area shape="poly" id="edge29_Node000112_Node000104" title=" " alt="" coords="4892,266,4813,278,4746,281,4633,280,4579,280,4522,285,4459,296,4387,317,4354,332,4310,357,4223,413,4221,408,4307,353,4351,327,4385,312,4458,291,4522,280,4579,275,4633,275,4746,276,4812,273,4887,267"/>
+<area shape="rect" id="Node000106" href="$PartonSampler_8cpp.html" title=" " alt="" coords="4709,314,4860,363"/>
+<area shape="poly" id="edge30_Node000112_Node000106" title=" " alt="" coords="4928,272,4837,316,4835,311,4922,274"/>
+<area shape="poly" id="edge31_Node000112_Node000102" title=" " alt="" coords="4892,266,4727,289,4598,295,4471,301,4310,317,4274,323,4273,317,4310,312,4471,295,4598,290,4726,283,4887,267"/>
+<area shape="poly" id="edge35_Node000102_Node000084" title=" " alt="" coords="4088,357,3716,422,3715,416,4083,357"/>
+<area shape="poly" id="edge34_Node000102_Node000104" title=" " alt="" coords="4189,376,4189,412,4185,409,4185,380"/>
+<area shape="rect" id="Node000103" href="$CentralPhaseSpace_8cpp.html" title=" " alt="" coords="5385,411,5555,460"/>
+<area shape="poly" id="edge32_Node000102_Node000103" title=" " alt="" coords="4289,348,4413,360,4967,401,5388,429,5382,429,4967,406,4412,366,4289,354"/>
+<area shape="rect" id="Node000094" href="$CentralPhaseSpace2to1_8cpp.html" title=" " alt="" coords="3865,411,4064,460"/>
+<area shape="poly" id="edge33_Node000102_Node000094" title=" " alt="" coords="4120,369,4021,413,4020,408,4115,370"/>
+<area shape="rect" id="Node000097" href="$install_2include_2CepGen_2Process_2FactorisedProcess_8h.html" title=" " alt="" coords="4310,411,4483,460"/>
+<area shape="poly" id="edge36_Node000102_Node000097" title=" " alt="" coords="4254,367,4347,411,4342,410,4253,372"/>
+<area shape="poly" id="edge37_Node000097_Node000072" title=" " alt="" coords="4398,473,4398,509,4395,505,4395,477"/>
+<area shape="poly" id="edge42_Node000128_Node000027" title=" " alt="" coords="5282,267,5116,289,4987,297,4859,302,4697,317,4686,318,4685,313,4696,312,4859,297,4987,291,5115,284,5276,267"/>
+<area shape="poly" id="edge45_Node000128_Node000072" title=" " alt="" coords="5375,280,5360,326,5347,347,5330,365,5301,384,5264,402,5170,433,5056,460,4931,481,4679,512,4479,528,4478,523,4678,507,4930,476,5055,454,5168,428,5262,397,5298,380,5327,361,5343,344,5355,324,5371,283"/>
+<area shape="poly" id="edge46_Node000128_Node000106" title=" " alt="" coords="5282,267,5164,285,5074,292,4984,300,4872,317,4861,319,4860,314,4871,312,4984,294,5074,287,5164,280,5276,267"/>
+<area shape="poly" id="edge44_Node000128_Node000103" title=" " alt="" coords="5396,278,5434,362,5459,412,5454,409,5429,364,5393,283"/>
+<area shape="rect" id="Node000129" href="$addons_2GammaUPCWrapper_2src_2CollinearFlux_8cpp.html" title=" " alt="" coords="4884,314,5144,363"/>
+<area shape="poly" id="edge41_Node000128_Node000129" title=" " alt="" coords="5282,269,5106,316,5105,311,5277,269"/>
+<area shape="rect" id="Node000130" href="$Beam_8cpp.html" title=" " alt="" coords="5168,314,5316,363"/>
+<area shape="poly" id="edge43_Node000128_Node000130" title=" " alt="" coords="5335,274,5277,316,5275,311,5330,276"/>
+<area shape="rect" id="Node000131" href="$IncomingBeams_8h.html" title=" " alt="" coords="5443,314,5612,363"/>
+<area shape="poly" id="edge47_Node000128_Node000131" title=" " alt="" coords="5430,272,5493,314,5488,313,5428,277"/>
+<area shape="poly" id="edge48_Node000131_Node000008" title=" " alt="" coords="5572,370,5626,411,5621,410,5570,375"/>
+<area shape="poly" id="edge49_Node000131_Node000103" title=" " alt="" coords="5508,375,5486,413,5483,408,5503,377"/>
+<area shape="poly" id="edge53_Node000132_Node000013" title=" " alt="" coords="1717,153,2060,219,2054,219,1717,158"/>
+<area shape="poly" id="edge55_Node000132_Node000016" title=" " alt="" coords="1717,139,2138,163,2410,185,2684,215,2699,219,2693,219,2683,220,2409,191,2138,169,1717,144"/>
+<area shape="poly" id="edge56_Node000132_Node000044" title=" " alt="" coords="1532,165,1513,172,1464,176,1382,178,1165,181,1052,185,952,191,875,203,850,211,836,220,828,231,826,242,828,253,835,264,864,270,935,278,1162,296,1671,330,1666,331,1162,301,935,283,863,275,832,269,823,255,820,242,823,229,832,216,848,206,874,198,951,186,1052,179,1165,176,1382,173,1464,171,1512,167,1537,164"/>
+<area shape="poly" id="edge61_Node000132_Node000126" title=" " alt="" coords="1716,143,1982,169,2142,190,2302,215,2317,220,2312,220,2301,220,2142,195,1982,175,1716,148"/>
+<area shape="poly" id="edge63_Node000132_Node000127" title=" " alt="" coords="1717,139,2062,163,2277,185,2493,215,2508,220,2502,220,2492,220,2276,190,2061,168,1717,144"/>
+<area shape="rect" id="Node000133" href="$addons_2Herwig6Wrapper_2CepGenHerwig6_2DiffractiveState_8h.html" title=" " alt="" coords="847,218,1088,266"/>
+<area shape="poly" id="edge51_Node000132_Node000133" title=" " alt="" coords="1531,165,1513,172,1398,192,1307,201,1216,207,1100,220,1089,222,1088,217,1099,215,1215,202,1306,195,1397,187,1512,167,1536,164"/>
+<area shape="rect" id="Node000134" href="$addons_2Pythia6Wrapper_2CepGenPythia6_2DiffractiveState_8h.html" title=" " alt="" coords="1111,218,1346,266"/>
+<area shape="poly" id="edge52_Node000132_Node000134" title=" " alt="" coords="1531,164,1513,172,1329,220,1328,215,1512,167,1526,166"/>
+<area shape="rect" id="Node000135" href="$addons_2Pythia8Wrapper_2CepGenPythia8_2DiffractiveState_8h.html" title=" " alt="" coords="1370,218,1604,266"/>
+<area shape="poly" id="edge54_Node000132_Node000135" title=" " alt="" coords="1578,169,1518,220,1515,215,1573,171"/>
+<area shape="rect" id="Node000136" href="$addons_2SherpaWrapper_2CepGenSherpa_2DiffractiveState_8h.html" title=" " alt="" coords="1628,218,1861,266"/>
+<area shape="poly" id="edge57_Node000132_Node000136" title=" " alt="" coords="1658,168,1718,218,1713,217,1657,173"/>
+<area shape="rect" id="Node000137" href="$src_2Physics_2DiffractiveState_8cpp.html" title=" " alt="" coords="1885,218,2033,266"/>
+<area shape="poly" id="edge58_Node000132_Node000137" title=" " alt="" coords="1709,162,1888,218,1882,218,1709,168"/>
+<area shape="rect" id="Node000138" href="$install_2include_2CepGenHerwig6_2DiffractiveState_8h.html" title=" " alt="" coords="29,218,202,266"/>
+<area shape="poly" id="edge59_Node000132_Node000138" title=" " alt="" coords="1533,165,1513,172,1317,199,1150,210,1002,210,864,204,726,197,578,194,411,200,214,220,204,222,201,217,214,215,411,195,578,189,726,192,865,199,1002,205,1150,205,1317,194,1512,167,1538,164"/>
+<area shape="rect" id="Node000139" href="$install_2include_2CepGenPythia6_2DiffractiveState_8h.html" title=" " alt="" coords="225,218,392,266"/>
+<area shape="poly" id="edge60_Node000132_Node000139" title=" " alt="" coords="1533,165,1513,172,1346,196,1203,206,1077,207,959,203,842,197,715,196,573,202,405,220,393,222,391,217,404,215,572,197,715,191,842,192,960,197,1077,201,1203,201,1345,191,1512,167,1538,164"/>
+<area shape="rect" id="Node000140" href="$install_2include_2CepGenPythia8_2DiffractiveState_8h.html" title=" " alt="" coords="416,218,582,266"/>
+<area shape="poly" id="edge62_Node000132_Node000140" title=" " alt="" coords="1532,165,1513,172,1374,193,1256,202,1152,204,1054,201,956,198,852,198,733,204,594,220,584,222,582,217,594,215,733,199,851,193,956,193,1054,196,1152,198,1256,197,1374,187,1512,167,1538,164"/>
+<area shape="rect" id="Node000141" href="$install_2include_2CepGenSherpa_2DiffractiveState_8h.html" title=" " alt="" coords="606,218,771,266"/>
+<area shape="poly" id="edge64_Node000132_Node000141" title=" " alt="" coords="1532,165,1513,172,1404,189,1311,198,1152,201,993,202,900,207,790,220,772,223,771,218,790,215,899,202,993,196,1152,196,1311,193,1403,184,1512,167,1538,164"/>
+<area shape="poly" id="edge67_Node000105_Node000106" title=" " alt="" coords="5086,267,4872,317,4861,320,4860,314,4871,312,5081,267"/>
+<area shape="poly" id="edge68_Node000105_Node000097" title=" " alt="" coords="5081,266,4935,274,4722,278,4616,283,4523,290,4452,301,4428,308,4414,316,4400,337,4394,362,4393,387,4394,412,4390,409,4387,387,4388,361,4395,335,4411,312,4426,303,4451,296,4522,285,4616,278,4722,273,4935,268,5086,266"/>
+</map>

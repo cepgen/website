@@ -1,0 +1,15 @@
+<map id="DiffractiveState" name="DiffractiveState">
+<area shape="rect" id="Node000001" title="Colour&#45;singlet (anti)quark&#45;(anti)diquark system replacing a dissociated beam, in its own rest frame." alt="" coords="215,5,331,35"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1herwig6_1_1DiffractiveState.html" title="Colour&#45;singlet (anti)quark&#45;(anti)diquark system replacing a dissociated beam, in its own rest frame." alt="" coords="5,83,122,113"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="213,43,96,85,95,80,211,38"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="228,43,111,85,109,80,225,39"/>
+<area shape="rect" id="Node000003" href="$structcepgen_1_1pythia6_1_1DiffractiveState.html" title="Colour&#45;singlet (anti)quark&#45;(anti)diquark string replacing a dissociated beam, in its own rest frame." alt="" coords="145,83,262,113"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="244,45,211,85,208,80,239,47"/>
+<area shape="poly" id="edge4_Node000001_Node000003" title=" " alt="" coords="260,46,225,85,222,80,255,48"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1pythia8_1_1DiffractiveState.html" title="Colour&#45;singlet quark&#45;diquark string." alt="" coords="285,83,402,113"/>
+<area shape="poly" id="edge5_Node000001_Node000004" title=" " alt="" coords="290,45,326,83,320,82,288,50"/>
+<area shape="poly" id="edge6_Node000001_Node000004" title=" " alt="" coords="305,44,340,83,335,82,303,48"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1sherpa_1_1DiffractiveState.html" title="Colour&#45;singlet (anti)quark&#45;(anti)diquark system replacing a dissociated beam, in its own rest frame." alt="" coords="425,83,542,113"/>
+<area shape="poly" id="edge7_Node000001_Node000005" title=" " alt="" coords="320,38,440,82,434,83,319,44"/>
+<area shape="poly" id="edge8_Node000001_Node000005" title=" " alt="" coords="334,38,454,82,449,83,333,43"/>
+</map>

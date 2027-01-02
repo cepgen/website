@@ -1,0 +1,33 @@
+<map id="CollinearFlux" name="CollinearFlux">
+<area shape="rect" id="Node000001" title="Base object for a collinear parton flux parameterisation." alt="" coords="1153,165,1253,195"/>
+<area shape="rect" id="Node000009" href="$classDreesZeppenfeldCollinearFlux.html" title="Virtuality&#45;integrated Drees&#45;Zeppenfeld photon flux drees:1988pp." alt="" coords="1303,5,1512,35"/>
+<area shape="poly" id="edge10_Node000001_Node000009" title=" " alt="" coords="1217,149,1250,96,1273,68,1301,45,1322,36,1327,35,1304,49,1277,72,1254,99,1220,153"/>
+<area shape="rect" id="Node000010" href="$classEPACollinearFlux.html" title=" " alt="" coords="1346,59,1468,88"/>
+<area shape="poly" id="edge11_Node000001_Node000010" title=" " alt="" coords="1228,152,1261,124,1301,98,1343,85,1349,84,1304,103,1264,128,1231,157"/>
+<area shape="rect" id="Node000011" href="$classKTIntegratedFlux.html" title=" " alt="" coords="1343,112,1472,142"/>
+<area shape="poly" id="edge12_Node000001_Node000011" title=" " alt="" coords="1268,160,1302,151,1343,143,1348,142,1303,156,1269,165"/>
+<area shape="rect" id="Node000012" href="$classcepgen_1_1apfel_1_1CollinearFlux.html" title="Generic partonic level perturbative structure functions built from an external PDFs grid." alt="" coords="1357,165,1458,195"/>
+<area shape="poly" id="edge13_Node000001_Node000012" title=" " alt="" coords="1269,178,1359,180,1354,180,1269,183"/>
+<area shape="rect" id="Node000013" href="$classcepgen_1_1lhapdf_1_1CollinearFlux.html" title=" " alt="" coords="1357,219,1458,248"/>
+<area shape="poly" id="edge14_Node000001_Node000013" title=" " alt="" coords="1269,195,1303,204,1359,221,1354,221,1302,209,1268,200"/>
+<area shape="rect" id="Node000014" href="$classcepgen_1_1pythia8_1_1CollinearFlux.html" title=" " alt="" coords="1357,272,1458,302"/>
+<area shape="poly" id="edge15_Node000001_Node000014" title=" " alt="" coords="1230,203,1264,232,1304,258,1359,279,1354,278,1302,263,1261,236,1229,208"/>
+<area shape="rect" id="Node000015" href="$classgammaUPC_1_1CollinearFlux.html" title="Single&#45;beam gammaUPC photon flux (EDFF, no impact parameter dependence)." alt="" coords="1357,325,1458,355"/>
+<area shape="poly" id="edge16_Node000001_Node000015" title=" " alt="" coords="1220,207,1254,261,1277,288,1304,311,1330,324,1360,335,1354,334,1328,329,1301,316,1273,292,1250,264,1217,211"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1PartonFlux.html" title="A general factorised parton flux modelling." alt="" coords="1015,165,1104,195"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1119,178,1155,180,1150,180,1120,183"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="764,165,966,195"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="982,178,1018,180,1012,180,982,183"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1SteeredObject.html" title=" " alt="" coords="419,139,619,168"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="634,160,766,172,760,173,634,165"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="5,139,86,168"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="99,133,135,124,207,113,265,109,322,111,396,119,473,137,467,139,395,124,322,116,265,114,208,119,135,129,102,137"/>
+<area shape="rect" id="Node000006" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="135,139,274,168"/>
+<area shape="poly" id="edge6_Node000006_Node000005" title=" " alt="" coords="100,151,137,152,132,155,103,156"/>
+<area shape="rect" id="Node000008" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="135,192,274,222"/>
+<area shape="poly" id="edge9_Node000008_Node000005" title=" " alt="" coords="100,169,161,190,156,193,101,175"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="289,151,421,152,417,155,290,156"/>
+<area shape="rect" id="Node000007" href="$classcepgen_1_1NamedModule.html" title="Base runtime module object." alt="" coords="448,192,590,222"/>
+<area shape="poly" id="edge7_Node000003_Node000007" title=" " alt="" coords="605,205,739,199,788,195,783,196,740,204,606,211"/>
+<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="289,204,450,206,445,208,290,209"/>
+</map>

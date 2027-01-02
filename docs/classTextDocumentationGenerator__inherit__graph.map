@@ -1,0 +1,19 @@
+<map id="TextDocumentationGenerator" name="TextDocumentationGenerator">
+<area shape="rect" id="Node000001" title="Text documentation generator object." alt="" coords="112,490,319,519"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1utils_1_1DocumentationGenerator.html" title="Documentation generator object." alt="" coords="124,411,306,440"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="217,454,218,491,213,488,213,458"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="105,313,326,361"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="217,375,218,411,213,409,214,379"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1SteeredObject.html" title=" " alt="" coords="5,189,223,238"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="143,247,198,312,193,313,143,252"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="120,5,201,35"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="117,46,98,63,82,85,76,111,79,139,88,165,101,188,95,189,84,167,74,140,70,111,77,83,94,60,119,41"/>
+<area shape="rect" id="Node000006" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="91,84,230,114"/>
+<area shape="poly" id="edge6_Node000006_Node000005" title=" " alt="" coords="161,48,163,84,158,84,160,53"/>
+<area shape="rect" id="Node000008" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="255,84,394,114"/>
+<area shape="poly" id="edge9_Node000008_Node000005" title=" " alt="" coords="204,39,297,83,292,85,205,44"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="132,128,128,139,120,164,117,189,112,188,115,163,123,137,135,123"/>
+<area shape="rect" id="Node000007" href="$classcepgen_1_1NamedModule.html" title="Base runtime module object." alt="" coords="250,198,392,228"/>
+<area shape="poly" id="edge7_Node000003_Node000007" title=" " alt="" coords="301,238,237,314,234,311,297,242"/>
+<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="325,127,324,199,319,197,322,132"/>
+</map>

@@ -1,0 +1,13 @@
+<map id="include/CepGen/Utils/EventUtils.h" name="include/CepGen/Utils/EventUtils.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="560,5,712,54"/>
+<area shape="rect" id="Node000002" href="$herwig6__hadroniser_8cc.html" title=" " alt="" coords="5,102,245,151"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="545,50,246,105,245,100,544,45"/>
+<area shape="rect" id="Node000003" href="$sherpa__hadroniser_8cc.html" title=" " alt="" coords="268,102,499,151"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="561,59,447,104,446,99,556,60"/>
+<area shape="rect" id="Node000004" href="$lpair__tau__decay_8cc.html" title=" " alt="" coords="523,102,748,151"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="638,67,638,103,634,100,634,71"/>
+<area shape="rect" id="Node000005" href="$tau__decay__kinematics_8cc.html" title=" " alt="" coords="772,102,998,151"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="713,57,825,102,820,101,712,62"/>
+<area shape="rect" id="Node000006" href="$tau__forced__decay__modes_8cc.html" title=" " alt="" coords="1022,102,1249,151"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="727,46,1024,103,1019,104,727,51"/>
+</map>

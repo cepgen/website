@@ -1,0 +1,5 @@
+<map id="ParticlesMap" name="ParticlesMap">
+<area shape="rect" id="Node000001" title="Map between a particle&#39;s role and its associated Particle object." alt="" coords="60,121,160,151"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,215,73"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="112,87,112,121,108,119,108,90"/>
+</map>

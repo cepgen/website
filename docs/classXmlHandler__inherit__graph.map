@@ -1,0 +1,21 @@
+<map id="XmlHandler" name="XmlHandler">
+<area shape="rect" id="Node000001" title="An XML configuration file parser." alt="" coords="141,531,236,560"/>
+<area shape="rect" id="Node000002" href="$classBoostTreeHandler.html" title="Boost tree configuration cards reader/writer." alt="" coords="121,452,256,481"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="190,495,191,532,186,529,187,499"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1card_1_1Handler.html" title="Base steering card module." alt="" coords="153,373,224,402"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="190,416,191,452,186,450,187,420"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="96,294,281,323"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="190,336,191,373,186,371,187,341"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1SteeredObject.html" title=" " alt="" coords="5,189,188,219"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="119,228,179,293,174,294,119,233"/>
+<area shape="rect" id="Node000006" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="79,5,159,35"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="75,46,56,63,40,86,36,99,36,113,46,141,64,167,83,188,78,190,60,170,41,144,31,114,31,98,35,83,53,60,78,41"/>
+<area shape="rect" id="Node000007" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="50,84,189,114"/>
+<area shape="poly" id="edge7_Node000007_Node000006" title=" " alt="" coords="120,48,122,84,117,84,119,53"/>
+<area shape="rect" id="Node000009" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="214,84,353,114"/>
+<area shape="poly" id="edge10_Node000009_Node000006" title=" " alt="" coords="162,39,256,83,251,85,164,44"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="113,126,102,190,97,188,112,132"/>
+<area shape="rect" id="Node000008" href="$classcepgen_1_1NamedModule.html" title="Base runtime module object." alt="" coords="212,189,354,219"/>
+<area shape="poly" id="edge8_Node000004_Node000008" title=" " alt="" coords="259,232,203,295,199,292,262,228"/>
+<area shape="poly" id="edge9_Node000008_Node000009" title=" " alt="" coords="284,127,286,190,281,188,282,132"/>
+</map>

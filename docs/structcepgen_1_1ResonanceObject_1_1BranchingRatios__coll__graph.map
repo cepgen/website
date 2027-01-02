@@ -1,0 +1,12 @@
+<map id="ResonanceObject::BranchingRatios" name="ResonanceObject::BranchingRatios">
+<area shape="rect" id="Node000001" title="Branching ratios container for resonance decay into single, double pion or eta states." alt="" coords="5,392,204,440"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1SteeredObject.html" title=" " alt="" coords="13,294,196,342"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="106,356,107,392,102,390,103,360"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="59,110,139,140"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="102,153,107,294,101,293,98,157"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="120,189,260,219"/>
+<area shape="poly" id="edge5_Node000005_Node000003" title=" " alt="" coords="127,147,176,188,171,189,127,152"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1ParametersList.html" title=" " alt="" coords="42,5,156,35"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="100,47,102,110,97,110,99,53"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="172,229,124,295,120,292,168,233"/>
+</map>

@@ -1,0 +1,21 @@
+<map id="AlphaEMBurkhardt" name="AlphaEMBurkhardt">
+<area shape="rect" id="Node000001" title="Electromagnetic alpha running calculator." alt="" coords="123,556,261,586"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1Coupling.html" title="A generic &#160;evaluation algorithm." alt="" coords="154,477,230,507"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="194,521,194,557,190,555,190,524"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="97,398,286,428"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="193,441,194,478,189,476,190,446"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1SteeredObject.html" title=" " alt="" coords="5,294,192,323"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="121,332,182,398,177,399,121,337"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="82,110,163,140"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="78,151,60,168,44,190,39,204,39,218,49,246,66,271,86,293,81,294,62,275,44,248,34,219,34,203,39,188,56,164,81,146"/>
+<area shape="rect" id="Node000007" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="53,189,192,219"/>
+<area shape="poly" id="edge7_Node000007_Node000005" title=" " alt="" coords="123,152,125,189,120,188,122,158"/>
+<area shape="rect" id="Node000009" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="217,189,356,219"/>
+<area shape="poly" id="edge10_Node000009_Node000005" title=" " alt="" coords="166,144,259,187,254,190,167,149"/>
+<area shape="rect" id="Node000006" href="$classcepgen_1_1ParametersList.html" title=" " alt="" coords="65,5,180,35"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="123,47,125,110,120,110,122,53"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="117,231,104,294,99,293,115,236"/>
+<area shape="rect" id="Node000008" href="$classcepgen_1_1NamedModule.html" title="Base runtime module object." alt="" coords="215,294,358,323"/>
+<area shape="poly" id="edge8_Node000003_Node000008" title=" " alt="" coords="266,333,206,400,202,396,262,336"/>
+<area shape="poly" id="edge9_Node000008_Node000009" title=" " alt="" coords="288,231,289,294,284,293,285,236"/>
+</map>

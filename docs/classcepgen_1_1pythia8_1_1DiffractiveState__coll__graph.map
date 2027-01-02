@@ -1,0 +1,28 @@
+<map id="DiffractiveState" name="DiffractiveState">
+<area shape="rect" id="Node000001" title="Colour&#45;singlet quark&#45;diquark string." alt="" coords="303,661,420,691"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1hadr_1_1DiffractiveState.html" title="Colour&#45;singlet (anti)quark&#45;(anti)diquark system replacing a dissociated beam, in its own rest frame." alt="" coords="303,582,420,612"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="355,625,357,662,352,659,351,629"/>
+<area shape="poly" id="edge14_Node000001_Node000002" title=" " alt="" coords="372,625,371,662,367,659,368,629"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1utils_1_1RandomGenerator.html" title="A random number generator." alt="" coords="210,477,348,507"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="279,520,284,540,291,556,304,569,321,582,316,581,301,574,287,560,279,542,277,525"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="113,398,364,428"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="254,439,274,477,269,477,252,444"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1SteeredObject.html" title=" " alt="" coords="5,294,254,323"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="155,331,227,397,221,399,155,336"/>
+<area shape="rect" id="Node000006" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="145,110,226,140"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="141,151,123,168,107,190,100,217,104,245,113,271,124,293,118,294,108,273,99,246,95,217,102,188,119,164,144,146"/>
+<area shape="rect" id="Node000008" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="116,189,255,219"/>
+<area shape="poly" id="edge8_Node000008_Node000006" title=" " alt="" coords="186,153,188,189,183,188,185,158"/>
+<area shape="rect" id="Node000010" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="280,189,419,219"/>
+<area shape="poly" id="edge11_Node000010_Node000006" title=" " alt="" coords="229,144,322,187,317,190,230,149"/>
+<area shape="rect" id="Node000007" href="$classcepgen_1_1ParametersList.html" title=" " alt="" coords="128,5,243,35"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="186,47,188,110,183,110,185,53"/>
+<area shape="poly" id="edge7_Node000005_Node000008" title=" " alt="" coords="170,234,139,295,135,293,172,230"/>
+<area shape="rect" id="Node000009" href="$classcepgen_1_1NamedModule.html" title="Base runtime module object." alt="" coords="278,294,421,323"/>
+<area shape="poly" id="edge9_Node000004_Node000009" title=" " alt="" coords="322,336,256,400,252,396,325,332"/>
+<area shape="poly" id="edge10_Node000009_Node000010" title=" " alt="" coords="351,231,352,294,347,293,348,236"/>
+<area shape="rect" id="Node000011" href="$classcepgen_1_1Momentum.html" title="Container for a particle&#39;s 4&#45;momentum, along with useful methods to ease the development of any matri..." alt="" coords="404,477,498,507"/>
+<area shape="poly" id="edge12_Node000002_Node000011" title=" " alt="" coords="443,520,435,542,422,560,391,584,389,579,418,556,430,539,439,523"/>
+<area shape="rect" id="Node000012" title=" " alt="" coords="388,398,522,428"/>
+<area shape="poly" id="edge13_Node000011_Node000012" title=" " alt="" coords="455,441,454,478,449,476,452,446"/>
+</map>

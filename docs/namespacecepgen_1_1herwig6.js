@@ -1,0 +1,25 @@
+var namespacecepgen_1_1herwig6 =
+[
+    [ "AlphaEM", "classcepgen_1_1herwig6_1_1AlphaEM.html", "classcepgen_1_1herwig6_1_1AlphaEM" ],
+    [ "AlphaS", "classcepgen_1_1herwig6_1_1AlphaS.html", "classcepgen_1_1herwig6_1_1AlphaS" ],
+    [ "DiffractiveState", "classcepgen_1_1herwig6_1_1DiffractiveState.html", "classcepgen_1_1herwig6_1_1DiffractiveState" ],
+    [ "Hadroniser", "classcepgen_1_1herwig6_1_1Hadroniser.html", "classcepgen_1_1herwig6_1_1Hadroniser" ],
+    [ "StructureFunctions", "classcepgen_1_1herwig6_1_1StructureFunctions.html", "classcepgen_1_1herwig6_1_1StructureFunctions" ],
+    [ "compatibleVersion", "namespacecepgen_1_1herwig6.html#a2fccd5326f17c97ada30a753be6bf1f0", null ],
+    [ "hwcdec", "namespacecepgen_1_1herwig6.html#a7d562235347bc2e380033023d8b30494", null ],
+    [ "hwcfor", "namespacecepgen_1_1herwig6.html#ac9183e45ed1d52b52ada1ee3ffaeb657", null ],
+    [ "hwdhad", "namespacecepgen_1_1herwig6.html#a432e2a2cf077bc9da3e516364b16c198", null ],
+    [ "hwdhvy", "namespacecepgen_1_1herwig6.html#a307ba2841033ecc562029fa5a1b6b3f4", null ],
+    [ "hweini", "namespacecepgen_1_1herwig6.html#a66503415d471a9b318b346b151368ea8", null ],
+    [ "hwsfun", "namespacecepgen_1_1herwig6.html#ab41ccd556b3f3afed2106594248347be", null ],
+    [ "hwuaem", "namespacecepgen_1_1herwig6.html#aea67e06ce677e6af0f253846972dcca8", null ],
+    [ "hwualf", "namespacecepgen_1_1herwig6.html#abae91c9cab3ece11aa8cbe223580aceb", null ],
+    [ "hwufne", "namespacecepgen_1_1herwig6.html#aa6be5323ed25846b4c6a3afee5c55bc5", null ],
+    [ "hwuinc", "namespacecepgen_1_1herwig6.html#a396c737dbe6cc6beae1b3ba41e80ebb4", null ],
+    [ "hwuine", "namespacecepgen_1_1herwig6.html#a7e43d4533cbde25f78ce4be6a5b88729", null ],
+    [ "initialise", "namespacecepgen_1_1herwig6.html#a18abf8b19283101238a77c9e6865b673", null ],
+    [ "NMXHEP", "namespacecepgen_1_1herwig6.html#a7840d458d15bd62cbb6fe536f342eb1b", null ],
+    [ "NMXHEP", "namespacecepgen_1_1herwig6.html#a7840d458d15bd62cbb6fe536f342eb1b", null ],
+    [ "NMXRES", "namespacecepgen_1_1herwig6.html#a26975cb6ff0c7f151cda56af8525cd3a", null ],
+    [ "NMXRES", "namespacecepgen_1_1herwig6.html#a26975cb6ff0c7f151cda56af8525cd3a", null ]
+];

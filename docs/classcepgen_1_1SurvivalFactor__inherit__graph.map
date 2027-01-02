@@ -1,0 +1,40 @@
+<map id="SurvivalFactor" name="SurvivalFactor">
+<area shape="rect" id="Node000001" title="A generic (soft) gap survival factor &#160;modelling." alt="" coords="1095,343,1204,372"/>
+<area shape="rect" id="Node000008" href="$classcepgen_1_1survival_1_1Grid.html" title=" " alt="" coords="1447,60,1526,90"/>
+<area shape="poly" id="edge9_Node000001_Node000008" title=" " alt="" coords="1159,326,1186,260,1232,177,1263,135,1298,96,1339,63,1384,38,1406,34,1429,38,1468,59,1463,59,1427,43,1406,39,1386,43,1342,67,1302,100,1267,138,1237,180,1191,262,1163,330"/>
+<area shape="rect" id="Node000009" href="$classcepgen_1_1survival_1_1Grid.html" title=" " alt="" coords="1447,5,1526,35"/>
+<area shape="poly" id="edge10_Node000001_Node000009" title=" " alt="" coords="1153,326,1162,275,1180,210,1209,142,1228,110,1251,81,1282,53,1311,36,1343,27,1385,18,1416,14,1449,16,1444,17,1417,19,1386,23,1345,32,1313,41,1285,57,1255,85,1232,113,1213,145,1185,212,1167,277,1157,329"/>
+<area shape="rect" id="Node000010" href="$classcepgen_1_1survival_1_1Grid.html" title=" " alt="" coords="1447,244,1526,274"/>
+<area shape="poly" id="edge11_Node000001_Node000010" title=" " alt="" coords="1219,355,1318,344,1371,332,1422,312,1450,294,1471,275,1475,273,1453,298,1425,317,1373,337,1319,349,1220,360"/>
+<area shape="rect" id="Node000011" href="$classcepgen_1_1survival_1_1Grid.html" title=" " alt="" coords="1447,355,1526,384"/>
+<area shape="poly" id="edge12_Node000001_Node000011" title=" " alt="" coords="1219,373,1316,389,1370,391,1423,387,1444,384,1450,383,1424,392,1370,396,1316,394,1219,379"/>
+<area shape="rect" id="Node000012" href="$classcepgen_1_1survival_1_1Grid.html" title=" " alt="" coords="1447,179,1526,208"/>
+<area shape="poly" id="edge13_Node000001_Node000012" title=" " alt="" coords="1216,335,1316,298,1370,273,1422,245,1447,226,1468,210,1473,207,1451,230,1425,249,1372,278,1318,303,1217,340"/>
+<area shape="rect" id="Node000013" href="$classcepgen_1_1survival_1_1Constant.html" title="Constant survival factor, independent of kinematics." alt="" coords="1269,445,1345,475"/>
+<area shape="poly" id="edge14_Node000001_Node000013" title=" " alt="" coords="1176,381,1201,404,1229,425,1271,448,1266,447,1226,429,1198,408,1174,386"/>
+<area shape="rect" id="Node000014" href="$classcepgen_1_1survival_1_1Functional.html" title="Survival factor parameterised as a mathematical expression of event&#45;level quantities." alt="" coords="1265,499,1349,528"/>
+<area shape="poly" id="edge15_Node000001_Node000014" title=" " alt="" coords="1169,383,1206,434,1229,461,1255,485,1272,499,1267,497,1251,489,1225,465,1202,438,1167,388"/>
+<area shape="rect" id="Node000015" href="$classcepgen_1_1survival_1_1Grid.html" title="Survival factor interpolated from a D&#45;dimensional grid of values, as a function of D event&#45;level vari..." alt="" coords="1267,185,1347,215"/>
+<area shape="poly" id="edge16_Node000001_Node000015" title=" " alt="" coords="1170,328,1226,264,1283,217,1288,214,1230,267,1173,333"/>
+<area shape="rect" id="Node000016" href="$classgammaUPC_1_1SurvivalFactor.html" title="Beam&#45;beam non&#45;overlap correction from the gammaUPC two&#45;photon fluxes." alt="" coords="1253,552,1361,582"/>
+<area shape="poly" id="edge22_Node000001_Node000016" title=" " alt="" coords="1162,385,1198,461,1223,502,1255,538,1271,552,1266,551,1251,542,1219,505,1193,463,1160,389"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="824,343,1046,372"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1061,355,1098,357,1092,358,1062,360"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1SteeredObject.html" title=" " alt="" coords="439,316,659,346"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="674,337,826,349,821,350,675,342"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="5,317,86,347"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="101,329,440,329,438,334,102,335"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="135,265,274,295"/>
+<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="99,312,159,293,155,298,102,316"/>
+<area shape="rect" id="Node000007" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="135,369,274,399"/>
+<area shape="poly" id="edge8_Node000007_Node000004" title=" " alt="" coords="100,347,159,367,155,370,101,353"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="289,290,446,314,441,317,290,295"/>
+<area shape="rect" id="Node000006" href="$classcepgen_1_1NamedModule.html" title="Base runtime module object." alt="" coords="478,369,620,399"/>
+<area shape="poly" id="edge6_Node000002_Node000006" title=" " alt="" coords="635,384,715,383,799,378,858,372,853,374,800,383,715,388,636,389"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="290,382,480,383,475,386,290,387"/>
+<area shape="poly" id="edge17_Node000015_Node000008" title=" " alt="" coords="1345,175,1422,122,1465,91,1469,89,1425,127,1347,179"/>
+<area shape="poly" id="edge18_Node000015_Node000009" title=" " alt="" coords="1325,170,1351,134,1383,96,1413,69,1446,46,1462,37,1467,34,1449,50,1417,73,1387,99,1355,137,1328,174"/>
+<area shape="poly" id="edge19_Node000015_Node000010" title=" " alt="" coords="1361,218,1386,227,1450,249,1444,249,1384,232,1361,224"/>
+<area shape="poly" id="edge20_Node000015_Node000011" title=" " alt="" coords="1336,223,1472,355,1467,354,1334,228"/>
+<area shape="poly" id="edge21_Node000015_Node000012" title=" " alt="" coords="1363,195,1449,195,1444,195,1363,201"/>
+</map>

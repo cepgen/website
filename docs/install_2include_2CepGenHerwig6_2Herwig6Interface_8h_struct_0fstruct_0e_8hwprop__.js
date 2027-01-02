@@ -1,0 +1,25 @@
+var install_2include_2CepGenHerwig6_2Herwig6Interface_8h_struct_0fstruct_0e_8hwprop__ =
+[
+    [ "ichrg", "install_2include_2CepGenHerwig6_2Herwig6Interface_8h.html#ab7d59a38cc09e19da7aa017c35e242a8", null ],
+    [ "ichrg", "install_2include_2CepGenHerwig6_2Herwig6Interface_8h.html#ab7d59a38cc09e19da7aa017c35e242a8", null ],
+    [ "idpdg", "install_2include_2CepGenHerwig6_2Herwig6Interface_8h.html#ab645702c3e0d1cda9cb9e700d0b5bd03", null ],
+    [ "idpdg", "install_2include_2CepGenHerwig6_2Herwig6Interface_8h.html#ab645702c3e0d1cda9cb9e700d0b5bd03", null ],
+    [ "iflav", "install_2include_2CepGenHerwig6_2Herwig6Interface_8h.html#a4147007f9c59cae13e4e0e4fe213e4ce", null ],
+    [ "iflav", "install_2include_2CepGenHerwig6_2Herwig6Interface_8h.html#a4147007f9c59cae13e4e0e4fe213e4ce", null ],
+    [ "nres", "install_2include_2CepGenHerwig6_2Herwig6Interface_8h.html#a2d27d09a8e075f4f7235144bc995669a", null ],
+    [ "nres", "install_2include_2CepGenHerwig6_2Herwig6Interface_8h.html#a2d27d09a8e075f4f7235144bc995669a", null ],
+    [ "qborqq", "install_2include_2CepGenHerwig6_2Herwig6Interface_8h.html#a8cd91eaf3a33afa89e608d8b62f42de7", null ],
+    [ "qborqq", "install_2include_2CepGenHerwig6_2Herwig6Interface_8h.html#a8cd91eaf3a33afa89e608d8b62f42de7", null ],
+    [ "qorqqb", "install_2include_2CepGenHerwig6_2Herwig6Interface_8h.html#a6d4f4ed196712cd5bf679dada4a21ea7", null ],
+    [ "qorqqb", "install_2include_2CepGenHerwig6_2Herwig6Interface_8h.html#a6d4f4ed196712cd5bf679dada4a21ea7", null ],
+    [ "rltim", "install_2include_2CepGenHerwig6_2Herwig6Interface_8h.html#a5f611ddac5568d8d10a8d267e4f49e48", null ],
+    [ "rltim", "install_2include_2CepGenHerwig6_2Herwig6Interface_8h.html#a5f611ddac5568d8d10a8d267e4f49e48", null ],
+    [ "rmass", "install_2include_2CepGenHerwig6_2Herwig6Interface_8h.html#aa1fa0af1e959b77765badb21bc5245df", null ],
+    [ "rmass", "install_2include_2CepGenHerwig6_2Herwig6Interface_8h.html#aa1fa0af1e959b77765badb21bc5245df", null ],
+    [ "rspin", "install_2include_2CepGenHerwig6_2Herwig6Interface_8h.html#a3ea0b72b89e38959a3cc488c48d248db", null ],
+    [ "rspin", "install_2include_2CepGenHerwig6_2Herwig6Interface_8h.html#a3ea0b72b89e38959a3cc488c48d248db", null ],
+    [ "vtocdk", "install_2include_2CepGenHerwig6_2Herwig6Interface_8h.html#a110f5dc481043c5abff52f5ea42ae45c", null ],
+    [ "vtocdk", "install_2include_2CepGenHerwig6_2Herwig6Interface_8h.html#a110f5dc481043c5abff52f5ea42ae45c", null ],
+    [ "vtordk", "install_2include_2CepGenHerwig6_2Herwig6Interface_8h.html#a28c11f63f8b1bf9f5b797c5d61efdef5", null ],
+    [ "vtordk", "install_2include_2CepGenHerwig6_2Herwig6Interface_8h.html#a28c11f63f8b1bf9f5b797c5d61efdef5", null ]
+];

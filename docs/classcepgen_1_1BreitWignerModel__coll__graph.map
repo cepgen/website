@@ -1,0 +1,21 @@
+<map id="BreitWignerModel" name="BreitWignerModel">
+<area shape="rect" id="Node000001" title="Relativistic Breit&#45;Wigner with constant width, defined in s=m^2 and expressed as a density in m rho(s..." alt="" coords="125,575,260,605"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1ResonanceModel.html" title="Mass lineshape of a resonance: probability density p(m) in the resonance mass m, normalised to 1 over..." alt="" coords="129,496,256,526"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="195,540,195,576,191,574,191,543"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="72,417,314,447"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="194,460,195,497,190,495,191,465"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1SteeredObject.html" title=" " alt="" coords="5,294,194,342"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="129,352,184,416,179,418,128,357"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="85,110,165,140"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="81,151,62,168,46,190,41,217,48,244,62,270,79,293,74,294,57,273,43,246,35,217,41,188,58,164,83,146"/>
+<area shape="rect" id="Node000007" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="55,189,194,219"/>
+<area shape="poly" id="edge7_Node000007_Node000005" title=" " alt="" coords="125,152,127,189,122,188,124,158"/>
+<area shape="rect" id="Node000009" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="219,189,358,219"/>
+<area shape="poly" id="edge10_Node000009_Node000005" title=" " alt="" coords="168,144,261,187,257,190,169,149"/>
+<area shape="rect" id="Node000006" href="$classcepgen_1_1ParametersList.html" title=" " alt="" coords="68,5,182,35"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="125,47,127,110,122,110,124,53"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="119,231,107,294,102,293,118,236"/>
+<area shape="rect" id="Node000008" href="$classcepgen_1_1NamedModule.html" title="Base runtime module object." alt="" coords="218,303,360,333"/>
+<area shape="poly" id="edge8_Node000003_Node000008" title=" " alt="" coords="269,343,207,419,203,415,265,347"/>
+<area shape="poly" id="edge9_Node000008_Node000009" title=" " alt="" coords="290,232,291,303,286,302,288,237"/>
+</map>

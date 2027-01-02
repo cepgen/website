@@ -1,0 +1,14 @@
+<map id="KTPartonSampler" name="KTPartonSampler">
+<area shape="rect" id="Node000001" title="Sampler for kT&#45;factorised (unintegrated) parton fluxes: two variables, parton qT and its azimuthal an..." alt="" coords="53,452,183,481"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1PartonSampler.html" title="Incoming parton kinematics sampler for a single beam." alt="" coords="61,373,175,402"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="120,416,120,452,116,450,116,420"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1SteeredObject.html" title=" " alt="" coords="5,294,231,323"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="119,336,121,373,115,372,117,341"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="72,110,153,140"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="115,152,120,294,115,293,112,157"/>
+<area shape="rect" id="Node000006" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="134,189,273,219"/>
+<area shape="poly" id="edge6_Node000006_Node000004" title=" " alt="" coords="140,147,189,188,184,189,141,152"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1ParametersList.html" title=" " alt="" coords="56,5,170,35"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="113,47,115,110,110,110,112,53"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="181,232,131,295,127,292,184,228"/>
+</map>

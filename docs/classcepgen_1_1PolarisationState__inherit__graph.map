@@ -1,0 +1,10 @@
+<map id="PolarisationState" name="PolarisationState">
+<area shape="rect" id="Node000001" title=" " alt="" coords="39,287,165,317"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1SteeredObject.html" title=" " alt="" coords="5,189,199,238"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="104,251,104,287,100,285,100,255"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="56,5,137,35"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="99,49,104,189,99,188,96,52"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="118,84,257,114"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="125,42,173,83,168,85,125,48"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="169,124,122,190,118,187,166,128"/>
+</map>

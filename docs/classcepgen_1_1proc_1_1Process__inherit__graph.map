@@ -1,0 +1,26 @@
+<map id="Process" name="Process">
+<area shape="rect" id="Node000001" title="Class template to define any process to compute using this MC integrator/events generator." alt="" coords="253,373,322,402"/>
+<area shape="rect" id="Node000008" href="$classcepgen_1_1proc_1_1FactorisedProcess.html" title="Generic parton emission&#45;factorised process." alt="" coords="221,452,354,481"/>
+<area shape="poly" id="edge9_Node000001_Node000008" title=" " alt="" coords="289,416,290,453,285,450,286,420"/>
+<area shape="rect" id="Node000002" href="$classcepgen_1_1NamedModule.html" title=" " alt="" coords="196,294,378,323"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="289,337,290,373,285,371,286,341"/>
+<area shape="rect" id="Node000003" href="$classcepgen_1_1SteeredObject.html" title=" " alt="" coords="106,189,285,219"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="218,228,278,293,272,294,218,233"/>
+<area shape="rect" id="Node000004" href="$classcepgen_1_1Steerable.html" title="Base runtime module object." alt="" coords="176,5,257,35"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="172,46,154,63,138,86,134,99,134,113,144,141,162,166,182,188,176,189,158,170,139,143,128,114,128,98,133,83,150,60,175,41"/>
+<area shape="rect" id="Node000005" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="147,84,286,114"/>
+<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="217,48,219,84,214,83,216,53"/>
+<area shape="rect" id="Node000007" href="$classcepgen_1_1SteeredObject.html" title="Base user&#45;steerable object." alt="" coords="311,84,450,114"/>
+<area shape="poly" id="edge8_Node000007_Node000004" title=" " alt="" coords="260,39,353,83,348,85,261,45"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="212,127,201,190,196,188,210,132"/>
+<area shape="rect" id="Node000006" href="$classcepgen_1_1NamedModule.html" title="Base runtime module object." alt="" coords="310,189,452,219"/>
+<area shape="poly" id="edge6_Node000002_Node000006" title=" " alt="" coords="360,228,302,295,298,292,356,232"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="382,127,383,190,378,188,380,131"/>
+<area shape="rect" id="Node000009" href="$classcepgen_1_1mg5amc_1_1ProcessBuilder.html" title=" " alt="" coords="5,531,119,560"/>
+<area shape="poly" id="edge10_Node000008_Node000009" title=" " alt="" coords="232,489,104,533,103,528,231,484"/>
+<area shape="rect" id="Node000010" href="$classcepgen_1_1proc_1_1FortranFactorisedProcess.html" title="Compute the matrix element for a generic factorised process defined in a Fortran weighting function." alt="" coords="142,531,320,560"/>
+<area shape="poly" id="edge11_Node000008_Node000010" title=" " alt="" coords="270,493,243,532,240,528,266,495"/>
+<area shape="rect" id="Node000011" href="$classcepgen_1_1python_1_1FactorisedProcess.html" title="C++ proxy for a factorised process with Python matrix element." alt="" coords="345,531,478,560"/>
+<area shape="poly" id="edge12_Node000008_Node000011" title=" " alt="" coords="316,488,384,530,379,530,315,493"/>
+<area shape="poly" id="edge13_Node000008_Node000011" title=" " alt="" coords="331,487,399,530,393,530,329,492"/>
+</map>
